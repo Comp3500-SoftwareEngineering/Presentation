@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Avenir Next LT Pro, Segoe UI, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1F1D1B"/>
+  <g id="paper-grain" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" fill="#8A847B" fill-opacity="0.35"><circle cx="1166" cy="31" r="1"/><circle cx="1091" cy="328" r="1.2"/><circle cx="881" cy="256" r="0.8"/><circle cx="787" cy="653" r="0.8"/><circle cx="710" cy="678" r="1"/><circle cx="1195" cy="232" r="0.8"/><circle cx="1192" cy="235" r="0.8"/><circle cx="1211" cy="590" r="0.8"/><circle cx="807" cy="51" r="0.8"/><circle cx="809" cy="272" r="0.8"/><circle cx="212" cy="649" r="0.8"/><circle cx="1164" cy="243" r="1"/><circle cx="398" cy="414" r="0.8"/><circle cx="149" cy="239" r="1.2"/><circle cx="389" cy="214" r="0.8"/><circle cx="296" cy="582" r="1"/><circle cx="759" cy="25" r="1.2"/><circle cx="91" cy="617" r="1"/><circle cx="21" cy="601" r="1.2"/><circle cx="21" cy="558" r="1.2"/><circle cx="221" cy="644" r="1"/><circle cx="808" cy="388" r="1"/><circle cx="781" cy="218" r="1.2"/><circle cx="971" cy="583" r="1"/><circle cx="110" cy="236" r="0.8"/><circle cx="723" cy="498" r="0.8"/><circle cx="39" cy="215" r="1"/><circle cx="309" cy="616" r="1"/><path d="M 0 182 C 214 172 394 190 604 178 C 854 166 1032 186 1280 172" fill="none" stroke="#8A847B" stroke-opacity="0.18" stroke-width="1"/><path d="M 0 534 C 238 520 438 544 686 526 C 898 510 1068 530 1280 516" fill="none" stroke="#8A847B" stroke-opacity="0.14" stroke-width="1"/></g>
+  <g id="header" data-pptx-bounds="64 44 1152 100">
+    <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
+    <text x="76" y="64" fill="#A39E96" font-family="Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif" font-size="16">06  Evolution · Roadmap</text>
+    <path d="M 980.7 49.2 L 1214.9 47.5 L 1216.6 73.4 L 980.0 74.7 Z" stroke-linejoin="round" fill="none" stroke="#B9B2A6" stroke-width="1.5"/>
+    <text x="1098" y="66" font-family="Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif" font-size="14" fill="#B9B2A6" text-anchor="middle">Proposed · not yet in repo</text>
+    <text x="64" y="124" font-size="38" font-family="Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif" fill="#E8E4DC">Next: track the roadmap as GitHub issues</text>
+  </g>
+  <g id="code-issue" data-pptx-bounds="60 164 1160 84">
+    <rect x="64" y="168" width="1152" height="76" fill="#2B2926"/>
+    <rect x="64" y="168" width="4" height="76" fill="#8FA3B8"/>
+    <text x="88" y="196" fill="#A39E96" font-family="Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif" font-size="14">One issue per feature</text>
+    <text x="88" y="226" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC">$ gh issue create --title <tspan fill="#8FA3B8">"Shopping cart"</tspan> --label <tspan fill="#8FA3B8">feature</tspan> --milestone <tspan fill="#8FA3B8" font-weight="bold">v2</tspan></text>
+  </g>
+  <g id="lane-todo" data-pptx-bounds="64 268 376 364">
+    <path d="M 63.9 272.8 L 439.3 272.0 L 441.1 627.4 L 64.7 628.5 Z" stroke-linejoin="round" fill="#2B2926" fill-opacity="0.5" stroke="#4A4642" stroke-width="1"/>
+    <text x="80" y="302" fill="#E8E4DC" font-family="Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif" font-size="14">To do · 5</text>
+    <g id="todo-cards" font-size="20" fill="#E8E4DC">
+      <path d="M 76.3 318.2 L 427.5 318.8 L 429.0 366.7 L 76.5 365.1 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#4A4642" stroke-width="1"/>
+      <text x="92" y="349">Shopping cart</text>
+      <text x="412" y="348" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="13" fill="#B9B2A6" text-anchor="end">feature</text>
+      <path d="M 75.9 375.9 L 427.6 376.6 L 427.4 423.8 L 76.0 423.0 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#4A4642" stroke-width="1"/>
+      <text x="92" y="407">API + database</text>
+      <text x="412" y="406" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="13" fill="#B9B2A6" text-anchor="end">feature</text>
+      <path d="M 75.4 432.9 L 428.3 435.0 L 428.6 483.2 L 76.6 481.9 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#4A4642" stroke-width="1"/>
+      <text x="92" y="465">Payment gateway</text>
+      <text x="412" y="464" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="13" fill="#B9B2A6" text-anchor="end">feature</text>
+      <path d="M 76.6 492.5 L 428.3 493.0 L 429.1 541.0 L 76.8 540.9 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#4A4642" stroke-width="1"/>
+      <text x="92" y="523">CI workflow</text>
+      <text x="412" y="522" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="13" fill="#B9B2A6" text-anchor="end">infra</text>
+      <path d="M 75.5 550.9 L 428.0 549.6 L 428.2 596.9 L 75.2 598.9 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#4A4642" stroke-width="1"/>
+      <text x="92" y="581">Dockerfile</text>
+      <text x="412" y="580" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="13" fill="#B9B2A6" text-anchor="end">infra</text>
+    </g>
+  </g>
+  <g id="lane-doing" data-pptx-bounds="452 268 376 364">
+    <path d="M 452.1 270.8 L 828.9 272.8 L 827.2 627.8 L 452.9 627.0 Z" stroke-linejoin="round" fill="#8FA3B8" fill-opacity="0.06" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="468" y="302" fill="#8FA3B8" font-family="Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif" font-size="14">In progress · 1</text>
+    <path d="M 463.6 318.5 L 816.4 319.0 L 817.1 389.5 L 464.0 389.3 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="480" y="349" font-size="20" font-weight="bold" fill="#E8E4DC">Compatibility checker</text>
+    <text x="480" y="375" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="13" fill="#B9B2A6">PR #3 · in review</text>
+  </g>
+  <g id="lane-done" data-pptx-bounds="840 268 376 364">
+    <path d="M 840.3 271.9 L 1215.5 271.5 L 1214.8 627.0 L 840.1 629.0 Z" stroke-linejoin="round" fill="none" stroke="#4A4642" stroke-width="1"/>
+    <text x="856" y="302" fill="#A39E96" font-family="Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif" font-size="14">Done · 4</text>
+    <g id="done-cards" font-size="20" fill="#A39E96">
+      <path d="M 851.9 317.5 L 1203.1 317.0 L 1204.4 367.1 L 851.7 367.1 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#4A4642" stroke-width="1"/>
+      <text x="868" y="349">Catalogue + search</text>
+      <path d="M 851.5 376.6 L 1204.5 376.8 L 1203.7 423.0 L 851.7 423.7 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#4A4642" stroke-width="1"/>
+      <text x="868" y="407">Category filter</text>
+      <path d="M 851.7 435.0 L 1204.2 433.5 L 1204.6 481.6 L 851.5 482.7 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#4A4642" stroke-width="1"/>
+      <text x="868" y="465">Responsive layout</text>
+      <path d="M 852.4 492.6 L 1203.5 492.1 L 1203.8 541.0 L 851.4 541.2 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#4A4642" stroke-width="1"/>
+      <text x="868" y="523">Unit + browser tests</text>
+    </g>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
+    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">19 / 20</text>
+  </g>
+</svg>

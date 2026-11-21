@@ -1,0 +1,469 @@
+{
+  "schema": "ppt-master.pptx-postflight-report.v1",
+  "status": "passed-with-warnings",
+  "output": {
+    "path": "/mnt/4tbhdd/Git/UmmIt Kin/HKMU/Software Engineering/Group Project/Progress Review/projects/group56_progress_review_dark/exports/group56_progress_review_dark_20261116_232234.pptx",
+    "bytes": 1355793
+  },
+  "source": {
+    "svg_slide_count": 20,
+    "layout_definition_count": 0,
+    "fingerprint": {
+      "algorithm": "sha256",
+      "digest": "3ba32ea1101f3d51162008008d8c8ca23c72a718250393aa1b5fc9ebeab763b7",
+      "file_count": 20,
+      "files": [
+        {
+          "file": "01_cover.svg",
+          "sha256": "0e84ca9e9161a35432e4ebfc0ee8885f141b55fd950e0ef34d254902d6a283aa"
+        },
+        {
+          "file": "02_agenda.svg",
+          "sha256": "82ea4131bcc72a86f5a1d9d1ab8754ff8be8cb359c6b85e4b0d9e29aadfe5391"
+        },
+        {
+          "file": "03_problem_users.svg",
+          "sha256": "517d499e1f3fa026dfd33ef0ffa031243046c9211e634dfba9e9f47c613b358d"
+        },
+        {
+          "file": "04_functional_requirements.svg",
+          "sha256": "a55e2872833d1e47d199656c8f6daee8961e37a059b4e863a234b6d006360562"
+        },
+        {
+          "file": "05_nonfunctional_requirements.svg",
+          "sha256": "4c1997dcf8ee23c09d64cf17c42a556037af0761ba75ca3cd5ce0225e15b4c29"
+        },
+        {
+          "file": "06_architecture.svg",
+          "sha256": "0599fb64a22bc840de966ad355cc97bca1d8e8bb6d5915a901ef40679e63b038"
+        },
+        {
+          "file": "07_design_alternatives.svg",
+          "sha256": "b990a03ddd33e1069e8a79ece8a391ae1d3e3824a98aa5998d596598b419d3d9"
+        },
+        {
+          "file": "08_component_structure.svg",
+          "sha256": "fd239a7e7d0e3118ef6289b3a36c986de28b2197546e8a24b839f30ddca1fb10"
+        },
+        {
+          "file": "09_data_model.svg",
+          "sha256": "58203c4b09b6c219c7edd785333c7b20698af43e5d5c7aa7323a768df6dc9a49"
+        },
+        {
+          "file": "10_search_sequence.svg",
+          "sha256": "a6566528b9956e2dfb219673931fee6a07a998d9f79334ec676cdb2c7e6d142a"
+        },
+        {
+          "file": "11_tech_stack.svg",
+          "sha256": "f04bbab74ed72c4c64e3ae728b6ed435c7af094c828194a0280fb7c5100ff184"
+        },
+        {
+          "file": "12_live_screens.svg",
+          "sha256": "f8f656c9764e3e73f2368610ee274ed12366498602ef9ca9b9ea7e1bdd0f908b"
+        },
+        {
+          "file": "13_demo.svg",
+          "sha256": "17949bd9409d36fd4f83c7bc7ca1e2553e77703688a8c990e7d185880bea01e7"
+        },
+        {
+          "file": "14_testing.svg",
+          "sha256": "bb91959fb161df32cf4ed55960d82f7ceebaea36dd7c6f84f768d6e4fd1e7348"
+        },
+        {
+          "file": "15_git_workflow.svg",
+          "sha256": "23281afa205d4123644ff4f6d9d9b4cd863ddb9cc20f181ef828f8eae4fab260"
+        },
+        {
+          "file": "16_cicd_today.svg",
+          "sha256": "88f19ef3f14dd02d7fea1e68112033a84d9e861329b659e55ba6f3755ed2ddaf"
+        },
+        {
+          "file": "17_proposed_ci.svg",
+          "sha256": "d14169498a5f67c5a80573bb04525a41b40ed75f9c038052c795762f2c4e1500"
+        },
+        {
+          "file": "18_proposed_docker.svg",
+          "sha256": "301c77247033898a826826d9f854f3acab17142ceab33d1c5b0dd7e4143aa7d6"
+        },
+        {
+          "file": "19_issues_roadmap.svg",
+          "sha256": "c657b6721666dc8ad84ada12c4d6b462988e2d9e4a52505d4683b9ebffb5e8c0"
+        },
+        {
+          "file": "20_summary_qa.svg",
+          "sha256": "cc1dd3adad30d62ecc85bf1d908b9098561b5aba49fa6e0a0adb9953b1bdcbb3"
+        }
+      ]
+    },
+    "authoring_roundtrip": null
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "slides": 20,
+    "notes": 20,
+    "masters": 1,
+    "layouts": 1
+  },
+  "checks": {
+    "zip_integrity": "passed",
+    "slide_count": "passed",
+    "internal_relationships": "enforced-at-build",
+    "structured_package": "not-applicable",
+    "transitions": "enforced-at-build",
+    "animations": "enforced-at-build",
+    "project_svg_contract": "enforced-at-build",
+    "compatibility_normalization": "not-applicable",
+    "authoring_roundtrip": "not-applicable",
+    "quality_gate": "passed",
+    "quality_warnings": "warning",
+    "template_tokens": "passed",
+    "external_images": "passed",
+    "font_portability": "warning"
+  },
+  "quality": {
+    "status": "loaded",
+    "path": "/mnt/4tbhdd/Git/UmmIt Kin/HKMU/Software Engineering/Group Project/Progress Review/projects/group56_progress_review_dark/validation/svg_quality_report.json",
+    "schema": "ppt-master.svg-quality-report.v1",
+    "stage": "final",
+    "source_match": "passed",
+    "source_fingerprint": {
+      "algorithm": "sha256",
+      "digest": "3ba32ea1101f3d51162008008d8c8ca23c72a718250393aa1b5fc9ebeab763b7",
+      "file_count": 20,
+      "files": [
+        {
+          "file": "01_cover.svg",
+          "sha256": "0e84ca9e9161a35432e4ebfc0ee8885f141b55fd950e0ef34d254902d6a283aa"
+        },
+        {
+          "file": "02_agenda.svg",
+          "sha256": "82ea4131bcc72a86f5a1d9d1ab8754ff8be8cb359c6b85e4b0d9e29aadfe5391"
+        },
+        {
+          "file": "03_problem_users.svg",
+          "sha256": "517d499e1f3fa026dfd33ef0ffa031243046c9211e634dfba9e9f47c613b358d"
+        },
+        {
+          "file": "04_functional_requirements.svg",
+          "sha256": "a55e2872833d1e47d199656c8f6daee8961e37a059b4e863a234b6d006360562"
+        },
+        {
+          "file": "05_nonfunctional_requirements.svg",
+          "sha256": "4c1997dcf8ee23c09d64cf17c42a556037af0761ba75ca3cd5ce0225e15b4c29"
+        },
+        {
+          "file": "06_architecture.svg",
+          "sha256": "0599fb64a22bc840de966ad355cc97bca1d8e8bb6d5915a901ef40679e63b038"
+        },
+        {
+          "file": "07_design_alternatives.svg",
+          "sha256": "b990a03ddd33e1069e8a79ece8a391ae1d3e3824a98aa5998d596598b419d3d9"
+        },
+        {
+          "file": "08_component_structure.svg",
+          "sha256": "fd239a7e7d0e3118ef6289b3a36c986de28b2197546e8a24b839f30ddca1fb10"
+        },
+        {
+          "file": "09_data_model.svg",
+          "sha256": "58203c4b09b6c219c7edd785333c7b20698af43e5d5c7aa7323a768df6dc9a49"
+        },
+        {
+          "file": "10_search_sequence.svg",
+          "sha256": "a6566528b9956e2dfb219673931fee6a07a998d9f79334ec676cdb2c7e6d142a"
+        },
+        {
+          "file": "11_tech_stack.svg",
+          "sha256": "f04bbab74ed72c4c64e3ae728b6ed435c7af094c828194a0280fb7c5100ff184"
+        },
+        {
+          "file": "12_live_screens.svg",
+          "sha256": "f8f656c9764e3e73f2368610ee274ed12366498602ef9ca9b9ea7e1bdd0f908b"
+        },
+        {
+          "file": "13_demo.svg",
+          "sha256": "17949bd9409d36fd4f83c7bc7ca1e2553e77703688a8c990e7d185880bea01e7"
+        },
+        {
+          "file": "14_testing.svg",
+          "sha256": "bb91959fb161df32cf4ed55960d82f7ceebaea36dd7c6f84f768d6e4fd1e7348"
+        },
+        {
+          "file": "15_git_workflow.svg",
+          "sha256": "23281afa205d4123644ff4f6d9d9b4cd863ddb9cc20f181ef828f8eae4fab260"
+        },
+        {
+          "file": "16_cicd_today.svg",
+          "sha256": "88f19ef3f14dd02d7fea1e68112033a84d9e861329b659e55ba6f3755ed2ddaf"
+        },
+        {
+          "file": "17_proposed_ci.svg",
+          "sha256": "d14169498a5f67c5a80573bb04525a41b40ed75f9c038052c795762f2c4e1500"
+        },
+        {
+          "file": "18_proposed_docker.svg",
+          "sha256": "301c77247033898a826826d9f854f3acab17142ceab33d1c5b0dd7e4143aa7d6"
+        },
+        {
+          "file": "19_issues_roadmap.svg",
+          "sha256": "c657b6721666dc8ad84ada12c4d6b462988e2d9e4a52505d4683b9ebffb5e8c0"
+        },
+        {
+          "file": "20_summary_qa.svg",
+          "sha256": "cc1dd3adad30d62ecc85bf1d908b9098561b5aba49fa6e0a0adb9953b1bdcbb3"
+        }
+      ]
+    },
+    "summary": {
+      "total": 20,
+      "passed": 0,
+      "warnings": 20,
+      "errors": 0
+    },
+    "categories": {
+      "blocking": {
+        "count": 0,
+        "issues": []
+      },
+      "introduced": {
+        "count": 39,
+        "issues": [
+          {
+            "file": "01_cover.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "02_agenda.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#A39E96'; footer:font-family None -> 'Aptos Mono, Consolas, Courier New, monospace'; footer:font-size None -> '11' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "02_agenda.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "03_problem_users.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#A39E96'; footer:font-family None -> 'Aptos Mono, Consolas, Courier New, monospace'; footer:font-size None -> '11' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "03_problem_users.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "04_functional_requirements.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#A39E96'; footer:font-family None -> 'Aptos Mono, Consolas, Courier New, monospace'; footer:font-size None -> '11' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "04_functional_requirements.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "05_nonfunctional_requirements.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (21 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): grid-rules:fill None -> 'none'; grid-rules:stroke-linecap None -> 'round'; grid-rules:stroke-width None -> '1' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "05_nonfunctional_requirements.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "06_architecture.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#A39E96'; footer:font-family None -> 'Aptos Mono, Consolas, Courier New, monospace'; footer:font-size None -> '11' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "06_architecture.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "07_design_alternatives.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#A39E96'; footer:font-family None -> 'Aptos Mono, Consolas, Courier New, monospace'; footer:font-size None -> '11' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "07_design_alternatives.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "08_component_structure.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#A39E96'; footer:font-family None -> 'Aptos Mono, Consolas, Courier New, monospace'; footer:font-size None -> '11' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "08_component_structure.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "09_data_model.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#A39E96'; footer:font-family None -> 'Aptos Mono, Consolas, Courier New, monospace'; footer:font-size None -> '11' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "09_data_model.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "10_search_sequence.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#A39E96'; footer:font-family None -> 'Aptos Mono, Consolas, Courier New, monospace'; footer:font-size None -> '11' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "10_search_sequence.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "11_tech_stack.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#A39E96'; footer:font-family None -> 'Aptos Mono, Consolas, Courier New, monospace'; footer:font-size None -> '11' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "11_tech_stack.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "12_live_screens.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#A39E96'; footer:font-family None -> 'Aptos Mono, Consolas, Courier New, monospace'; footer:font-size None -> '11' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "12_live_screens.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "13_demo.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#A39E96'; footer:font-family None -> 'Aptos Mono, Consolas, Courier New, monospace'; footer:font-size None -> '11' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "13_demo.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "14_testing.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#A39E96'; footer:font-family None -> 'Aptos Mono, Consolas, Courier New, monospace'; footer:font-size None -> '11' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "14_testing.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "15_git_workflow.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#A39E96'; footer:font-family None -> 'Aptos Mono, Consolas, Courier New, monospace'; footer:font-size None -> '11' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "15_git_workflow.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "16_cicd_today.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#A39E96'; footer:font-family None -> 'Aptos Mono, Consolas, Courier New, monospace'; footer:font-size None -> '11' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "16_cicd_today.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "17_proposed_ci.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#A39E96'; footer:font-family None -> 'Aptos Mono, Consolas, Courier New, monospace'; footer:font-size None -> '11' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "17_proposed_ci.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "18_proposed_docker.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#A39E96'; footer:font-family None -> 'Aptos Mono, Consolas, Courier New, monospace'; footer:font-size None -> '11' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "18_proposed_docker.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "19_issues_roadmap.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#A39E96'; footer:font-family None -> 'Aptos Mono, Consolas, Courier New, monospace'; footer:font-size None -> '11' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "19_issues_roadmap.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "20_summary_qa.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): footer:fill None -> '#A39E96'; footer:font-family None -> 'Aptos Mono, Consolas, Courier New, monospace'; footer:font-size None -> '11' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "20_summary_qa.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          }
+        ]
+      },
+      "inherited": {
+        "count": 0,
+        "issues": []
+      },
+      "source-import": {
+        "count": 0,
+        "summary": {
+          "warning_count": 0,
+          "by_code": {}
+        }
+      }
+    }
+  },
+  "resources": {
+    "unresolved_template_tokens": [],
+    "fonts": {
+      "stacks": [
+        "Aptos Mono, Consolas, Courier New, monospace",
+        "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
+        "Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+      ],
+      "generic_only_stacks": [],
+      "unsafe_exported_faces": [
+        {
+          "stack": "Aptos Mono, Consolas, Courier New, monospace",
+          "role": "latin",
+          "typeface": "Aptos Mono"
+        },
+        {
+          "stack": "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
+          "role": "latin",
+          "typeface": "Avenir Next LT Pro Demi"
+        },
+        {
+          "stack": "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "role": "latin",
+          "typeface": "Avenir Next LT Pro"
+        }
+      ]
+    },
+    "images": {
+      "data_uri": 0,
+      "local": 9,
+      "external": 0,
+      "external_references": []
+    }
+  },
+  "export_policy": {
+    "project_svg_contract": "strict",
+    "dangerous_normalization_count": 0
+  },
+  "deck_motion": {
+    "transition": {
+      "effect": "fade",
+      "effect_options": {},
+      "duration": 0.4,
+      "auto_advance": null,
+      "sound": null
+    },
+    "animation": {
+      "effect": "none",
+      "effect_request": null,
+      "duration": 0.4,
+      "stagger": 0.5,
+      "trigger": "after-previous"
+    },
+    "cli_overrides": {
+      "transition": false,
+      "transition_duration": false,
+      "auto_advance": false,
+      "transition_sound": false,
+      "animation": false,
+      "animation_duration": false,
+      "animation_stagger": false,
+      "animation_trigger": false
+    },
+    "narration_timings": false
+  },
+  "backup_path": "/mnt/4tbhdd/Git/UmmIt Kin/HKMU/Software Engineering/Group Project/Progress Review/projects/group56_progress_review_dark/backup/20261116_232234/svg_output",
+  "conversion_trace_path": null
+}

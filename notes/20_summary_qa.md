@@ -1,0 +1,1 @@
+[Speaker A · 9:30] To sum up, we have built the requirements, the design, a working static store with tests and automatic deploys. The compatibility checker is in review. Next come the CI gate, Docker, an issues board, and then the cart, API and payments. Thank you. We are happy to take your questions.

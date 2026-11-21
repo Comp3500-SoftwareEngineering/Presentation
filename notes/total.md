@@ -1,0 +1,117 @@
+# 01_cover
+
+[Speaker A · 0:00] Good morning. We are Group 56, and our project is a PC parts storefront. It is already live at website dot ummit dot workers dot dev. In the next ten minutes we will go through how we built it, one software engineering activity at a time.
+
+---
+
+# 02_agenda
+
+[Speaker A] Our talk follows the lifecycle from the course. We start with requirements, then design, then implementation with a short live demo. After that we cover testing and our team process, and we finish with how the system will evolve.
+
+---
+
+# 03_problem_users
+
+[Speaker B · 0:30] First, the problem. Our users are first-time PC builders, people upgrading one part, and Hong Kong shoppers who search in English or Chinese. Today the specs are scattered across shops, and the same part is spelled in many ways, like RTX4070 with or without a space. Our answer is one catalogue with thirty-two parts in eight categories, one spec format, and a search that ignores spelling and spacing.
+
+---
+
+# 04_functional_requirements
+
+[Speaker B] We wrote our functional requirements as user stories, using the template you see at the top. There are five. Shoppers see new arrivals first. Builders can filter by category. Search accepts any spelling or Chinese. Every product has its own detail page. And the store fits a phone screen. Every feature we built comes from one of these stories.
+
+---
+
+# 05_nonfunctional_requirements
+
+[Speaker B] We also set four quality goals, and each one has a check. Performance: pages are pre-built static HTML on a CDN. Usability: the grid changes between one, two and four columns, and touch targets are at least forty-four pixels, which our browser test checks. Accessibility: skip link, alt text and keyboard navigation. Maintainability: all products live in one typed file, and the TypeScript check must pass.
+
+---
+
+# 06_architecture
+
+[Speaker C · 2:00] Now the design. We reused the five-zone layout from our Assignment 1 architecture, but cut it down to what a store really needs. The browser talks to Cloudflare, which gives us DNS, CDN, a firewall and Workers to serve the site. Those parts are built. The API with a database, and external services like a payment gateway and a courier, are dashed because they are still planned. At the bottom, GitHub, automatic deploys and tests are already running.
+
+---
+
+# 07_design_alternatives
+
+[Speaker C] Before writing the real site, we built three prototypes. A was a catalogue that groups parts by role. B was a workbench that shows one build sheet at a time, but it was too narrow for browsing. C was a system map that shows how parts connect, but it was too complex for version one. We chose A because it fits our user stories best. C's idea is coming back as the compatibility checker.
+
+---
+
+# 08_component_structure
+
+[Speaker C] The site is built from six components. BaseLayout wraps every page and holds the header, the category navigation, the product grid and the footer. PartIcon sits inside the grid and shows an icon when a product has no photo. On the right is our home page code: the same ProductGrid component, given the latest products. The catalogue page reuses it with different data.
+
+---
+
+# 09_data_model
+
+[Speaker D · 3:30] All the data comes from one typed list. This is the Product interface. Each product belongs to one of eight categories, and there are thirty-two products. Optional fields like image and latest let us mark new arrivals. Because it is TypeScript, a missing field fails before the build. The product name also becomes the URL, so every product gets its own page automatically.
+
+---
+
+# 10_search_sequence
+
+[Speaker D] Here is how a search works. The user types, maybe in full-width characters. We normalize the text: same character width, lowercase, symbols removed. Then every word in the query must match. The highlighted line is that rule. The grid then shows only the matches. The category filter on the right uses the same grid with a query parameter.
+
+---
+
+# 11_tech_stack
+
+[Speaker D · 4:30] Our stack has four tools. Astro builds every page to static HTML. UnoCSS gives us utility classes and ships only the CSS we use. Bun installs, tests and builds quickly. Cloudflare serves the site worldwide. One command, bun run build, produces the whole static site.
+
+---
+
+# 12_live_screens
+
+[Speaker D] These four screens are live today: the home page, the catalogue with filter and search, the product detail page, and the mobile layout. Each one maps to a user story. If the Wi-Fi fails, we will present from these screenshots.
+
+---
+
+# 13_demo
+
+[Speaker E · 5:00] Let us show it live. Open website dot ummit dot workers dot dev. One, the home page shows new arrivals. Two, click Graphics cards to filter. Three, type 4070 in full-width characters and show it still finds the RTX 4070 SUPER. Four, open the product page. Five, narrow the window to phone width. If the network fails, go back one slide and use the screenshots. Keep this to two minutes.
+
+---
+
+# 14_testing
+
+[Speaker E · 7:00] We test the riskiest logic automatically. Unit tests check that search handles spelling, word order, full-width and Chinese text, and rejects script input. They also check that every product has a unique URL. A browser test checks four screen widths, no sideways scrolling and forty-four-pixel buttons. Our last run: four pass, zero fail.
+
+---
+
+# 15_git_workflow
+
+[Speaker F · 7:30] Every change goes through a pull request. We branch, commit, then pull with rebase before we push. That rule stops unexpected merge conflicts on main. Then we open a pull request and review it before merging. A real example is pull request three, the compatibility checker: twenty files and over fourteen hundred new lines, now in review.
+
+---
+
+# 16_cicd_today
+
+[Speaker F] Deployment is already automatic. When a commit lands on main, Cloudflare Workers Builds picks it up, runs the build and puts the new version live. We have twenty-one commits on main so far. Tests do not block a deploy yet, and our next steps fix that.
+
+---
+
+# 17_proposed_ci
+
+[Speaker F · 8:30] These next three slides are proposals that are not in the repository yet. First, a GitHub Actions workflow. On every pull request it installs, type-checks, runs the tests and builds. If a test fails, the merge is blocked, so Workers Builds only deploys code that passed.
+
+---
+
+# 18_proposed_docker
+
+[Speaker F] Second, a Dockerfile with two stages. Stage one uses Bun to build the site. Stage two copies only the built files into a small nginx image. Every member gets the same environment without installing anything, and it can run next to the planned API container.
+
+---
+
+# 19_issues_roadmap
+
+[Speaker F] Third, we will track the roadmap as GitHub issues, one per feature, on one board. To do: shopping cart, API and database, payment gateway, the CI workflow and the Dockerfile. In progress: the compatibility checker. Done: catalogue and search, category filter, responsive layout, and tests.
+
+---
+
+# 20_summary_qa
+
+[Speaker A · 9:30] To sum up, we have built the requirements, the design, a working static store with tests and automatic deploys. The compatibility checker is in review. Next come the CI gate, Docker, an issues board, and then the cart, API and payments. Thank you. We are happy to take your questions.

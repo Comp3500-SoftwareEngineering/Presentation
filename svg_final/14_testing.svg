@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Avenir Next LT Pro, Segoe UI, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1F1D1B" />
+  <g id="paper-grain" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" fill="#8A847B" fill-opacity="0.35"><circle cx="1166" cy="31" r="1" /><circle cx="1091" cy="328" r="1.2" /><circle cx="881" cy="256" r="0.8" /><circle cx="787" cy="653" r="0.8" /><circle cx="710" cy="678" r="1" /><circle cx="1195" cy="232" r="0.8" /><circle cx="1192" cy="235" r="0.8" /><circle cx="1211" cy="590" r="0.8" /><circle cx="807" cy="51" r="0.8" /><circle cx="809" cy="272" r="0.8" /><circle cx="212" cy="649" r="0.8" /><circle cx="1164" cy="243" r="1" /><circle cx="398" cy="414" r="0.8" /><circle cx="149" cy="239" r="1.2" /><circle cx="389" cy="214" r="0.8" /><circle cx="296" cy="582" r="1" /><circle cx="759" cy="25" r="1.2" /><circle cx="91" cy="617" r="1" /><circle cx="21" cy="601" r="1.2" /><circle cx="21" cy="558" r="1.2" /><circle cx="221" cy="644" r="1" /><circle cx="808" cy="388" r="1" /><circle cx="781" cy="218" r="1.2" /><circle cx="971" cy="583" r="1" /><circle cx="110" cy="236" r="0.8" /><circle cx="723" cy="498" r="0.8" /><circle cx="39" cy="215" r="1" /><circle cx="309" cy="616" r="1" /><path d="M 0 182 C 214 172 394 190 604 178 C 854 166 1032 186 1280 172" fill="none" stroke="#8A847B" stroke-opacity="0.18" stroke-width="1" /><path d="M 0 534 C 238 520 438 544 686 526 C 898 510 1068 530 1280 516" fill="none" stroke="#8A847B" stroke-opacity="0.14" stroke-width="1" /></g>
+  <g id="header" data-pptx-bounds="64 44 1152 100">
+    <rect x="64" y="52" width="4" height="16" fill="#8FA3B8" />
+    <text x="76" y="64" fill="#A39E96" font-family="Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif" font-size="16">04  Testing</text>
+    <text x="64" y="124" font-size="38" font-family="Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif" fill="#E8E4DC">Tests check search, routes and layout</text>
+  </g>
+  <g id="unit-tests" data-pptx-bounds="64 168 500 232">
+    <text x="64" y="196" fill="#8FA3B8" font-family="Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif" font-size="14">Unit tests · bun test</text>
+    <path d="M 64 210 Q 314.4 211.1 560 210" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="2" />
+    <text fill="#E8E4DC" font-size="20" x="64" y="246">Search: spelling, word order,</text><text fill="#E8E4DC" font-size="20" x="64" y="276">full-width and Chinese text</text><text fill="#E8E4DC" font-size="20" x="64" y="306">Rejects &lt;script&gt; input</text><text fill="#E8E4DC" font-size="20" x="64" y="336">Every product has a unique URL</text><text fill="#E8E4DC" font-size="20" x="64" y="366">Every category is known</text></g>
+  <g id="browser-tests" data-pptx-bounds="64 412 500 220">
+    <text x="64" y="440" fill="#8FA3B8" font-family="Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif" font-size="14">Browser test · agent-browser</text>
+    <path d="M 64 454 Q 308.0 452.6 560 454" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1" />
+    <text fill="#E8E4DC" font-size="20" x="64" y="490">Search without a page reload</text><text fill="#E8E4DC" font-size="20" x="64" y="520">4 widths: 320, 390, 768, 1440 px</text><text fill="#E8E4DC" font-size="20" x="64" y="550">No sideways scroll, right columns</text><text fill="#E8E4DC" font-size="20" x="64" y="580">Mobile buttons at least 44 px</text></g>
+  <g id="code-test" data-pptx-bounds="596 168 624 456">
+    <rect x="600" y="176" width="616" height="440" fill="#2B2926" />
+    <text x="624" y="208" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="13" fill="#A39E96">tests/catalogue.test.mjs · simplified</text>
+    <rect x="600" y="286" width="616" height="28" fill="#8FA3B8" fill-opacity="0.12" />
+    <rect x="600" y="286" width="4" height="28" fill="#8FA3B8" />
+    <text fill="#E8E4DC" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" x="624" y="248"><tspan><tspan fill="#8FA3B8">test</tspan>('search matches spelling and Chinese', () =&gt; {</tspan></text><text fill="#E8E4DC" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" x="624" y="276">  ok(matchesSearch('RTX 4070 SUPER', 'super 4070'));</text><text fill="#E8E4DC" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" x="624" y="304" font-weight="bold">  ok(matchesSearch('RTX 4070 SUPER', 'ＲＴＸ４０７０'));</text><text fill="#E8E4DC" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" x="624" y="332">  ok(matchesSearch('顯示卡 GPU', '顯示卡'));</text><text fill="#E8E4DC" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" x="624" y="360">  ok(!matchesSearch('RTX 4070 SUPER', '&lt;script&gt;'));</text><text fill="#E8E4DC" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" x="624" y="388">});</text><path d="M 624 430 Q 901.6 430.3 1192 430" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1" />
+    <text x="624" y="468" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC">$ bun test</text>
+    <text x="624" y="514" font-size="42" font-family="Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif" fill="#8FA3B8">4 pass<tspan font-size="20" font-weight="normal" fill="#A39E96">  0 fail · 76 ms</tspan></text>
+    <text x="624" y="596" font-size="14" fill="#A39E96">Run on 16 Nov 2026</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
+    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">14 / 20</text>
+  </g>
+</svg>

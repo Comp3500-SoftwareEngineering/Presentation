@@ -1,0 +1,1 @@
+[Speaker E · 7:00] We test the riskiest logic automatically. Unit tests check that search handles spelling, word order, full-width and Chinese text, and rejects script input. They also check that every product has a unique URL. A browser test checks four screen widths, no sideways scrolling and forty-four-pixel buttons. Our last run: four pass, zero fail.

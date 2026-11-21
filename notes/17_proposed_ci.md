@@ -1,0 +1,1 @@
+[Speaker F · 8:30] These next three slides are proposals that are not in the repository yet. First, a GitHub Actions workflow. On every pull request it installs, type-checks, runs the tests and builds. If a test fails, the merge is blocked, so Workers Builds only deploys code that passed.

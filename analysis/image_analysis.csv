@@ -1,0 +1,9 @@
+No,Filename,Width,Height,AspectRatio,PixelAspectRatio,SourceDisplayRatio,RatioSource,Format,HasTransparentPixels,UsageCount,DisplayRatioVariants,AssetKind,SvgRenderable,PptxNativeSupported,SizeKB,Category
+1,proto_A.png,1440,900,1.60,1.60,,native,PNG,False,1,,bitmap,True,True,107.5,Wide landscape
+2,proto_B.png,1440,900,1.60,1.60,,native,PNG,False,1,,bitmap,True,True,55.6,Wide landscape
+3,proto_C.png,1440,900,1.60,1.60,,native,PNG,False,1,,bitmap,True,True,76.9,Wide landscape
+4,site_catalogue.png,1440,900,1.60,1.60,,native,PNG,False,1,,bitmap,True,True,229.4,Wide landscape
+5,site_filter.png,1440,900,1.60,1.60,,native,PNG,False,1,,bitmap,True,True,200.5,Wide landscape
+6,site_home.png,1440,900,1.60,1.60,,native,PNG,False,1,,bitmap,True,True,273.0,Wide landscape
+7,site_mobile.png,390,844,0.46,0.46,,native,PNG,False,1,,bitmap,True,True,101.4,Portrait
+8,site_product.png,1440,900,1.60,1.60,,native,PNG,False,1,,bitmap,True,True,228.5,Wide landscape

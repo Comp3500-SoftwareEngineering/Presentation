@@ -1,0 +1,1 @@
+[Speaker F · 7:30] Every change goes through a pull request. We branch, commit, then pull with rebase before we push. That rule stops unexpected merge conflicts on main. Then we open a pull request and review it before merging. A real example is pull request three, the compatibility checker: twenty files and over fourteen hundred new lines, now in review.

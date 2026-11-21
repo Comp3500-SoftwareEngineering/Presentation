@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Avenir Next LT Pro, Segoe UI, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1F1D1B" />
+  <g id="paper-grain" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" fill="#8A847B" fill-opacity="0.35"><circle cx="1166" cy="31" r="1" /><circle cx="1091" cy="328" r="1.2" /><circle cx="881" cy="256" r="0.8" /><circle cx="787" cy="653" r="0.8" /><circle cx="710" cy="678" r="1" /><circle cx="1195" cy="232" r="0.8" /><circle cx="1192" cy="235" r="0.8" /><circle cx="1211" cy="590" r="0.8" /><circle cx="807" cy="51" r="0.8" /><circle cx="809" cy="272" r="0.8" /><circle cx="212" cy="649" r="0.8" /><circle cx="1164" cy="243" r="1" /><circle cx="398" cy="414" r="0.8" /><circle cx="149" cy="239" r="1.2" /><circle cx="389" cy="214" r="0.8" /><circle cx="296" cy="582" r="1" /><circle cx="759" cy="25" r="1.2" /><circle cx="91" cy="617" r="1" /><circle cx="21" cy="601" r="1.2" /><circle cx="21" cy="558" r="1.2" /><circle cx="221" cy="644" r="1" /><circle cx="808" cy="388" r="1" /><circle cx="781" cy="218" r="1.2" /><circle cx="971" cy="583" r="1" /><circle cx="110" cy="236" r="0.8" /><circle cx="723" cy="498" r="0.8" /><circle cx="39" cy="215" r="1" /><circle cx="309" cy="616" r="1" /><path d="M 0 182 C 214 172 394 190 604 178 C 854 166 1032 186 1280 172" fill="none" stroke="#8A847B" stroke-opacity="0.18" stroke-width="1" /><path d="M 0 534 C 238 520 438 544 686 526 C 898 510 1068 530 1280 516" fill="none" stroke="#8A847B" stroke-opacity="0.14" stroke-width="1" /></g>
+  <g id="header" data-pptx-bounds="64 44 1152 100">
+    <rect x="64" y="52" width="4" height="16" fill="#8FA3B8" />
+    <text x="76" y="64" fill="#A39E96" font-family="Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif" font-size="16">02  Design · Components</text>
+    <text x="64" y="124" font-size="38" font-family="Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif" fill="#E8E4DC">Pages are built from six components</text>
+  </g>
+  <g id="component-tree" data-pptx-bounds="64 168 540 456">
+    <path d="M 64.3 177.0 L 325.2 175.3 L 324.6 228.5 L 63.9 228.5 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#8FA3B8" stroke-width="2" />
+    <text x="84" y="209" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" font-weight="bold" fill="#E8E4DC">BaseLayout</text>
+    <text x="340" y="209" font-size="14" fill="#A39E96">wraps every page</text>
+    <path d="M 100 228 Q 98.1 382.2 100 530" fill="none" stroke-linecap="round" stroke="#E8E4DC" stroke-width="1.5" />
+    <path d="M 100 270 Q 119.2 269.7 140 270" fill="none" stroke-linecap="round" stroke="#E8E4DC" stroke-width="1.5" />
+    <rect x="140" y="250" width="220" height="40" fill="#2B2926" />
+    <text x="156" y="276" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC">SiteHeader</text>
+    <text x="376" y="276" font-size="14" fill="#A39E96">logo, search box</text>
+    <path d="M 100 334 Q 115.2 334.5 140 334" fill="none" stroke-linecap="round" stroke="#E8E4DC" stroke-width="1.5" />
+    <rect x="140" y="314" width="220" height="40" fill="#2B2926" />
+    <text x="156" y="340" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC">CategoryNav</text>
+    <text x="376" y="340" font-size="14" fill="#A39E96">8 category links</text>
+    <path d="M 100 398 Q 128.0 399.1 140 398" fill="none" stroke-linecap="round" stroke="#E8E4DC" stroke-width="1.5" />
+    <rect x="140" y="378" width="220" height="40" fill="#2B2926" />
+    <text x="156" y="404" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC">ProductGrid</text>
+    <text x="376" y="404" font-size="14" fill="#A39E96">cards or list view</text>
+    <path d="M 176 418 Q 175.4 433.6 176 462" fill="none" stroke-linecap="round" stroke="#E8E4DC" stroke-width="1.5" />
+    <path d="M 176 462 Q 195.2 463.6 216 462" fill="none" stroke-linecap="round" stroke="#E8E4DC" stroke-width="1.5" />
+    <rect x="216" y="442" width="180" height="40" fill="#2B2926" />
+    <text x="232" y="468" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC">PartIcon</text>
+    <text x="412" y="468" font-size="14" fill="#A39E96">icon if no photo</text>
+    <path d="M 100 530 Q 120.8 530.3 140 530" fill="none" stroke-linecap="round" stroke="#E8E4DC" stroke-width="1.5" />
+    <rect x="140" y="510" width="220" height="40" fill="#2B2926" />
+    <text x="156" y="536" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC">SiteFooter</text>
+    <text x="376" y="536" font-size="14" fill="#A39E96">links, credits</text>
+    <text x="64" y="600" font-size="14" fill="#B9B2A6">Used by 3 pages: index · products · products/[slug]</text>
+  </g>
+  <g id="code-index" data-pptx-bounds="636 168 584 456">
+    <rect x="640" y="176" width="576" height="440" fill="#2B2926" />
+    <text x="664" y="208" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="13" fill="#A39E96">src/pages/index.astro · simplified</text>
+    <rect x="640" y="426" width="576" height="28" fill="#8FA3B8" fill-opacity="0.12" />
+    <rect x="640" y="426" width="4" height="28" fill="#8FA3B8" />
+    <text fill="#A39E96" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" x="664" y="248">---</text><text fill="#E8E4DC" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" x="664" y="276"><tspan><tspan fill="#8FA3B8">import</tspan> BaseLayout <tspan fill="#8FA3B8">from</tspan> '../layouts/BaseLayout.astro';</tspan></text><text fill="#E8E4DC" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" x="664" y="304"><tspan><tspan fill="#8FA3B8">import</tspan> ProductGrid <tspan fill="#8FA3B8">from</tspan> '../components/ProductGrid.astro';</tspan></text><text fill="#E8E4DC" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" x="664" y="332"><tspan><tspan fill="#8FA3B8">import</tspan> { latestProducts } <tspan fill="#8FA3B8">from</tspan> '../data/products';</tspan></text><text fill="#A39E96" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" x="664" y="360">---</text><text fill="#E8E4DC" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" x="664" y="388">&lt;BaseLayout&gt;</text><text fill="#E8E4DC" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" x="664" y="416">  &lt;CategoryNav horizontal /&gt;</text><text fill="#E8E4DC" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" x="664" y="444" font-weight="bold">  &lt;ProductGrid products={latestProducts} /&gt;</text><text fill="#E8E4DC" font-family="Aptos Mono, Consolas, Courier New, monospace" font-size="15" x="664" y="472">&lt;/BaseLayout&gt;</text><text x="664" y="596" font-size="14" fill="#A39E96">Each page passes its own data to the same grid</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
+    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">08 / 20</text>
+  </g>
+</svg>

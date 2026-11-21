@@ -1,0 +1,1 @@
+[Speaker F] Deployment is already automatic. When a commit lands on main, Cloudflare Workers Builds picks it up, runs the build and puts the new version live. We have twenty-one commits on main so far. Tests do not block a deploy yet, and our next steps fix that.
