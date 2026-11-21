@@ -14,12 +14,12 @@
     <text x="64" y="284" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">The pain</text>
     <path d="M 64 300 Q 328.0 298.9 600 300" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1" />
     <text x="64" y="364" font-size="42" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">RTX4070 ≠ RTX 4070</text>
-    <text font-size="20" fill="#E8E4DC" x="64" y="420">Specs are scattered across shops</text><text font-size="20" fill="#E8E4DC" x="64" y="450">The same part is spelled many ways</text><text font-size="20" fill="#E8E4DC" x="64" y="480">Comparing two GPUs takes many tabs</text></g>
+    <text fill="#E8E4DC" font-size="20" x="64" y="420">Specs are scattered across shops</text><text fill="#E8E4DC" font-size="20" x="64" y="450">The same part is spelled many ways</text><text fill="#E8E4DC" font-size="20" x="64" y="480">Comparing two GPUs takes many tabs</text></g>
   <g id="answer" data-pptx-bounds="676 260 540 340">
     <text x="676" y="284" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">Our answer</text>
     <path d="M 676 300 Q 949.2 300.6 1216 300" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="2" />
     <text x="676" y="364" font-size="42" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">One catalogue</text>
-    <text font-size="20" fill="#E8E4DC" x="676" y="420">32 parts in 8 categories, one spec format</text><text font-size="20" fill="#E8E4DC" x="676" y="450">Search that ignores spelling and spacing</text><text font-size="20" fill="#E8E4DC" x="676" y="480">Works on desktop and phone</text></g>
+    <text fill="#E8E4DC" font-size="20" x="676" y="420">32 parts in 8 categories, one spec format</text><text fill="#E8E4DC" font-size="20" x="676" y="450">Search that ignores spelling and spacing</text><text fill="#E8E4DC" font-size="20" x="676" y="480">Works on desktop and phone</text></g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">03 / 20</text>
   </g>

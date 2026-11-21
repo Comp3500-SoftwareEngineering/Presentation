@@ -15,22 +15,22 @@
   <g id="nfr-performance" data-pptx-bounds="64 184 560 208">
     <text x="64" y="216" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">NFR1 · Performance</text>
     <text x="64" y="262" font-size="24" font-weight="bold" fill="#E8E4DC">Pages load fast anywhere</text>
-    <text font-size="20" fill="#E8E4DC" x="64" y="300">Pre-built static HTML served from a CDN</text><text font-size="20" fill="#E8E4DC" x="64" y="330">No server work per request</text><text x="64" y="372" font-size="14" fill="#B9B2A6">Check: astro build output is plain HTML</text>
+    <text fill="#E8E4DC" font-size="20" x="64" y="300">Pre-built static HTML served from a CDN</text><text fill="#E8E4DC" font-size="20" x="64" y="330">No server work per request</text><text x="64" y="372" font-size="14" fill="#B9B2A6">Check: astro build output is plain HTML</text>
   </g>
   <g id="nfr-usability" data-pptx-bounds="664 184 552 208">
     <text x="664" y="216" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">NFR2 · Usability</text>
     <text x="664" y="262" font-size="24" font-weight="bold" fill="#E8E4DC">Fits every screen</text>
-    <text font-size="20" fill="#E8E4DC" x="664" y="300">1, 2 or 4 grid columns by width</text><text font-size="20" fill="#E8E4DC" x="664" y="330">Touch targets at least 44 px</text><text x="664" y="372" font-size="14" fill="#B9B2A6">Check: browser test at 320, 390, 768, 1440 px</text>
+    <text fill="#E8E4DC" font-size="20" x="664" y="300">1, 2 or 4 grid columns by width</text><text fill="#E8E4DC" font-size="20" x="664" y="330">Touch targets at least 44 px</text><text x="664" y="372" font-size="14" fill="#B9B2A6">Check: browser test at 320, 390, 768, 1440 px</text>
   </g>
   <g id="nfr-accessibility" data-pptx-bounds="64 416 560 208">
     <text x="64" y="448" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">NFR3 · Accessibility</text>
     <text x="64" y="494" font-size="24" font-weight="bold" fill="#E8E4DC">Usable without a mouse</text>
-    <text font-size="20" fill="#E8E4DC" x="64" y="532">Skip link, alt text on product images</text><text font-size="20" fill="#E8E4DC" x="64" y="562">Keyboard navigation everywhere</text><text x="64" y="604" font-size="14" fill="#B9B2A6">Check: manual keyboard walkthrough</text>
+    <text fill="#E8E4DC" font-size="20" x="64" y="532">Skip link, alt text on product images</text><text fill="#E8E4DC" font-size="20" x="64" y="562">Keyboard navigation everywhere</text><text x="64" y="604" font-size="14" fill="#B9B2A6">Check: manual keyboard walkthrough</text>
   </g>
   <g id="nfr-maintainability" data-pptx-bounds="664 416 552 208">
     <text x="664" y="448" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">NFR4 · Maintainability</text>
     <text x="664" y="494" font-size="24" font-weight="bold" fill="#E8E4DC">One place to change data</text>
-    <text font-size="20" fill="#E8E4DC" x="664" y="532">All products in one typed file</text><text font-size="20" fill="#E8E4DC" x="664" y="562">Small reusable components</text><text x="664" y="604" font-size="14" fill="#B9B2A6">Check: astro check (TypeScript) passes</text>
+    <text fill="#E8E4DC" font-size="20" x="664" y="532">All products in one typed file</text><text fill="#E8E4DC" font-size="20" x="664" y="562">Small reusable components</text><text x="664" y="604" font-size="14" fill="#B9B2A6">Check: astro check (TypeScript) passes</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">05 / 20</text>

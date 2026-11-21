@@ -15,7 +15,7 @@
     <path d="M 65.0 175.8 L 323.1 176.5 L 321.3 507.4 L 65.0 507.1 Z" stroke-linejoin="round" fill="none" stroke="#E8E4DC" stroke-width="1.5" />
     <text x="84" y="208" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">01  Browser</text>
     <text x="84" y="252" font-size="20" font-weight="bold" fill="#E8E4DC">Desktop + mobile</text>
-    <text font-size="14" fill="#A39E96" x="84" y="280">Any modern browser</text><text font-size="14" fill="#A39E96" x="84" y="301">Phones from 320 px wide</text><text x="84" y="486" fill="#E8E4DC" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">Built</text>
+    <text fill="#A39E96" font-size="14" x="84" y="280">Any modern browser</text><text fill="#A39E96" font-size="14" x="84" y="301">Phones from 320 px wide</text><text x="84" y="486" fill="#E8E4DC" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">Built</text>
   </g>
   <g id="zone-cloudflare" data-pptx-bounds="362 172 258 340">
     <path d="M 363.1 176.3 L 621.1 175.3 L 618.9 509.0 L 362.1 507.5 Z" stroke-linejoin="round" fill="none" stroke="#E8E4DC" stroke-width="1.5" />
