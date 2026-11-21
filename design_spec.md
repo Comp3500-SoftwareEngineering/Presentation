@@ -68,13 +68,13 @@
 
 | Role | Character (Reference) | Primary | English if non-English | Fallback tail |
 | --- | --- | --- | --- | --- |
-| Title | demi geometric sans | Avenir Next LT Pro Demi | Avenir Next LT Pro Demi | Segoe UI Semibold, Arial, sans-serif |
-| Body | clean geometric sans | Avenir Next LT Pro | Avenir Next LT Pro | Segoe UI, Arial, sans-serif |
-| Code | monospace | Aptos Mono | Aptos Mono | Consolas, Courier New, monospace |
+| Title | demi geometric sans | Shantell Sans (bold) | Shantell Sans | Segoe UI Semibold, Arial, sans-serif |
+| Body | clean geometric sans | Shantell Sans | Shantell Sans | Segoe UI, Arial, sans-serif |
+| Code | monospace | Comic Shanns Mono | Comic Shanns Mono | Consolas, Courier New, monospace |
 
-- **Title stack**: Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif
-- **Body stack**: Avenir Next LT Pro, Segoe UI, Arial, sans-serif
-- **Code stack**: Aptos Mono, Consolas, Courier New, monospace
+- **Title stack**: Shantell Sans, Segoe UI Semibold, Arial, sans-serif
+- **Body stack**: Shantell Sans, Segoe UI, Arial, sans-serif
+- **Code stack**: Comic Shanns Mono, Consolas, Courier New, monospace
 
 ### Font Size Hierarchy
 

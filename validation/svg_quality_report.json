@@ -4,88 +4,88 @@
   "target": "/mnt/4tbhdd/Git/Organizations/Comp3500-SoftwareEngineering/Presentation",
   "source_fingerprint": {
     "algorithm": "sha256",
-    "digest": "93632d14f8ca87e04a59a97738cd247b2605fc58288abef84645df67b9d25ce3",
+    "digest": "e77bd255c52b4aae4bac13dccde373ffda435f43bcb9031a3d4d5a130da0ecb0",
     "file_count": 20,
     "files": [
       {
         "file": "01_cover.svg",
-        "sha256": "dd60f12e8851e902d1a21e2f29c3dbf20f030447a42bca17b60bee6f72f1553f"
+        "sha256": "49f28581e82c93971754c711eae3eb9fb9bea57e6bd2530348bf80e4b230acfd"
       },
       {
         "file": "02_agenda.svg",
-        "sha256": "ac9ceebefb416c87742870bf212edcb7e4864f7075c213a08da20db96f19342f"
+        "sha256": "38c4a65e15f2e8ef4e193e64bbc110e853b841b4e6516e7c077ec780bda6c28c"
       },
       {
         "file": "03_problem_users.svg",
-        "sha256": "187d22c85e08567ba45b510c75b1e1f43c8ac6fac15868241d1779523b4bb7ef"
+        "sha256": "09be67807689227f2794fb2c9a699ff80777076a9bb464ebc13b34f75f00a211"
       },
       {
         "file": "04_functional_requirements.svg",
-        "sha256": "f5a0eebefad4cf1a43e22a0c9591388c6dea77a84a92c8942169f48453f8bdac"
+        "sha256": "8b0ee3be285457934661e9df753ccf6670a02b0d52251b91eb5c65cdb82726fb"
       },
       {
         "file": "05_nonfunctional_requirements.svg",
-        "sha256": "aa043947d5034166e9f2f5d786a7de48d702b230c4371e3345c8937cbf07bebc"
+        "sha256": "b9d5ca87f596d9688ca547bd228119874fbefc561857646005df51267382ba5a"
       },
       {
         "file": "06_architecture.svg",
-        "sha256": "f855566104b4d86c2281986a5e58da0aba83ed79f8223eed3315883932feb280"
+        "sha256": "dcf5e629562f7bc2f349c9140ca32f3e66646ae94d702d6fc089a17dd165e1fb"
       },
       {
         "file": "07_design_alternatives.svg",
-        "sha256": "c1018c463822aa36e432049fc406ebe9ca1fbb8ad853d552bad927369c3f59a2"
+        "sha256": "6bdfdab981112b97f2ea32a3fcb4ea1d162f42882f1a78f6eceff860d04bd98e"
       },
       {
         "file": "08_component_structure.svg",
-        "sha256": "bab62046f0b3230539c41147c3e6dd621c04a4270e2079fa8d497187552e9a19"
+        "sha256": "a8854238990f5259eddd9572230bd02d7bc6b7a8d007d0070f3eef0bacc0badf"
       },
       {
         "file": "09_data_model.svg",
-        "sha256": "5afd18b4b796bf906157f90dda2d4f1275d0ed493b62ad6ddff32a798d73bf81"
+        "sha256": "e908131a5f9de6818ac3c39eb5a1cbe0b9381f7272a0120f58ba906e77738a76"
       },
       {
         "file": "10_search_sequence.svg",
-        "sha256": "215d23825c6741818eedd594ea88be7f1be0eac0d227d1e768ee51a274e973b0"
+        "sha256": "5b2dfb68c3832926a49914c12eea380913be8cf87b5386b7c09b5419f9bce414"
       },
       {
         "file": "11_tech_stack.svg",
-        "sha256": "9208f71935d1be2cc574af0a3d6071bf22bf06a3a832f2eb9265bb725be650e6"
+        "sha256": "c7e372383c8cba392e45b914b43d03ad77b02d2e7900ab95854d52d01b090f35"
       },
       {
         "file": "12_live_screens.svg",
-        "sha256": "15bc9bf133ec211f5e08208e586d5d54ee41fe188d34cccc7712648647b0a700"
+        "sha256": "21ebdf746554100412e4d80c0db81fd69aa5a2e8905c0eb33c35705b9d580a7f"
       },
       {
         "file": "13_demo.svg",
-        "sha256": "e417b654e76171bcfc4dd9067001204c10dbc0573091a1da79e419e2d73eadc2"
+        "sha256": "ac7613bbb1c99ca5dfdccf821aed62ef86d8b4115dc6a0e9eb81cd4b5399d4a1"
       },
       {
         "file": "14_testing.svg",
-        "sha256": "9bbe7642329b03aff32efd837ba1c5240230be13d5bf1a78971d0b8a0f506896"
+        "sha256": "abd945c13cc3d6a246db8ab291e5f44dce2ecf33e4e485364b8621a5d6b13293"
       },
       {
         "file": "15_git_workflow.svg",
-        "sha256": "23ada76053666e69281e638aa85d2d701238ecd318f0c98c7ad5c3faba8cb092"
+        "sha256": "c39eb6166ac82c134163fa2961834912d9b34bb24cc845c081e26835318e61d5"
       },
       {
         "file": "16_cicd_today.svg",
-        "sha256": "1ae4233a397925c0d95c276ef81a1de166c731b3bb12a49a56663e66cb5112b0"
+        "sha256": "fba129ce79cce75fa9103c2833d0c88484ab349cfcef5b88487869cd8d0fbef3"
       },
       {
         "file": "17_proposed_ci.svg",
-        "sha256": "6b73947a5176dcdce4172b4d893fecce04f1d7b800972ce16acb45fa48071b71"
+        "sha256": "61ae7997087c95b50dce220f342b1c670e76f75d713238937851f6a42b4d244f"
       },
       {
         "file": "18_proposed_docker.svg",
-        "sha256": "85df982d5e10062125ba37d2869959953e545f6c8b4519f5c47c158b50e88a07"
+        "sha256": "db5566b2e801b7231ab07679cb405397c854eeed1bd7a5f7b2caf2340890c6fc"
       },
       {
         "file": "19_issues_roadmap.svg",
-        "sha256": "98d1d9febcf50c543a897b6fb60ee1a143e819c3b695eddfb1ddf08989198dc6"
+        "sha256": "e8448495a4d333cfffa6c74d372de881949982093fd5fb66fa610c501a535792"
       },
       {
         "file": "20_summary_qa.svg",
-        "sha256": "59dc8a07824ddf375cbf62ce343bbe54879a8307b536b993c15217ed579402dd"
+        "sha256": "aa6d6b2eed525102f194d28c206124f4906512934bbe26b72d71a26e373db121"
       }
     ]
   },
@@ -106,19 +106,19 @@
       "issues": [
         {
           "file": "01_cover.svg",
-          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
           "file": "02_agenda.svg",
-          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
           "file": "03_problem_users.svg",
-          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
           "file": "04_functional_requirements.svg",
-          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
           "file": "05_nonfunctional_requirements.svg",
@@ -126,31 +126,31 @@
         },
         {
           "file": "05_nonfunctional_requirements.svg",
-          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
           "file": "06_architecture.svg",
-          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
           "file": "07_design_alternatives.svg",
-          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
           "file": "08_component_structure.svg",
-          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
           "file": "09_data_model.svg",
-          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
           "file": "10_search_sequence.svg",
-          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
           "file": "11_tech_stack.svg",
-          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
           "file": "12_live_screens.svg",
@@ -158,11 +158,11 @@
         },
         {
           "file": "12_live_screens.svg",
-          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
           "file": "13_demo.svg",
-          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
           "file": "13_demo.svg",
@@ -170,31 +170,31 @@
         },
         {
           "file": "14_testing.svg",
-          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
           "file": "15_git_workflow.svg",
-          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
           "file": "16_cicd_today.svg",
-          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
           "file": "17_proposed_ci.svg",
-          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
           "file": "18_proposed_docker.svg",
-          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
           "file": "19_issues_roadmap.svg",
-          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
           "file": "20_summary_qa.svg",
-          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         }
       ]
     },
@@ -255,30 +255,7 @@
         "20_summary_qa.svg"
       ]
     },
-    "fonts": {
-      "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif": [
-        "01_cover.svg",
-        "02_agenda.svg",
-        "03_problem_users.svg",
-        "04_functional_requirements.svg",
-        "05_nonfunctional_requirements.svg",
-        "06_architecture.svg",
-        "07_design_alternatives.svg",
-        "08_component_structure.svg",
-        "09_data_model.svg",
-        "10_search_sequence.svg",
-        "11_tech_stack.svg",
-        "12_live_screens.svg",
-        "13_demo.svg",
-        "14_testing.svg",
-        "15_git_workflow.svg",
-        "16_cicd_today.svg",
-        "17_proposed_ci.svg",
-        "18_proposed_docker.svg",
-        "19_issues_roadmap.svg",
-        "20_summary_qa.svg"
-      ]
-    },
+    "fonts": {},
     "sizes": {
       "132": [
         "13_demo.svg"
@@ -289,14 +266,14 @@
     "scope": "informational-not-a-quota",
     "pages": 20,
     "totals": {
-      "text_elements": 331,
+      "text_elements": 348,
       "image_placements": 9,
       "icons": 0,
       "svg_geometry_elements": 775,
       "preset_shapes": 24,
       "page_frame_elements": 623,
       "marker_uses": 0,
-      "inline_emphasis_runs": 82,
+      "inline_emphasis_runs": 80,
       "gradient_uses": 0,
       "filter_uses": 0,
       "text_effects": 0
@@ -308,7 +285,7 @@
       "charts": 0,
       "tables": 0,
       "formulas": 0,
-      "inline_emphasis_runs": 14,
+      "inline_emphasis_runs": 13,
       "gradient_uses": 0,
       "filter_uses": 0,
       "text_effects": 0
@@ -318,10 +295,10 @@
       "circle": 560,
       "ellipse": 0,
       "line": 0,
-      "path": 134,
+      "path": 137,
       "polygon": 0,
       "polyline": 0,
-      "rect": 81
+      "rect": 78
     },
     "preset_names": {
       "chevron": 17,
@@ -354,7 +331,7 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
@@ -402,24 +379,20 @@
           }
         },
         "fonts": [
-          "Aptos Mono, Consolas, Courier New, monospace",
-          "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
-          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
+          "Comic Shanns Mono, Consolas, Courier New, monospace",
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
         ],
         "text_elements": 6,
         "tspan_elements": 1,
         "contextual_values": {
           "colors": [
             "#8A847B"
-          ],
-          "font_families": [
-            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "dd60f12e8851e902d1a21e2f29c3dbf20f030447a42bca17b60bee6f72f1553f"
+      "source_sha256": "49f28581e82c93971754c711eae3eb9fb9bea57e6bd2530348bf80e4b230acfd"
     },
     {
       "file": "02_agenda.svg",
@@ -427,7 +400,7 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
@@ -473,9 +446,8 @@
           }
         },
         "fonts": [
-          "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
-          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
         ],
         "text_elements": 22,
         "tspan_elements": 0,
@@ -483,14 +455,11 @@
           "colors": [
             "#8A847B",
             "#D9A3A3"
-          ],
-          "font_families": [
-            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "ac9ceebefb416c87742870bf212edcb7e4864f7075c213a08da20db96f19342f"
+      "source_sha256": "38c4a65e15f2e8ef4e193e64bbc110e853b841b4e6516e7c077ec780bda6c28c"
     },
     {
       "file": "03_problem_users.svg",
@@ -498,7 +467,7 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
@@ -544,9 +513,8 @@
           }
         },
         "fonts": [
-          "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
-          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
         ],
         "text_elements": 11,
         "tspan_elements": 5,
@@ -554,14 +522,11 @@
           "colors": [
             "#8A847B",
             "#D9A3A3"
-          ],
-          "font_families": [
-            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "187d22c85e08567ba45b510c75b1e1f43c8ac6fac15868241d1779523b4bb7ef"
+      "source_sha256": "09be67807689227f2794fb2c9a699ff80777076a9bb464ebc13b34f75f00a211"
     },
     {
       "file": "04_functional_requirements.svg",
@@ -569,7 +534,7 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
@@ -615,10 +580,9 @@
           }
         },
         "fonts": [
-          "Aptos Mono, Consolas, Courier New, monospace",
-          "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
-          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
+          "Comic Shanns Mono, Consolas, Courier New, monospace",
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
         ],
         "text_elements": 16,
         "tspan_elements": 8,
@@ -626,14 +590,11 @@
           "colors": [
             "#8A847B",
             "#D9A3A3"
-          ],
-          "font_families": [
-            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "f5a0eebefad4cf1a43e22a0c9591388c6dea77a84a92c8942169f48453f8bdac"
+      "source_sha256": "8b0ee3be285457934661e9df753ccf6670a02b0d52251b91eb5c65cdb82726fb"
     },
     {
       "file": "05_nonfunctional_requirements.svg",
@@ -642,7 +603,7 @@
       "errors": [],
       "warnings": [
         "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (12 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): grid-rules:fill None -> 'none'; grid-rules:stroke-linecap None -> 'round'; grid-rules:stroke-width None -> '1' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
@@ -688,9 +649,8 @@
           }
         },
         "fonts": [
-          "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
-          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
         ],
         "text_elements": 20,
         "tspan_elements": 4,
@@ -698,14 +658,11 @@
           "colors": [
             "#8A847B",
             "#D9A3A3"
-          ],
-          "font_families": [
-            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "aa043947d5034166e9f2f5d786a7de48d702b230c4371e3345c8937cbf07bebc"
+      "source_sha256": "b9d5ca87f596d9688ca547bd228119874fbefc561857646005df51267382ba5a"
     },
     {
       "file": "06_architecture.svg",
@@ -713,7 +670,7 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
@@ -761,9 +718,8 @@
           }
         },
         "fonts": [
-          "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
-          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
         ],
         "text_elements": 33,
         "tspan_elements": 4,
@@ -771,14 +727,11 @@
           "colors": [
             "#8A847B",
             "#D9A3A3"
-          ],
-          "font_families": [
-            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "f855566104b4d86c2281986a5e58da0aba83ed79f8223eed3315883932feb280"
+      "source_sha256": "dcf5e629562f7bc2f349c9140ca32f3e66646ae94d702d6fc089a17dd165e1fb"
     },
     {
       "file": "07_design_alternatives.svg",
@@ -786,7 +739,7 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
@@ -836,9 +789,8 @@
           }
         },
         "fonts": [
-          "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
-          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
         ],
         "text_elements": 12,
         "tspan_elements": 7,
@@ -846,14 +798,11 @@
           "colors": [
             "#8A847B",
             "#D9A3A3"
-          ],
-          "font_families": [
-            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "c1018c463822aa36e432049fc406ebe9ca1fbb8ad853d552bad927369c3f59a2"
+      "source_sha256": "6bdfdab981112b97f2ea32a3fcb4ea1d162f42882f1a78f6eceff860d04bd98e"
     },
     {
       "file": "08_component_structure.svg",
@@ -861,7 +810,7 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
@@ -907,10 +856,9 @@
           }
         },
         "fonts": [
-          "Aptos Mono, Consolas, Courier New, monospace",
-          "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
-          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
+          "Comic Shanns Mono, Consolas, Courier New, monospace",
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
         ],
         "text_elements": 20,
         "tspan_elements": 15,
@@ -918,14 +866,11 @@
           "colors": [
             "#8A847B",
             "#D9A3A3"
-          ],
-          "font_families": [
-            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "bab62046f0b3230539c41147c3e6dd621c04a4270e2079fa8d497187552e9a19"
+      "source_sha256": "a8854238990f5259eddd9572230bd02d7bc6b7a8d007d0070f3eef0bacc0badf"
     },
     {
       "file": "09_data_model.svg",
@@ -933,7 +878,7 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
@@ -979,10 +924,9 @@
           }
         },
         "fonts": [
-          "Aptos Mono, Consolas, Courier New, monospace",
-          "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
-          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
+          "Comic Shanns Mono, Consolas, Courier New, monospace",
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
         ],
         "text_elements": 20,
         "tspan_elements": 20,
@@ -990,14 +934,11 @@
           "colors": [
             "#8A847B",
             "#D9A3A3"
-          ],
-          "font_families": [
-            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "5afd18b4b796bf906157f90dda2d4f1275d0ed493b62ad6ddff32a798d73bf81"
+      "source_sha256": "e908131a5f9de6818ac3c39eb5a1cbe0b9381f7272a0120f58ba906e77738a76"
     },
     {
       "file": "10_search_sequence.svg",
@@ -1005,7 +946,7 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
@@ -1055,10 +996,9 @@
           }
         },
         "fonts": [
-          "Aptos Mono, Consolas, Courier New, monospace",
-          "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
-          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
+          "Comic Shanns Mono, Consolas, Courier New, monospace",
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
         ],
         "text_elements": 12,
         "tspan_elements": 18,
@@ -1066,14 +1006,11 @@
           "colors": [
             "#8A847B",
             "#D9A3A3"
-          ],
-          "font_families": [
-            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "215d23825c6741818eedd594ea88be7f1be0eac0d227d1e768ee51a274e973b0"
+      "source_sha256": "5b2dfb68c3832926a49914c12eea380913be8cf87b5386b7c09b5419f9bce414"
     },
     {
       "file": "11_tech_stack.svg",
@@ -1081,7 +1018,7 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
@@ -1127,10 +1064,9 @@
           }
         },
         "fonts": [
-          "Aptos Mono, Consolas, Courier New, monospace",
-          "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
-          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
+          "Comic Shanns Mono, Consolas, Courier New, monospace",
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
         ],
         "text_elements": 18,
         "tspan_elements": 12,
@@ -1138,14 +1074,11 @@
           "colors": [
             "#8A847B",
             "#D9A3A3"
-          ],
-          "font_families": [
-            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "9208f71935d1be2cc574af0a3d6071bf22bf06a3a832f2eb9265bb725be650e6"
+      "source_sha256": "c7e372383c8cba392e45b914b43d03ad77b02d2e7900ab95854d52d01b090f35"
     },
     {
       "file": "12_live_screens.svg",
@@ -1154,7 +1087,7 @@
       "errors": [],
       "warnings": [
         "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): backup-note:font-size None -> '14'; text[61]:font-size '14' -> None; text[62]:font-size '14' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
@@ -1205,9 +1138,8 @@
           }
         },
         "fonts": [
-          "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
-          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
         ],
         "text_elements": 11,
         "tspan_elements": 3,
@@ -1215,14 +1147,11 @@
           "colors": [
             "#8A847B",
             "#D9A3A3"
-          ],
-          "font_families": [
-            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "15bc9bf133ec211f5e08208e586d5d54ee41fe188d34cccc7712648647b0a700"
+      "source_sha256": "21ebdf746554100412e4d80c0db81fd69aa5a2e8905c0eb33c35705b9d580a7f"
     },
     {
       "file": "13_demo.svg",
@@ -1230,7 +1159,7 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif",
         "<text> (x=64, y=400; text='now, the demo.') exceeds <g id=\"demo-title\"> data-pptx-bounds on the horizontal axis: content (64.0, 287.8)-(1180.6, 446.2), container (64.0, 270.0)-(1164.0, 452.0), overflow horizontal 1.5%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈93.0 px per Latin char at 132px incl. headroom; ≈11 chars fit in 1100 px"
       ],
       "info": {
@@ -1277,19 +1206,15 @@
           }
         },
         "fonts": [
-          "Aptos Mono, Consolas, Courier New, monospace",
-          "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
-          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
+          "Comic Shanns Mono, Consolas, Courier New, monospace",
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
         ],
         "text_elements": 5,
         "tspan_elements": 0,
         "contextual_values": {
           "colors": [
             "#8A847B"
-          ],
-          "font_families": [
-            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         },
         "sparse_typography_sizes": {
@@ -1297,7 +1222,7 @@
         }
       },
       "passed": true,
-      "source_sha256": "e417b654e76171bcfc4dd9067001204c10dbc0573091a1da79e419e2d73eadc2"
+      "source_sha256": "ac7613bbb1c99ca5dfdccf821aed62ef86d8b4115dc6a0e9eb81cd4b5399d4a1"
     },
     {
       "file": "14_testing.svg",
@@ -1305,12 +1230,12 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 18,
+          "text_elements": 36,
           "images": {
             "placements": 0,
             "files": [],
@@ -1318,20 +1243,20 @@
           },
           "icons": 0,
           "effects": {
-            "inline_emphasis_runs": 2,
+            "inline_emphasis_runs": 0,
             "gradient_uses": 0,
             "filter_uses": 0,
             "text_effects": 0
           },
           "geometry": {
             "svg_elements": {
-              "rect": 5,
+              "rect": 2,
               "circle": 28,
               "ellipse": 0,
               "line": 0,
               "polyline": 0,
               "polygon": 0,
-              "path": 9
+              "path": 12
             },
             "preset_shapes": 0,
             "preset_names": {},
@@ -1351,25 +1276,20 @@
           }
         },
         "fonts": [
-          "Aptos Mono, Consolas, Courier New, monospace",
-          "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
-          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
         ],
-        "text_elements": 18,
-        "tspan_elements": 8,
+        "text_elements": 36,
+        "tspan_elements": 0,
         "contextual_values": {
           "colors": [
             "#8A847B",
             "#D9A3A3"
-          ],
-          "font_families": [
-            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "9bbe7642329b03aff32efd837ba1c5240230be13d5bf1a78971d0b8a0f506896"
+      "source_sha256": "abd945c13cc3d6a246db8ab291e5f44dce2ecf33e4e485364b8621a5d6b13293"
     },
     {
       "file": "15_git_workflow.svg",
@@ -1377,7 +1297,7 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
@@ -1425,10 +1345,9 @@
           }
         },
         "fonts": [
-          "Aptos Mono, Consolas, Courier New, monospace",
-          "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
-          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
+          "Comic Shanns Mono, Consolas, Courier New, monospace",
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
         ],
         "text_elements": 20,
         "tspan_elements": 14,
@@ -1436,14 +1355,11 @@
           "colors": [
             "#8A847B",
             "#D9A3A3"
-          ],
-          "font_families": [
-            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "23ada76053666e69281e638aa85d2d701238ecd318f0c98c7ad5c3faba8cb092"
+      "source_sha256": "c39eb6166ac82c134163fa2961834912d9b34bb24cc845c081e26835318e61d5"
     },
     {
       "file": "16_cicd_today.svg",
@@ -1451,7 +1367,7 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
@@ -1499,10 +1415,9 @@
           }
         },
         "fonts": [
-          "Aptos Mono, Consolas, Courier New, monospace",
-          "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
-          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
+          "Comic Shanns Mono, Consolas, Courier New, monospace",
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
         ],
         "text_elements": 19,
         "tspan_elements": 0,
@@ -1510,14 +1425,11 @@
           "colors": [
             "#8A847B",
             "#D9A3A3"
-          ],
-          "font_families": [
-            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "1ae4233a397925c0d95c276ef81a1de166c731b3bb12a49a56663e66cb5112b0"
+      "source_sha256": "fba129ce79cce75fa9103c2833d0c88484ab349cfcef5b88487869cd8d0fbef3"
     },
     {
       "file": "17_proposed_ci.svg",
@@ -1525,7 +1437,7 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
@@ -1573,10 +1485,9 @@
           }
         },
         "fonts": [
-          "Aptos Mono, Consolas, Courier New, monospace",
-          "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
-          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
+          "Comic Shanns Mono, Consolas, Courier New, monospace",
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
         ],
         "text_elements": 16,
         "tspan_elements": 29,
@@ -1584,14 +1495,11 @@
           "colors": [
             "#8A847B",
             "#D9A3A3"
-          ],
-          "font_families": [
-            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "6b73947a5176dcdce4172b4d893fecce04f1d7b800972ce16acb45fa48071b71"
+      "source_sha256": "61ae7997087c95b50dce220f342b1c670e76f75d713238937851f6a42b4d244f"
     },
     {
       "file": "18_proposed_docker.svg",
@@ -1599,7 +1507,7 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
@@ -1647,10 +1555,9 @@
           }
         },
         "fonts": [
-          "Aptos Mono, Consolas, Courier New, monospace",
-          "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
-          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
+          "Comic Shanns Mono, Consolas, Courier New, monospace",
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
         ],
         "text_elements": 14,
         "tspan_elements": 24,
@@ -1658,14 +1565,11 @@
           "colors": [
             "#8A847B",
             "#D9A3A3"
-          ],
-          "font_families": [
-            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "85df982d5e10062125ba37d2869959953e545f6c8b4519f5c47c158b50e88a07"
+      "source_sha256": "db5566b2e801b7231ab07679cb405397c854eeed1bd7a5f7b2caf2340890c6fc"
     },
     {
       "file": "19_issues_roadmap.svg",
@@ -1673,12 +1577,12 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 26,
+          "text_elements": 25,
           "images": {
             "placements": 0,
             "files": [],
@@ -1719,25 +1623,21 @@
           }
         },
         "fonts": [
-          "Aptos Mono, Consolas, Courier New, monospace",
-          "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
-          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
+          "Comic Shanns Mono, Consolas, Courier New, monospace",
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
         ],
-        "text_elements": 26,
+        "text_elements": 25,
         "tspan_elements": 3,
         "contextual_values": {
           "colors": [
             "#8A847B",
             "#D9A3A3"
-          ],
-          "font_families": [
-            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "98d1d9febcf50c543a897b6fb60ee1a143e819c3b695eddfb1ddf08989198dc6"
+      "source_sha256": "e8448495a4d333cfffa6c74d372de881949982093fd5fb66fa610c501a535792"
     },
     {
       "file": "20_summary_qa.svg",
@@ -1745,7 +1645,7 @@
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
@@ -1793,24 +1693,20 @@
           }
         },
         "fonts": [
-          "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
-          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
         ],
         "text_elements": 12,
-        "tspan_elements": 7,
+        "tspan_elements": 9,
         "contextual_values": {
           "colors": [
             "#8A847B",
             "#D9A3A3"
-          ],
-          "font_families": [
-            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "59dc8a07824ddf375cbf62ce343bbe54879a8307b536b993c15217ed579402dd"
+      "source_sha256": "aa6d6b2eed525102f194d28c206124f4906512934bbe26b72d71a26e373db121"
     }
   ]
 }

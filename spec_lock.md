@@ -32,10 +32,10 @@
 - divider: #4A4642
 
 ## typography
-- font_family: Avenir Next LT Pro, Segoe UI, Arial, sans-serif
-- title_family: Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif
-- body_family: Avenir Next LT Pro, Segoe UI, Arial, sans-serif
-- code_family: Aptos Mono, Consolas, Courier New, monospace
+- font_family: Shantell Sans, Segoe UI, Arial, sans-serif
+- title_family: Shantell Sans, Segoe UI Semibold, Arial, sans-serif
+- body_family: Shantell Sans, Segoe UI, Arial, sans-serif
+- code_family: Comic Shanns Mono, Consolas, Courier New, monospace
 - body: 20
 - title: 38
 - subtitle: 24

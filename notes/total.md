@@ -36,7 +36,7 @@
 
 # 07_design_alternatives
 
-[Speaker C] Before writing the real site, we built three prototypes. A was a catalogue that groups parts by role. B was a workbench that shows one build sheet at a time, but it was too narrow for browsing. C was a system map that shows how parts connect, but it was too complex for version one. We chose A because it fits our user stories best. C's idea is coming back as the compatibility checker.
+[Speaker C] Before writing the real site, we built three prototypes. A was a catalogue that groups parts by role. B was a workbench that shows one build sheet at a time, but it was too narrow for browsing. C was a system map that shows how parts connect, but it was too complex for version one. We chose A because it fits our user stories best. C's idea came back in the PC builder, which checks that parts fit together.
 
 ---
 
@@ -72,25 +72,25 @@
 
 # 13_demo
 
-[Speaker E · 5:00] Let us show it live. Open website dot ummit dot workers dot dev. One, the home page shows new arrivals. Two, click Graphics cards to filter. Three, type 4070 in full-width characters and show it still finds the RTX 4070 SUPER. Four, open the product page. Five, narrow the window to phone width. If the network fails, go back one slide and use the screenshots. Keep this to two minutes.
+[Speaker E · 5:00] Let us show it live. Open website dot ummit dot workers dot dev. One, the home page shows new arrivals. Two, click Graphics cards to filter. Three, type 4070 in full-width characters and show it still finds the RTX 4070 SUPER. Four, open the product page. Five, open the PC builder, pick a CPU and a board, and show the compatibility warning. Six, narrow the window to phone width. If the network fails, go back one slide and use the screenshots. Keep this to two minutes.
 
 ---
 
 # 14_testing
 
-[Speaker E · 7:00] Think of testing as a pyramid. Cheap automatic checks sit at the top, and people review last. Types come first: astro check flags bad product data. Unit tests check that search handles spelling, word order, full-width and Chinese text, and rejects script input. They also check that every product has a unique URL. A browser test checks four screen widths, no sideways scrolling and forty-four-pixel buttons. Our last run: four pass, zero fail. By the time a pull request reaches a person, most mistakes are already caught.
+[Speaker E · 7:00] This map shows where our tests run. Almost everything happens before a merge. astro check catches wrong data types. Thirty-eight unit tests cover search, product URLs and the builder. Two tests are exhaustive: one tries every share link over the whole catalogue, and one tries every order of actions across two browser tabs. Bombadil clicks around the site at random and checks the page after every step, and a browser test checks four screen widths. People review last, and they mostly read the proof. After the merge, Cloudflare builds and deploys, and we tagged our first release, v0.1.0. Monitoring after release is not done yet.
 
 ---
 
 # 15_git_workflow
 
-[Speaker F · 7:30] Every change goes through a pull request. We branch, commit, then pull with rebase before we push. That rule stops unexpected merge conflicts on main. When we fix a bug, we add a test for it rather than a comment, so the same bug cannot come back quietly. Then we open a pull request and review it before merging. A real example is pull request three, the compatibility checker: twenty files and over fourteen hundred new lines, now in review.
+[Speaker F · 7:30] Every change goes through a pull request. We branch, commit, then pull with rebase before we push. That rule stops unexpected merge conflicts on main. When we fix a bug, we add a test for it rather than a comment, so the same bug cannot come back quietly. A real example is pull request four, the custom PC builder: sixteen files and about sixteen hundred new lines, now merged. Its description lists the proof that it works: thirty-three tests, the type check and the build all passed.
 
 ---
 
 # 16_cicd_today
 
-[Speaker F] Deployment is already automatic. When a commit lands on main, Cloudflare Workers Builds picks it up, runs the build and puts the new version live. We have twenty-one commits on main so far. Tests do not block a deploy yet, and our next steps fix that.
+[Speaker F] Deployment is already automatic. When a commit lands on main, Cloudflare Workers Builds picks it up, runs the build and puts the new version live. We have forty-eight commits on main, and we tagged our first release, v0.1.0, on the twentieth of November. Tests still do not block a deploy, and our next steps fix that.
 
 ---
 
@@ -108,10 +108,10 @@
 
 # 19_issues_roadmap
 
-[Speaker F] Third, we will track the roadmap as GitHub issues, one per feature, on one board. To do: shopping cart, API and database, payment gateway, the CI workflow and the Dockerfile. In progress: the compatibility checker. Done: catalogue and search, category filter, responsive layout, and tests.
+[Speaker F] Third, we will track the roadmap as GitHub issues, one per feature, on one board. To do: shopping cart, API and database, payment gateway, and the Dockerfile. Up next: the CI workflow. Done: catalogue and search, category filter, responsive layout, the custom PC builder, and thirty-eight tests.
 
 ---
 
 # 20_summary_qa
 
-[Speaker A · 9:30] To sum up, we have built the requirements, the design, a working static store with tests and automatic deploys. The compatibility checker is in review. Next come the CI gate, Docker, an issues board, and then the cart, API and payments. Thank you. We are happy to take your questions.
+[Speaker A · 9:30] To sum up, we have built the requirements, the design, a working store with thirty-two parts, a custom PC builder, and our first release. Thirty-eight tests, random UI testing and exhaustive checks back it up. Next come the CI gate, Docker, an issues board, and then the cart, API and payments. Thank you. We are happy to take your questions.
