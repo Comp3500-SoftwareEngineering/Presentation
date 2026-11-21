@@ -22,11 +22,11 @@
     <text x="824" y="239" fill="#E8E4DC">Next</text>
   </g>
   <g id="built-list" data-pptx-bounds="64 288 340 180">
-    <text fill="#E8E4DC" font-size="20" x="76" y="320">Requirements + design</text><text fill="#E8E4DC" font-size="20" x="76" y="350">Store, 32 parts</text><text fill="#E8E4DC" font-size="20" x="76" y="380">Custom PC builder</text><text fill="#E8E4DC" font-size="20" x="76" y="410">Release v0.1.0</text></g>
+    <text font-size="20" fill="#E8E4DC" x="76" y="320">Requirements + design</text><text font-size="20" fill="#E8E4DC" x="76" y="350">Store, 32 parts</text><text font-size="20" fill="#E8E4DC" x="76" y="380">Custom PC builder</text><text font-size="20" fill="#E8E4DC" x="76" y="410">Release v0.1.0</text></g>
   <g id="review-list" data-pptx-bounds="432 288 340 180">
-    <text fill="#E8E4DC" font-size="20" x="468" y="320">38 tests pass</text><text fill="#E8E4DC" font-size="20" x="468" y="350">Random UI clicks (Bombadil)</text><text fill="#E8E4DC" font-size="20" x="468" y="380">Every share link, all parts</text><text fill="#E8E4DC" font-size="20" x="468" y="410">4 screen widths</text></g>
+    <text font-size="20" fill="#E8E4DC" x="468" y="320">38 tests pass</text><text font-size="20" fill="#E8E4DC" x="468" y="350">Random UI clicks (Bombadil)</text><text font-size="20" fill="#E8E4DC" x="468" y="380">Every share link, all parts</text><text font-size="20" fill="#E8E4DC" x="468" y="410">4 screen widths</text></g>
   <g id="next-list" data-pptx-bounds="788 288 428 180">
-    <text fill="#E8E4DC" font-size="20" x="824" y="320">CI gate on every PR</text><text fill="#E8E4DC" font-size="20" x="824" y="350">Docker image</text><text fill="#E8E4DC" font-size="20" x="824" y="380">Issues board</text><text fill="#E8E4DC" font-size="20" x="824" y="410">Cart, API, payments</text></g>
+    <text font-size="20" fill="#E8E4DC" x="824" y="320">CI gate on every PR</text><text font-size="20" fill="#E8E4DC" x="824" y="350">Docker image</text><text font-size="20" fill="#E8E4DC" x="824" y="380">Issues board</text><text font-size="20" fill="#E8E4DC" x="824" y="410">Cart, API, payments</text></g>
   <g id="closing" data-pptx-bounds="64 492 1152 140">
     <path d="M 64 496 Q 632.8 495.7 1216 496" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1" />
     <text x="64" y="600" font-size="68" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">questions?</text>

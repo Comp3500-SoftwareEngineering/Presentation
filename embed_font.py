@@ -44,7 +44,38 @@ def embed(path):
     print(f"embedded {n} font files into {path}")
 
 
+def widen(path, grow=1.25, pad=20 * 9525):
+    """Widen every wrap="none" text box so apps that wrap anyway (LibreOffice, Keynote, Canva)
+    keep each line on one line. PowerPoint ignores box width for wrap="none", so it looks the same.
+    ponytail: fixed 25% headroom, measure real text width if a font ever needs more."""
+    def fix(sp):
+        sp = sp.group(0)
+        if 'wrap="none"' not in sp:
+            return sp
+        m = re.search(r'<a:off x="(-?\d+)" y="(-?\d+)"/>\s*<a:ext cx="(\d+)" cy="(\d+)"/>', sp)
+        if not m:
+            return sp
+        x, y, cx, cy = map(int, m.groups())
+        d = int(cx * (grow - 1) + pad)
+        algn = re.search(r'<a:pPr[^>]*algn="(\w+)"', sp)
+        x -= {"ctr": d // 2, "r": d}.get(algn.group(1) if algn else "l", 0)
+        return sp.replace(m.group(0), f'<a:off x="{x}" y="{y}"/><a:ext cx="{cx + d}" cy="{cy}"/>', 1)
+
+    with zipfile.ZipFile(path) as zin:
+        files = {n: zin.read(n) for n in zin.namelist()}
+    for n in files:
+        if re.fullmatch(r"ppt/slides/slide\d+\.xml", n):
+            files[n] = re.sub(r"<p:sp>.*?</p:sp>", fix, files[n].decode(), flags=re.S).encode()
+    tmp = tempfile.NamedTemporaryFile(delete=False, suffix=".pptx").name
+    with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as z:
+        z.writestr("[Content_Types].xml", files.pop("[Content_Types].xml"))
+        for name, data in files.items():
+            z.writestr(name, data)
+    shutil.move(tmp, path)
+
+
 if __name__ == "__main__":
+    widen(sys.argv[1])
     embed(sys.argv[1])
     with zipfile.ZipFile(sys.argv[1]) as z:  # self-check
         assert z.read("ppt/presentation.xml").decode().count("<p:embeddedFont>") == len(FONTS)
