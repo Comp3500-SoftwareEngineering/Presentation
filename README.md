@@ -4,6 +4,8 @@ These are the slides for Group 56's COMP 3500SEF progress review (23 Nov 2026, L
 
 **Deliverable:** [`Group56_Progress_Review.pptx`](Group56_Progress_Review.pptx). It has 26 slides, each with speaker notes, and the fonts are embedded.
 
+A PDF copy (no speaker notes) is built by `./build.sh`. Upload it with `cf r2 objects put Group56_Progress_Review.pdf --bucket-name drive --file Group56_Progress_Review.pdf --content-type application/pdf`. It is then at https://drive.lamkin.me/Group56_Progress_Review.pdf
+
 ## Edit and rebuild
 
 1. Edit a slide in `svg_output/NN_name.svg`. Its speaker notes are in `notes/total.md`.
