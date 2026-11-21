@@ -1,91 +1,91 @@
 {
   "schema": "ppt-master.svg-quality-report.v1",
   "stage": "final",
-  "target": "/mnt/4tbhdd/Git/Organizations/Comp3500-SoftwareEngineering/Presentation/projects/group56_progress_review_dark",
+  "target": "/mnt/4tbhdd/Git/Organizations/Comp3500-SoftwareEngineering/Presentation",
   "source_fingerprint": {
     "algorithm": "sha256",
-    "digest": "993452896fc973670806eb0f73e8f17e0ab7a87e60724d786602085ee813c3c5",
+    "digest": "93632d14f8ca87e04a59a97738cd247b2605fc58288abef84645df67b9d25ce3",
     "file_count": 20,
     "files": [
       {
         "file": "01_cover.svg",
-        "sha256": "1ae9ae294af9fb499a994848ea13befb07aa0c6445f5805212474ee23badc2a3"
+        "sha256": "dd60f12e8851e902d1a21e2f29c3dbf20f030447a42bca17b60bee6f72f1553f"
       },
       {
         "file": "02_agenda.svg",
-        "sha256": "5551190be420eccdaa239525e13f8191e41c22da02e4bbdfb836d29495daff7c"
+        "sha256": "ac9ceebefb416c87742870bf212edcb7e4864f7075c213a08da20db96f19342f"
       },
       {
         "file": "03_problem_users.svg",
-        "sha256": "2a7348ff05b2940d1917d920746c3c62eb61e29846a360d489b21227f53cd655"
+        "sha256": "187d22c85e08567ba45b510c75b1e1f43c8ac6fac15868241d1779523b4bb7ef"
       },
       {
         "file": "04_functional_requirements.svg",
-        "sha256": "16cbc76b071866517973f16ca17d2f544b0f7bec5d993cd5c7ca2e259078e655"
+        "sha256": "f5a0eebefad4cf1a43e22a0c9591388c6dea77a84a92c8942169f48453f8bdac"
       },
       {
         "file": "05_nonfunctional_requirements.svg",
-        "sha256": "cd8511bfbbe3e7a719de956e85085e1a7ef73f1a0965c5d87d7b8d286f01a82d"
+        "sha256": "aa043947d5034166e9f2f5d786a7de48d702b230c4371e3345c8937cbf07bebc"
       },
       {
         "file": "06_architecture.svg",
-        "sha256": "29e410a8eb8f206a081c8d794a8b82aa76ed67d6f86c6f2e487e807ec45d960e"
+        "sha256": "f855566104b4d86c2281986a5e58da0aba83ed79f8223eed3315883932feb280"
       },
       {
         "file": "07_design_alternatives.svg",
-        "sha256": "8618d935b87699af464617acc5adb89938cfa112fcf053ff0198746f2fa3a96c"
+        "sha256": "c1018c463822aa36e432049fc406ebe9ca1fbb8ad853d552bad927369c3f59a2"
       },
       {
         "file": "08_component_structure.svg",
-        "sha256": "06ace0d94e9eae397918b50f05cec4bf5e4f27aa52488a70ce21086e17d18aac"
+        "sha256": "bab62046f0b3230539c41147c3e6dd621c04a4270e2079fa8d497187552e9a19"
       },
       {
         "file": "09_data_model.svg",
-        "sha256": "b822ddd00a65123cf2158cc3e059389c5722801bc47e1f268bb2b87a5d635894"
+        "sha256": "5afd18b4b796bf906157f90dda2d4f1275d0ed493b62ad6ddff32a798d73bf81"
       },
       {
         "file": "10_search_sequence.svg",
-        "sha256": "1cca7ecd72f94bf26ed81409872ae1e748b545689e67387d1e72472a424d6372"
+        "sha256": "215d23825c6741818eedd594ea88be7f1be0eac0d227d1e768ee51a274e973b0"
       },
       {
         "file": "11_tech_stack.svg",
-        "sha256": "2868f353e8cf4053d354a03b907626fc613439298819e062981095cc3b08229d"
+        "sha256": "9208f71935d1be2cc574af0a3d6071bf22bf06a3a832f2eb9265bb725be650e6"
       },
       {
         "file": "12_live_screens.svg",
-        "sha256": "e597838b551fef73e2a15b2878c75a9b219dc509d8ffdeb1446a532ad5b8bcbf"
+        "sha256": "15bc9bf133ec211f5e08208e586d5d54ee41fe188d34cccc7712648647b0a700"
       },
       {
         "file": "13_demo.svg",
-        "sha256": "44b9f81a2429c9026b59d87bc0d03238694bce9b6666e7094a40149c7722c216"
+        "sha256": "e417b654e76171bcfc4dd9067001204c10dbc0573091a1da79e419e2d73eadc2"
       },
       {
         "file": "14_testing.svg",
-        "sha256": "b09a55b27bc78ce28bc28e137ae90dddf65d3ebbcf7b2d5ad325d14b2f8a36dd"
+        "sha256": "9bbe7642329b03aff32efd837ba1c5240230be13d5bf1a78971d0b8a0f506896"
       },
       {
         "file": "15_git_workflow.svg",
-        "sha256": "2b8b779e78d7801cb22b6855f4aa9f672a01f49b8a7a7274d501288fe0bc90fe"
+        "sha256": "23ada76053666e69281e638aa85d2d701238ecd318f0c98c7ad5c3faba8cb092"
       },
       {
         "file": "16_cicd_today.svg",
-        "sha256": "f29c463da7f6e5ed15d34f43a3339482cb7f9a8b74df1e0148b0a3e321701bae"
+        "sha256": "1ae4233a397925c0d95c276ef81a1de166c731b3bb12a49a56663e66cb5112b0"
       },
       {
         "file": "17_proposed_ci.svg",
-        "sha256": "c146100175f1be9df255c4d2515b95c29f24c758acd35cc105ba30ba2f76704b"
+        "sha256": "6b73947a5176dcdce4172b4d893fecce04f1d7b800972ce16acb45fa48071b71"
       },
       {
         "file": "18_proposed_docker.svg",
-        "sha256": "ffe935ae54f9ea1ae542a0f82fb650f193148adb6be3c844728c231b2ba89e2c"
+        "sha256": "85df982d5e10062125ba37d2869959953e545f6c8b4519f5c47c158b50e88a07"
       },
       {
         "file": "19_issues_roadmap.svg",
-        "sha256": "fe23e8b866926d1eeb5c6c8b69f08e2da2feb46269ba8734536e5b460278b393"
+        "sha256": "98d1d9febcf50c543a897b6fb60ee1a143e819c3b695eddfb1ddf08989198dc6"
       },
       {
         "file": "20_summary_qa.svg",
-        "sha256": "0e2baf60bf054306acc502eaa10f1d8f528e77ef12568ed911eaebe624e3fc6b"
+        "sha256": "59dc8a07824ddf375cbf62ce343bbe54879a8307b536b993c15217ed579402dd"
       }
     ]
   },
@@ -102,7 +102,7 @@
       "issues": []
     },
     "introduced": {
-      "count": 22,
+      "count": 23,
       "issues": [
         {
           "file": "01_cover.svg",
@@ -154,7 +154,7 @@
         },
         {
           "file": "12_live_screens.svg",
-          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): backup-note:font-size None -> '14'; text[60]:font-size '14' -> None; text[61]:font-size '14' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): backup-note:font-size None -> '14'; text[61]:font-size '14' -> None; text[62]:font-size '14' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
         },
         {
           "file": "12_live_screens.svg",
@@ -163,6 +163,10 @@
         {
           "file": "13_demo.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+        },
+        {
+          "file": "13_demo.svg",
+          "message": "<text> (x=64, y=400; text='now, the demo.') exceeds <g id=\"demo-title\"> data-pptx-bounds on the horizontal axis: content (64.0, 287.8)-(1180.6, 446.2), container (64.0, 270.0)-(1164.0, 452.0), overflow horizontal 1.5%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈93.0 px per Latin char at 132px incl. headroom; ≈11 chars fit in 1100 px"
         },
         {
           "file": "14_testing.svg",
@@ -229,9 +233,52 @@
         "18_proposed_docker.svg",
         "19_issues_roadmap.svg",
         "20_summary_qa.svg"
+      ],
+      "#D9A3A3": [
+        "02_agenda.svg",
+        "03_problem_users.svg",
+        "04_functional_requirements.svg",
+        "05_nonfunctional_requirements.svg",
+        "06_architecture.svg",
+        "07_design_alternatives.svg",
+        "08_component_structure.svg",
+        "09_data_model.svg",
+        "10_search_sequence.svg",
+        "11_tech_stack.svg",
+        "12_live_screens.svg",
+        "14_testing.svg",
+        "15_git_workflow.svg",
+        "16_cicd_today.svg",
+        "17_proposed_ci.svg",
+        "18_proposed_docker.svg",
+        "19_issues_roadmap.svg",
+        "20_summary_qa.svg"
       ]
     },
-    "fonts": {},
+    "fonts": {
+      "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif": [
+        "01_cover.svg",
+        "02_agenda.svg",
+        "03_problem_users.svg",
+        "04_functional_requirements.svg",
+        "05_nonfunctional_requirements.svg",
+        "06_architecture.svg",
+        "07_design_alternatives.svg",
+        "08_component_structure.svg",
+        "09_data_model.svg",
+        "10_search_sequence.svg",
+        "11_tech_stack.svg",
+        "12_live_screens.svg",
+        "13_demo.svg",
+        "14_testing.svg",
+        "15_git_workflow.svg",
+        "16_cicd_today.svg",
+        "17_proposed_ci.svg",
+        "18_proposed_docker.svg",
+        "19_issues_roadmap.svg",
+        "20_summary_qa.svg"
+      ]
+    },
     "sizes": {
       "132": [
         "13_demo.svg"
@@ -242,10 +289,10 @@
     "scope": "informational-not-a-quota",
     "pages": 20,
     "totals": {
-      "text_elements": 308,
+      "text_elements": 331,
       "image_placements": 9,
       "icons": 0,
-      "svg_geometry_elements": 771,
+      "svg_geometry_elements": 775,
       "preset_shapes": 24,
       "page_frame_elements": 623,
       "marker_uses": 0,
@@ -271,7 +318,7 @@
       "circle": 560,
       "ellipse": 0,
       "line": 0,
-      "path": 130,
+      "path": 134,
       "polygon": 0,
       "polyline": 0,
       "rect": 81
@@ -303,7 +350,7 @@
   "files": [
     {
       "file": "01_cover.svg",
-      "path": "projects/group56_progress_review_dark/svg_output/01_cover.svg",
+      "path": "svg_output/01_cover.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -357,22 +404,26 @@
         "fonts": [
           "Aptos Mono, Consolas, Courier New, monospace",
           "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
         ],
         "text_elements": 6,
         "tspan_elements": 1,
         "contextual_values": {
           "colors": [
             "#8A847B"
+          ],
+          "font_families": [
+            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "1ae9ae294af9fb499a994848ea13befb07aa0c6445f5805212474ee23badc2a3"
+      "source_sha256": "dd60f12e8851e902d1a21e2f29c3dbf20f030447a42bca17b60bee6f72f1553f"
     },
     {
       "file": "02_agenda.svg",
-      "path": "projects/group56_progress_review_dark/svg_output/02_agenda.svg",
+      "path": "svg_output/02_agenda.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -381,7 +432,7 @@
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 21,
+          "text_elements": 22,
           "images": {
             "placements": 0,
             "files": [],
@@ -423,22 +474,27 @@
         },
         "fonts": [
           "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
         ],
-        "text_elements": 21,
+        "text_elements": 22,
         "tspan_elements": 0,
         "contextual_values": {
           "colors": [
-            "#8A847B"
+            "#8A847B",
+            "#D9A3A3"
+          ],
+          "font_families": [
+            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "5551190be420eccdaa239525e13f8191e41c22da02e4bbdfb836d29495daff7c"
+      "source_sha256": "ac9ceebefb416c87742870bf212edcb7e4864f7075c213a08da20db96f19342f"
     },
     {
       "file": "03_problem_users.svg",
-      "path": "projects/group56_progress_review_dark/svg_output/03_problem_users.svg",
+      "path": "svg_output/03_problem_users.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -447,7 +503,7 @@
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 10,
+          "text_elements": 11,
           "images": {
             "placements": 0,
             "files": [],
@@ -489,22 +545,27 @@
         },
         "fonts": [
           "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
         ],
-        "text_elements": 10,
+        "text_elements": 11,
         "tspan_elements": 5,
         "contextual_values": {
           "colors": [
-            "#8A847B"
+            "#8A847B",
+            "#D9A3A3"
+          ],
+          "font_families": [
+            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "2a7348ff05b2940d1917d920746c3c62eb61e29846a360d489b21227f53cd655"
+      "source_sha256": "187d22c85e08567ba45b510c75b1e1f43c8ac6fac15868241d1779523b4bb7ef"
     },
     {
       "file": "04_functional_requirements.svg",
-      "path": "projects/group56_progress_review_dark/svg_output/04_functional_requirements.svg",
+      "path": "svg_output/04_functional_requirements.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -513,7 +574,7 @@
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 15,
+          "text_elements": 16,
           "images": {
             "placements": 0,
             "files": [],
@@ -556,22 +617,27 @@
         "fonts": [
           "Aptos Mono, Consolas, Courier New, monospace",
           "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
         ],
-        "text_elements": 15,
+        "text_elements": 16,
         "tspan_elements": 8,
         "contextual_values": {
           "colors": [
-            "#8A847B"
+            "#8A847B",
+            "#D9A3A3"
+          ],
+          "font_families": [
+            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "16cbc76b071866517973f16ca17d2f544b0f7bec5d993cd5c7ca2e259078e655"
+      "source_sha256": "f5a0eebefad4cf1a43e22a0c9591388c6dea77a84a92c8942169f48453f8bdac"
     },
     {
       "file": "05_nonfunctional_requirements.svg",
-      "path": "projects/group56_progress_review_dark/svg_output/05_nonfunctional_requirements.svg",
+      "path": "svg_output/05_nonfunctional_requirements.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -581,7 +647,7 @@
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 19,
+          "text_elements": 20,
           "images": {
             "placements": 0,
             "files": [],
@@ -623,22 +689,27 @@
         },
         "fonts": [
           "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
         ],
-        "text_elements": 19,
+        "text_elements": 20,
         "tspan_elements": 4,
         "contextual_values": {
           "colors": [
-            "#8A847B"
+            "#8A847B",
+            "#D9A3A3"
+          ],
+          "font_families": [
+            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "cd8511bfbbe3e7a719de956e85085e1a7ef73f1a0965c5d87d7b8d286f01a82d"
+      "source_sha256": "aa043947d5034166e9f2f5d786a7de48d702b230c4371e3345c8937cbf07bebc"
     },
     {
       "file": "06_architecture.svg",
-      "path": "projects/group56_progress_review_dark/svg_output/06_architecture.svg",
+      "path": "svg_output/06_architecture.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -647,7 +718,7 @@
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 32,
+          "text_elements": 33,
           "images": {
             "placements": 0,
             "files": [],
@@ -691,22 +762,27 @@
         },
         "fonts": [
           "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
         ],
-        "text_elements": 32,
+        "text_elements": 33,
         "tspan_elements": 4,
         "contextual_values": {
           "colors": [
-            "#8A847B"
+            "#8A847B",
+            "#D9A3A3"
+          ],
+          "font_families": [
+            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "29e410a8eb8f206a081c8d794a8b82aa76ed67d6f86c6f2e487e807ec45d960e"
+      "source_sha256": "f855566104b4d86c2281986a5e58da0aba83ed79f8223eed3315883932feb280"
     },
     {
       "file": "07_design_alternatives.svg",
-      "path": "projects/group56_progress_review_dark/svg_output/07_design_alternatives.svg",
+      "path": "svg_output/07_design_alternatives.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -715,7 +791,7 @@
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 11,
+          "text_elements": 12,
           "images": {
             "placements": 3,
             "files": [
@@ -761,22 +837,27 @@
         },
         "fonts": [
           "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
         ],
-        "text_elements": 11,
+        "text_elements": 12,
         "tspan_elements": 7,
         "contextual_values": {
           "colors": [
-            "#8A847B"
+            "#8A847B",
+            "#D9A3A3"
+          ],
+          "font_families": [
+            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "8618d935b87699af464617acc5adb89938cfa112fcf053ff0198746f2fa3a96c"
+      "source_sha256": "c1018c463822aa36e432049fc406ebe9ca1fbb8ad853d552bad927369c3f59a2"
     },
     {
       "file": "08_component_structure.svg",
-      "path": "projects/group56_progress_review_dark/svg_output/08_component_structure.svg",
+      "path": "svg_output/08_component_structure.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -785,7 +866,7 @@
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 19,
+          "text_elements": 20,
           "images": {
             "placements": 0,
             "files": [],
@@ -828,22 +909,27 @@
         "fonts": [
           "Aptos Mono, Consolas, Courier New, monospace",
           "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
         ],
-        "text_elements": 19,
+        "text_elements": 20,
         "tspan_elements": 15,
         "contextual_values": {
           "colors": [
-            "#8A847B"
+            "#8A847B",
+            "#D9A3A3"
+          ],
+          "font_families": [
+            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "06ace0d94e9eae397918b50f05cec4bf5e4f27aa52488a70ce21086e17d18aac"
+      "source_sha256": "bab62046f0b3230539c41147c3e6dd621c04a4270e2079fa8d497187552e9a19"
     },
     {
       "file": "09_data_model.svg",
-      "path": "projects/group56_progress_review_dark/svg_output/09_data_model.svg",
+      "path": "svg_output/09_data_model.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -852,7 +938,7 @@
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 19,
+          "text_elements": 20,
           "images": {
             "placements": 0,
             "files": [],
@@ -895,22 +981,27 @@
         "fonts": [
           "Aptos Mono, Consolas, Courier New, monospace",
           "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
         ],
-        "text_elements": 19,
+        "text_elements": 20,
         "tspan_elements": 20,
         "contextual_values": {
           "colors": [
-            "#8A847B"
+            "#8A847B",
+            "#D9A3A3"
+          ],
+          "font_families": [
+            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "b822ddd00a65123cf2158cc3e059389c5722801bc47e1f268bb2b87a5d635894"
+      "source_sha256": "5afd18b4b796bf906157f90dda2d4f1275d0ed493b62ad6ddff32a798d73bf81"
     },
     {
       "file": "10_search_sequence.svg",
-      "path": "projects/group56_progress_review_dark/svg_output/10_search_sequence.svg",
+      "path": "svg_output/10_search_sequence.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -919,7 +1010,7 @@
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 11,
+          "text_elements": 12,
           "images": {
             "placements": 1,
             "files": [
@@ -966,22 +1057,27 @@
         "fonts": [
           "Aptos Mono, Consolas, Courier New, monospace",
           "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
         ],
-        "text_elements": 11,
+        "text_elements": 12,
         "tspan_elements": 18,
         "contextual_values": {
           "colors": [
-            "#8A847B"
+            "#8A847B",
+            "#D9A3A3"
+          ],
+          "font_families": [
+            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "1cca7ecd72f94bf26ed81409872ae1e748b545689e67387d1e72472a424d6372"
+      "source_sha256": "215d23825c6741818eedd594ea88be7f1be0eac0d227d1e768ee51a274e973b0"
     },
     {
       "file": "11_tech_stack.svg",
-      "path": "projects/group56_progress_review_dark/svg_output/11_tech_stack.svg",
+      "path": "svg_output/11_tech_stack.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -990,7 +1086,7 @@
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 17,
+          "text_elements": 18,
           "images": {
             "placements": 0,
             "files": [],
@@ -1033,32 +1129,37 @@
         "fonts": [
           "Aptos Mono, Consolas, Courier New, monospace",
           "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
         ],
-        "text_elements": 17,
+        "text_elements": 18,
         "tspan_elements": 12,
         "contextual_values": {
           "colors": [
-            "#8A847B"
+            "#8A847B",
+            "#D9A3A3"
+          ],
+          "font_families": [
+            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "2868f353e8cf4053d354a03b907626fc613439298819e062981095cc3b08229d"
+      "source_sha256": "9208f71935d1be2cc574af0a3d6071bf22bf06a3a832f2eb9265bb725be650e6"
     },
     {
       "file": "12_live_screens.svg",
-      "path": "projects/group56_progress_review_dark/svg_output/12_live_screens.svg",
+      "path": "svg_output/12_live_screens.svg",
       "exists": true,
       "errors": [],
       "warnings": [
-        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): backup-note:font-size None -> '14'; text[60]:font-size '14' -> None; text[61]:font-size '14' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): backup-note:font-size None -> '14'; text[61]:font-size '14' -> None; text[62]:font-size '14' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
         "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 10,
+          "text_elements": 11,
           "images": {
             "placements": 4,
             "files": [
@@ -1105,26 +1206,32 @@
         },
         "fonts": [
           "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
         ],
-        "text_elements": 10,
+        "text_elements": 11,
         "tspan_elements": 3,
         "contextual_values": {
           "colors": [
-            "#8A847B"
+            "#8A847B",
+            "#D9A3A3"
+          ],
+          "font_families": [
+            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "e597838b551fef73e2a15b2878c75a9b219dc509d8ffdeb1446a532ad5b8bcbf"
+      "source_sha256": "15bc9bf133ec211f5e08208e586d5d54ee41fe188d34cccc7712648647b0a700"
     },
     {
       "file": "13_demo.svg",
-      "path": "projects/group56_progress_review_dark/svg_output/13_demo.svg",
+      "path": "svg_output/13_demo.svg",
       "exists": true,
       "errors": [],
       "warnings": [
-        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+        "<text> (x=64, y=400; text='now, the demo.') exceeds <g id=\"demo-title\"> data-pptx-bounds on the horizontal axis: content (64.0, 287.8)-(1180.6, 446.2), container (64.0, 270.0)-(1164.0, 452.0), overflow horizontal 1.5%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈93.0 px per Latin char at 132px incl. headroom; ≈11 chars fit in 1100 px"
       ],
       "info": {
         "viewbox": "0 0 1280 720",
@@ -1172,13 +1279,17 @@
         "fonts": [
           "Aptos Mono, Consolas, Courier New, monospace",
           "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
         ],
         "text_elements": 5,
         "tspan_elements": 0,
         "contextual_values": {
           "colors": [
             "#8A847B"
+          ],
+          "font_families": [
+            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         },
         "sparse_typography_sizes": {
@@ -1186,11 +1297,11 @@
         }
       },
       "passed": true,
-      "source_sha256": "44b9f81a2429c9026b59d87bc0d03238694bce9b6666e7094a40149c7722c216"
+      "source_sha256": "e417b654e76171bcfc4dd9067001204c10dbc0573091a1da79e419e2d73eadc2"
     },
     {
       "file": "14_testing.svg",
-      "path": "projects/group56_progress_review_dark/svg_output/14_testing.svg",
+      "path": "svg_output/14_testing.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -1199,7 +1310,7 @@
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 12,
+          "text_elements": 18,
           "images": {
             "placements": 0,
             "files": [],
@@ -1220,7 +1331,7 @@
               "line": 0,
               "polyline": 0,
               "polygon": 0,
-              "path": 5
+              "path": 9
             },
             "preset_shapes": 0,
             "preset_names": {},
@@ -1242,22 +1353,27 @@
         "fonts": [
           "Aptos Mono, Consolas, Courier New, monospace",
           "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
         ],
-        "text_elements": 12,
-        "tspan_elements": 15,
+        "text_elements": 18,
+        "tspan_elements": 8,
         "contextual_values": {
           "colors": [
-            "#8A847B"
+            "#8A847B",
+            "#D9A3A3"
+          ],
+          "font_families": [
+            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "b09a55b27bc78ce28bc28e137ae90dddf65d3ebbcf7b2d5ad325d14b2f8a36dd"
+      "source_sha256": "9bbe7642329b03aff32efd837ba1c5240230be13d5bf1a78971d0b8a0f506896"
     },
     {
       "file": "15_git_workflow.svg",
-      "path": "projects/group56_progress_review_dark/svg_output/15_git_workflow.svg",
+      "path": "svg_output/15_git_workflow.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -1266,7 +1382,7 @@
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 19,
+          "text_elements": 20,
           "images": {
             "placements": 0,
             "files": [],
@@ -1311,22 +1427,27 @@
         "fonts": [
           "Aptos Mono, Consolas, Courier New, monospace",
           "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
         ],
-        "text_elements": 19,
+        "text_elements": 20,
         "tspan_elements": 14,
         "contextual_values": {
           "colors": [
-            "#8A847B"
+            "#8A847B",
+            "#D9A3A3"
+          ],
+          "font_families": [
+            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "2b8b779e78d7801cb22b6855f4aa9f672a01f49b8a7a7274d501288fe0bc90fe"
+      "source_sha256": "23ada76053666e69281e638aa85d2d701238ecd318f0c98c7ad5c3faba8cb092"
     },
     {
       "file": "16_cicd_today.svg",
-      "path": "projects/group56_progress_review_dark/svg_output/16_cicd_today.svg",
+      "path": "svg_output/16_cicd_today.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -1335,7 +1456,7 @@
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 18,
+          "text_elements": 19,
           "images": {
             "placements": 0,
             "files": [],
@@ -1380,22 +1501,27 @@
         "fonts": [
           "Aptos Mono, Consolas, Courier New, monospace",
           "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
         ],
-        "text_elements": 18,
+        "text_elements": 19,
         "tspan_elements": 0,
         "contextual_values": {
           "colors": [
-            "#8A847B"
+            "#8A847B",
+            "#D9A3A3"
+          ],
+          "font_families": [
+            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "f29c463da7f6e5ed15d34f43a3339482cb7f9a8b74df1e0148b0a3e321701bae"
+      "source_sha256": "1ae4233a397925c0d95c276ef81a1de166c731b3bb12a49a56663e66cb5112b0"
     },
     {
       "file": "17_proposed_ci.svg",
-      "path": "projects/group56_progress_review_dark/svg_output/17_proposed_ci.svg",
+      "path": "svg_output/17_proposed_ci.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -1404,7 +1530,7 @@
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 15,
+          "text_elements": 16,
           "images": {
             "placements": 0,
             "files": [],
@@ -1449,22 +1575,27 @@
         "fonts": [
           "Aptos Mono, Consolas, Courier New, monospace",
           "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
         ],
-        "text_elements": 15,
+        "text_elements": 16,
         "tspan_elements": 29,
         "contextual_values": {
           "colors": [
-            "#8A847B"
+            "#8A847B",
+            "#D9A3A3"
+          ],
+          "font_families": [
+            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "c146100175f1be9df255c4d2515b95c29f24c758acd35cc105ba30ba2f76704b"
+      "source_sha256": "6b73947a5176dcdce4172b4d893fecce04f1d7b800972ce16acb45fa48071b71"
     },
     {
       "file": "18_proposed_docker.svg",
-      "path": "projects/group56_progress_review_dark/svg_output/18_proposed_docker.svg",
+      "path": "svg_output/18_proposed_docker.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -1473,7 +1604,7 @@
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 13,
+          "text_elements": 14,
           "images": {
             "placements": 0,
             "files": [],
@@ -1518,22 +1649,27 @@
         "fonts": [
           "Aptos Mono, Consolas, Courier New, monospace",
           "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
         ],
-        "text_elements": 13,
+        "text_elements": 14,
         "tspan_elements": 24,
         "contextual_values": {
           "colors": [
-            "#8A847B"
+            "#8A847B",
+            "#D9A3A3"
+          ],
+          "font_families": [
+            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "ffe935ae54f9ea1ae542a0f82fb650f193148adb6be3c844728c231b2ba89e2c"
+      "source_sha256": "85df982d5e10062125ba37d2869959953e545f6c8b4519f5c47c158b50e88a07"
     },
     {
       "file": "19_issues_roadmap.svg",
-      "path": "projects/group56_progress_review_dark/svg_output/19_issues_roadmap.svg",
+      "path": "svg_output/19_issues_roadmap.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -1542,7 +1678,7 @@
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 25,
+          "text_elements": 26,
           "images": {
             "placements": 0,
             "files": [],
@@ -1585,22 +1721,27 @@
         "fonts": [
           "Aptos Mono, Consolas, Courier New, monospace",
           "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
         ],
-        "text_elements": 25,
+        "text_elements": 26,
         "tspan_elements": 3,
         "contextual_values": {
           "colors": [
-            "#8A847B"
+            "#8A847B",
+            "#D9A3A3"
+          ],
+          "font_families": [
+            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "fe23e8b866926d1eeb5c6c8b69f08e2da2feb46269ba8734536e5b460278b393"
+      "source_sha256": "98d1d9febcf50c543a897b6fb60ee1a143e819c3b695eddfb1ddf08989198dc6"
     },
     {
       "file": "20_summary_qa.svg",
-      "path": "projects/group56_progress_review_dark/svg_output/20_summary_qa.svg",
+      "path": "svg_output/20_summary_qa.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -1609,7 +1750,7 @@
       "info": {
         "viewbox": "0 0 1280 720",
         "carrier_receipt": {
-          "text_elements": 11,
+          "text_elements": 12,
           "images": {
             "placements": 0,
             "files": [],
@@ -1653,18 +1794,23 @@
         },
         "fonts": [
           "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
-          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
         ],
-        "text_elements": 11,
+        "text_elements": 12,
         "tspan_elements": 7,
         "contextual_values": {
           "colors": [
-            "#8A847B"
+            "#8A847B",
+            "#D9A3A3"
+          ],
+          "font_families": [
+            "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
           ]
         }
       },
       "passed": true,
-      "source_sha256": "0e2baf60bf054306acc502eaa10f1d8f528e77ef12568ed911eaebe624e3fc6b"
+      "source_sha256": "59dc8a07824ddf375cbf62ce343bbe54879a8307b536b993c15217ed579402dd"
     }
   ]
 }

@@ -1,0 +1,411 @@
+{
+  "schema": "ppt-master.pptx-postflight-report.v1",
+  "status": "passed-with-warnings",
+  "output": {
+    "path": "/mnt/4tbhdd/Git/Organizations/Comp3500-SoftwareEngineering/Presentation/exports/Presentation_20261121_190858.pptx",
+    "bytes": 1355679
+  },
+  "source": {
+    "svg_slide_count": 20,
+    "layout_definition_count": 0,
+    "fingerprint": {
+      "algorithm": "sha256",
+      "digest": "3b2bd4e34d88f5be0f6f0ff81c4de63cb4278bc010b119b640253eb5f3a80b0b",
+      "file_count": 20,
+      "files": [
+        {
+          "file": "01_cover.svg",
+          "sha256": "dd60f12e8851e902d1a21e2f29c3dbf20f030447a42bca17b60bee6f72f1553f"
+        },
+        {
+          "file": "02_agenda.svg",
+          "sha256": "ac9ceebefb416c87742870bf212edcb7e4864f7075c213a08da20db96f19342f"
+        },
+        {
+          "file": "03_problem_users.svg",
+          "sha256": "187d22c85e08567ba45b510c75b1e1f43c8ac6fac15868241d1779523b4bb7ef"
+        },
+        {
+          "file": "04_functional_requirements.svg",
+          "sha256": "f5a0eebefad4cf1a43e22a0c9591388c6dea77a84a92c8942169f48453f8bdac"
+        },
+        {
+          "file": "05_nonfunctional_requirements.svg",
+          "sha256": "cacb63550f2fd50ddaa759e70f653052955c7babf52b456975c909dea1637180"
+        },
+        {
+          "file": "06_architecture.svg",
+          "sha256": "f855566104b4d86c2281986a5e58da0aba83ed79f8223eed3315883932feb280"
+        },
+        {
+          "file": "07_design_alternatives.svg",
+          "sha256": "c1018c463822aa36e432049fc406ebe9ca1fbb8ad853d552bad927369c3f59a2"
+        },
+        {
+          "file": "08_component_structure.svg",
+          "sha256": "bab62046f0b3230539c41147c3e6dd621c04a4270e2079fa8d497187552e9a19"
+        },
+        {
+          "file": "09_data_model.svg",
+          "sha256": "5afd18b4b796bf906157f90dda2d4f1275d0ed493b62ad6ddff32a798d73bf81"
+        },
+        {
+          "file": "10_search_sequence.svg",
+          "sha256": "215d23825c6741818eedd594ea88be7f1be0eac0d227d1e768ee51a274e973b0"
+        },
+        {
+          "file": "11_tech_stack.svg",
+          "sha256": "9208f71935d1be2cc574af0a3d6071bf22bf06a3a832f2eb9265bb725be650e6"
+        },
+        {
+          "file": "12_live_screens.svg",
+          "sha256": "15bc9bf133ec211f5e08208e586d5d54ee41fe188d34cccc7712648647b0a700"
+        },
+        {
+          "file": "13_demo.svg",
+          "sha256": "e417b654e76171bcfc4dd9067001204c10dbc0573091a1da79e419e2d73eadc2"
+        },
+        {
+          "file": "14_testing.svg",
+          "sha256": "c3e6d5f83c04c1423f063b43a6295f2e2d6b13042d42a4c2049081c59124820f"
+        },
+        {
+          "file": "15_git_workflow.svg",
+          "sha256": "23ada76053666e69281e638aa85d2d701238ecd318f0c98c7ad5c3faba8cb092"
+        },
+        {
+          "file": "16_cicd_today.svg",
+          "sha256": "1ae4233a397925c0d95c276ef81a1de166c731b3bb12a49a56663e66cb5112b0"
+        },
+        {
+          "file": "17_proposed_ci.svg",
+          "sha256": "6b73947a5176dcdce4172b4d893fecce04f1d7b800972ce16acb45fa48071b71"
+        },
+        {
+          "file": "18_proposed_docker.svg",
+          "sha256": "05f56abbb980fd0dfd8f79c8fa54d71b3c753c975268e428cd8c5213611c12a7"
+        },
+        {
+          "file": "19_issues_roadmap.svg",
+          "sha256": "98d1d9febcf50c543a897b6fb60ee1a143e819c3b695eddfb1ddf08989198dc6"
+        },
+        {
+          "file": "20_summary_qa.svg",
+          "sha256": "59dc8a07824ddf375cbf62ce343bbe54879a8307b536b993c15217ed579402dd"
+        }
+      ]
+    },
+    "authoring_roundtrip": null
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "slides": 20,
+    "notes": 20,
+    "masters": 1,
+    "layouts": 1
+  },
+  "checks": {
+    "zip_integrity": "passed",
+    "slide_count": "passed",
+    "internal_relationships": "enforced-at-build",
+    "structured_package": "not-applicable",
+    "transitions": "enforced-at-build",
+    "animations": "enforced-at-build",
+    "project_svg_contract": "enforced-at-build",
+    "compatibility_normalization": "not-applicable",
+    "authoring_roundtrip": "not-applicable",
+    "quality_gate": "passed",
+    "quality_warnings": "warning",
+    "template_tokens": "passed",
+    "external_images": "passed",
+    "font_portability": "warning"
+  },
+  "quality": {
+    "status": "loaded",
+    "path": "validation/svg_quality_report.json",
+    "schema": "ppt-master.svg-quality-report.v1",
+    "stage": "final",
+    "source_match": "passed",
+    "source_fingerprint": {
+      "algorithm": "sha256",
+      "digest": "3b2bd4e34d88f5be0f6f0ff81c4de63cb4278bc010b119b640253eb5f3a80b0b",
+      "file_count": 20,
+      "files": [
+        {
+          "file": "01_cover.svg",
+          "sha256": "dd60f12e8851e902d1a21e2f29c3dbf20f030447a42bca17b60bee6f72f1553f"
+        },
+        {
+          "file": "02_agenda.svg",
+          "sha256": "ac9ceebefb416c87742870bf212edcb7e4864f7075c213a08da20db96f19342f"
+        },
+        {
+          "file": "03_problem_users.svg",
+          "sha256": "187d22c85e08567ba45b510c75b1e1f43c8ac6fac15868241d1779523b4bb7ef"
+        },
+        {
+          "file": "04_functional_requirements.svg",
+          "sha256": "f5a0eebefad4cf1a43e22a0c9591388c6dea77a84a92c8942169f48453f8bdac"
+        },
+        {
+          "file": "05_nonfunctional_requirements.svg",
+          "sha256": "cacb63550f2fd50ddaa759e70f653052955c7babf52b456975c909dea1637180"
+        },
+        {
+          "file": "06_architecture.svg",
+          "sha256": "f855566104b4d86c2281986a5e58da0aba83ed79f8223eed3315883932feb280"
+        },
+        {
+          "file": "07_design_alternatives.svg",
+          "sha256": "c1018c463822aa36e432049fc406ebe9ca1fbb8ad853d552bad927369c3f59a2"
+        },
+        {
+          "file": "08_component_structure.svg",
+          "sha256": "bab62046f0b3230539c41147c3e6dd621c04a4270e2079fa8d497187552e9a19"
+        },
+        {
+          "file": "09_data_model.svg",
+          "sha256": "5afd18b4b796bf906157f90dda2d4f1275d0ed493b62ad6ddff32a798d73bf81"
+        },
+        {
+          "file": "10_search_sequence.svg",
+          "sha256": "215d23825c6741818eedd594ea88be7f1be0eac0d227d1e768ee51a274e973b0"
+        },
+        {
+          "file": "11_tech_stack.svg",
+          "sha256": "9208f71935d1be2cc574af0a3d6071bf22bf06a3a832f2eb9265bb725be650e6"
+        },
+        {
+          "file": "12_live_screens.svg",
+          "sha256": "15bc9bf133ec211f5e08208e586d5d54ee41fe188d34cccc7712648647b0a700"
+        },
+        {
+          "file": "13_demo.svg",
+          "sha256": "e417b654e76171bcfc4dd9067001204c10dbc0573091a1da79e419e2d73eadc2"
+        },
+        {
+          "file": "14_testing.svg",
+          "sha256": "c3e6d5f83c04c1423f063b43a6295f2e2d6b13042d42a4c2049081c59124820f"
+        },
+        {
+          "file": "15_git_workflow.svg",
+          "sha256": "23ada76053666e69281e638aa85d2d701238ecd318f0c98c7ad5c3faba8cb092"
+        },
+        {
+          "file": "16_cicd_today.svg",
+          "sha256": "1ae4233a397925c0d95c276ef81a1de166c731b3bb12a49a56663e66cb5112b0"
+        },
+        {
+          "file": "17_proposed_ci.svg",
+          "sha256": "6b73947a5176dcdce4172b4d893fecce04f1d7b800972ce16acb45fa48071b71"
+        },
+        {
+          "file": "18_proposed_docker.svg",
+          "sha256": "05f56abbb980fd0dfd8f79c8fa54d71b3c753c975268e428cd8c5213611c12a7"
+        },
+        {
+          "file": "19_issues_roadmap.svg",
+          "sha256": "98d1d9febcf50c543a897b6fb60ee1a143e819c3b695eddfb1ddf08989198dc6"
+        },
+        {
+          "file": "20_summary_qa.svg",
+          "sha256": "59dc8a07824ddf375cbf62ce343bbe54879a8307b536b993c15217ed579402dd"
+        }
+      ]
+    },
+    "summary": {
+      "total": 20,
+      "passed": 0,
+      "warnings": 20,
+      "errors": 0
+    },
+    "categories": {
+      "blocking": {
+        "count": 0,
+        "issues": []
+      },
+      "introduced": {
+        "count": 23,
+        "issues": [
+          {
+            "file": "01_cover.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "02_agenda.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "03_problem_users.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "04_functional_requirements.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "05_nonfunctional_requirements.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (12 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): grid-rules:fill None -> 'none'; grid-rules:stroke-linecap None -> 'round'; grid-rules:stroke-width None -> '1' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "05_nonfunctional_requirements.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "06_architecture.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "07_design_alternatives.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "08_component_structure.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "09_data_model.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "10_search_sequence.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "11_tech_stack.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "12_live_screens.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): backup-note:font-size None -> '14'; text[61]:font-size '14' -> None; text[62]:font-size '14' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "12_live_screens.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "13_demo.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "13_demo.svg",
+            "message": "<text> (x=64, y=400; text='now, the demo.') exceeds <g id=\"demo-title\"> data-pptx-bounds on the horizontal axis: content (64.0, 287.8)-(1180.6, 446.2), container (64.0, 270.0)-(1164.0, 452.0), overflow horizontal 1.5%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈93.0 px per Latin char at 132px incl. headroom; ≈11 chars fit in 1100 px"
+          },
+          {
+            "file": "14_testing.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "15_git_workflow.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "16_cicd_today.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "17_proposed_ci.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "18_proposed_docker.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "19_issues_roadmap.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          },
+          {
+            "file": "20_summary_qa.svg",
+            "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Avenir Next LT Pro): Avenir Next LT Pro, Segoe UI, Arial, sans-serif"
+          }
+        ]
+      },
+      "inherited": {
+        "count": 0,
+        "issues": []
+      },
+      "source-import": {
+        "count": 0,
+        "summary": {
+          "warning_count": 0,
+          "by_code": {}
+        }
+      }
+    }
+  },
+  "resources": {
+    "unresolved_template_tokens": [],
+    "fonts": {
+      "stacks": [
+        "Aptos Mono, Consolas, Courier New, monospace",
+        "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
+        "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+        "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif"
+      ],
+      "generic_only_stacks": [],
+      "unsafe_exported_faces": [
+        {
+          "stack": "Aptos Mono, Consolas, Courier New, monospace",
+          "role": "latin",
+          "typeface": "Aptos Mono"
+        },
+        {
+          "stack": "Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
+          "role": "latin",
+          "typeface": "Avenir Next LT Pro Demi"
+        },
+        {
+          "stack": "Avenir Next LT Pro, Segoe UI, Arial, sans-serif",
+          "role": "latin",
+          "typeface": "Avenir Next LT Pro"
+        },
+        {
+          "stack": "Shantell Sans, Avenir Next LT Pro Demi, Segoe UI Semibold, Arial, sans-serif",
+          "role": "latin",
+          "typeface": "Shantell Sans"
+        }
+      ]
+    },
+    "images": {
+      "data_uri": 0,
+      "local": 9,
+      "external": 0,
+      "external_references": []
+    }
+  },
+  "export_policy": {
+    "project_svg_contract": "strict",
+    "dangerous_normalization_count": 0
+  },
+  "deck_motion": {
+    "transition": {
+      "effect": "fade",
+      "effect_options": {},
+      "duration": 0.4,
+      "auto_advance": null,
+      "sound": null
+    },
+    "animation": {
+      "effect": "none",
+      "effect_request": null,
+      "duration": 0.4,
+      "stagger": 0.5,
+      "trigger": "after-previous"
+    },
+    "cli_overrides": {
+      "transition": false,
+      "transition_duration": false,
+      "auto_advance": false,
+      "transition_sound": false,
+      "animation": false,
+      "animation_duration": false,
+      "animation_stagger": false,
+      "animation_trigger": false
+    },
+    "narration_timings": false
+  },
+  "backup_path": "/mnt/4tbhdd/Git/Organizations/Comp3500-SoftwareEngineering/Presentation/backup/20261121_190858/svg_output",
+  "conversion_trace_path": null
+}

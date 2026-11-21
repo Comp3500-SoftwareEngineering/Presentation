@@ -78,13 +78,13 @@
 
 # 14_testing
 
-[Speaker E · 7:00] We test the riskiest logic automatically. Unit tests check that search handles spelling, word order, full-width and Chinese text, and rejects script input. They also check that every product has a unique URL. A browser test checks four screen widths, no sideways scrolling and forty-four-pixel buttons. Our last run: four pass, zero fail.
+[Speaker E · 7:00] Think of testing as a pyramid. Cheap automatic checks sit at the top, and people review last. Types come first: astro check flags bad product data. Unit tests check that search handles spelling, word order, full-width and Chinese text, and rejects script input. They also check that every product has a unique URL. A browser test checks four screen widths, no sideways scrolling and forty-four-pixel buttons. Our last run: four pass, zero fail. By the time a pull request reaches a person, most mistakes are already caught.
 
 ---
 
 # 15_git_workflow
 
-[Speaker F · 7:30] Every change goes through a pull request. We branch, commit, then pull with rebase before we push. That rule stops unexpected merge conflicts on main. Then we open a pull request and review it before merging. A real example is pull request three, the compatibility checker: twenty files and over fourteen hundred new lines, now in review.
+[Speaker F · 7:30] Every change goes through a pull request. We branch, commit, then pull with rebase before we push. That rule stops unexpected merge conflicts on main. When we fix a bug, we add a test for it rather than a comment, so the same bug cannot come back quietly. Then we open a pull request and review it before merging. A real example is pull request three, the compatibility checker: twenty files and over fourteen hundred new lines, now in review.
 
 ---
 
@@ -96,7 +96,7 @@
 
 # 17_proposed_ci
 
-[Speaker F · 8:30] These next three slides are proposals that are not in the repository yet. First, a GitHub Actions workflow. On every pull request it installs, type-checks, runs the tests and builds. If a test fails, the merge is blocked, so Workers Builds only deploys code that passed.
+[Speaker F · 8:30] These next three slides are proposals that are not in the repository yet. First, a GitHub Actions workflow. On every pull request it installs, type-checks, runs the tests and builds. If a test fails, the merge is blocked, so Workers Builds only deploys code that passed. We are fixing our checks first and automating them second, because automating a weak process only repeats its mistakes faster.
 
 ---
 
