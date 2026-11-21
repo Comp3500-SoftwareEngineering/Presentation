@@ -2,7 +2,7 @@
 
 These are the slides for Group 56's COMP 3500SEF progress review (23 Nov 2026, L03, 10 minutes). The talk presents our PC parts storefront: [website.ummit.workers.dev](https://website.ummit.workers.dev/).
 
-**Deliverable:** [`Group56_Progress_Review.pptx`](Group56_Progress_Review.pptx). It has 20 slides, each with speaker notes, and the fonts are embedded.
+**Deliverable:** [`Group56_Progress_Review.pptx`](Group56_Progress_Review.pptx). It has 26 slides, each with speaker notes, and the fonts are embedded.
 
 ## Edit and rebuild
 
