@@ -41,6 +41,8 @@
 - subtitle: 24
 - annotation: 14
 - cover_title: 68
+- section_title: 96
+- section_subtitle: 28
 - hero_number: 42
 - code: 15
 - kicker: 13
@@ -63,24 +65,30 @@
 ## page_rhythm
 - P01: anchor
 - P02: anchor
-- P03: breathing
-- P04: dense
+- P03: anchor
+- P04: breathing
 - P05: dense
 - P06: dense
-- P07: dense
+- P07: anchor
 - P08: dense
 - P09: dense
 - P10: dense
 - P11: dense
 - P12: dense
-- P13: breathing
+- P13: anchor
 - P14: dense
 - P15: dense
 - P16: breathing
-- P17: dense
+- P17: anchor
 - P18: dense
-- P19: dense
-- P20: anchor
+- P19: anchor
+- P20: dense
+- P21: breathing
+- P22: anchor
+- P23: dense
+- P24: dense
+- P25: dense
+- P26: anchor
 
 ## pptx_structure
 - mode: flat

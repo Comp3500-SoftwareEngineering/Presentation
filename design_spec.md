@@ -7,7 +7,7 @@
 | --- | --- |
 | Project Name | group56_progress_review_dark |
 | Canvas Format | PPT 16:9, 1280 × 720 |
-| Page Count | 20 |
+| Page Count | 26 |
 | Primary Language | en |
 | Target Audience | COMP 3500SEF lecturer and L03 classmates at the in-class progress review |
 | Communication Intent | Walk through the software engineering process of the PC storefront in course order: requirements, design, implementation with live demo, testing, process, evolution |
@@ -85,6 +85,8 @@
 | Subtitle | 24 |
 | Annotation | 14 |
 | Cover title | 68 |
+| Section title | 96 |
+| Section subtitle | 28 |
 | Hero number | 42 |
 | Code | 15 |
 | Kicker | 13 |
@@ -144,7 +146,15 @@
 
 ### Part 2: Requirement engineering
 
-#### Slide 03 - Problem and users
+#### Slide 03 - Section: Requirements
+
+- **Audience move**: lost in a long talk → knows which section starts now
+- **Relationships**: none
+- **Title**: what users need
+- **Core message**: who we build for, and what they need to do.
+- **Content**: kicker, big title, one pink line
+
+#### Slide 04 - Problem and users
 
 - **Audience move**: why a storefront → sees the user problem
 - **Relationships**: contrast between today's pain and our answer
@@ -152,7 +162,7 @@
 - **Core message**: Shoppers waste time comparing parts across messy listings; we give one clean catalogue.
 - **Content**: Users: first-time builders, upgraders, Hong Kong shoppers searching in English and Chinese · Pain: specs scattered, inconsistent names (RTX4070 vs RTX 4070) · Answer: one catalogue, consistent specs, fast search
 
-#### Slide 04 - Functional requirements
+#### Slide 05 - Functional requirements
 
 - **Audience move**: vague idea → five concrete user stories
 - **Relationships**: membership of five stories in one requirement set
@@ -160,7 +170,7 @@
 - **Core message**: Every feature traces back to a user story.
 - **Content**: Code block template "As a <user>, I want <goal>, so that <reason>." · US1 browse new arrivals · US2 filter by category · US3 search in English or Chinese, any spelling · US4 open a product detail page · US5 shop on a phone
 
-#### Slide 05 - Non-functional requirements
+#### Slide 06 - Non-functional requirements
 
 - **Audience move**: features only → quality goals with measures
 - **Relationships**: membership of four quality goals
@@ -170,7 +180,15 @@
 
 ### Part 3: System design
 
-#### Slide 06 - Architecture
+#### Slide 07 - Section: Design
+
+- **Audience move**: lost in a long talk → knows which section starts now
+- **Relationships**: none
+- **Title**: how it fits together
+- **Core message**: architecture, prototypes, components, data, search.
+- **Content**: kicker, big title, one pink line
+
+#### Slide 08 - Architecture
 
 - **Audience move**: no system picture → sees five zones and what is built vs planned
 - **Relationships**: order from browser to Cloudflare to API to external services; membership of parts in zones; contrast built vs planned
@@ -178,7 +196,7 @@
 - **Core message**: Today the store is static on Cloudflare; the API, database and external services are planned.
 - **Content**: 01 Browser desktop + mobile · 02 Cloudflare DNS, CDN, WAF, Workers static assets (built) · 03 API + database: products, cart, orders (planned) · 04 Payment gateway, courier (planned) · 05 GitHub → Workers Builds → tests (built) · note adapted from our Assignment 1 five-zone architecture
 
-#### Slide 07 - Design alternatives
+#### Slide 09 - Design alternatives
 
 - **Audience move**: one design → sees three prototypes and why A won
 - **Relationships**: contrast of three prototypes; order prototypes to final choice
@@ -187,7 +205,7 @@
 - **Content**: A Catalogue: parts by role, fastest to scan → chosen · B Workbench: one build sheet, too narrow for browsing · C System map: shows compatibility, too complex for v1
 - **Images**: proto_A.png, proto_B.png, proto_C.png as three offset frames
 
-#### Slide 08 - Component structure
+#### Slide 10 - Component structure
 
 - **Audience move**: pages as a blur → sees reusable components
 - **Relationships**: parent: BaseLayout contains header, nav, grid, footer; pages compose components
@@ -195,7 +213,7 @@
 - **Core message**: One layout plus small components keeps every page consistent.
 - **Content**: Tree BaseLayout → SiteHeader, CategoryNav, ProductGrid (PartIcon), SiteFooter · Pages: index, products, products/[slug] · Code block from index.astro: BaseLayout, CategoryNav horizontal, ProductGrid products={latestProducts}
 
-#### Slide 09 - Data model
+#### Slide 11 - Data model
 
 - **Audience move**: data unknown → understands the Product type
 - **Relationships**: membership: Product belongs to one of 8 categories
@@ -203,7 +221,7 @@
 - **Core message**: A single typed Product list is the source of truth.
 - **Content**: Code block interface Product { category, code, kind, name, price, spec, image?, latest? } · categories 8 · products 32 · productSlug(name) → URL
 
-#### Slide 10 - Search sequence
+#### Slide 12 - Search sequence
 
 - **Audience move**: search is magic → sees the four-step flow
 - **Relationships**: order user → search box → normalizeSearch → matchesSearch → filtered grid; link query ?q= and ?category=
@@ -214,7 +232,15 @@
 
 ### Part 4: Implementation
 
-#### Slide 11 - Tech stack
+#### Slide 13 - Section: Implementation
+
+- **Audience move**: lost in a long talk → knows which section starts now
+- **Relationships**: none
+- **Title**: how we built it
+- **Core message**: the stack, the live site, and a demo.
+- **Content**: kicker, big title, one pink line
+
+#### Slide 14 - Tech stack
 
 - **Audience move**: tools unknown → knows each tool's job
 - **Relationships**: membership of four tools in the stack
@@ -222,7 +248,7 @@
 - **Core message**: A light static stack keeps the site fast and cheap.
 - **Content**: Astro 7 builds static pages · UnoCSS utility styling · Bun runs install, tests, build · Cloudflare Workers serves it worldwide · Code block package.json scripts dev, check, test, build
 
-#### Slide 12 - What we built
+#### Slide 15 - What we built
 
 - **Audience move**: claims → visual proof of four screens
 - **Relationships**: membership of four screens in one product
@@ -231,7 +257,7 @@
 - **Content**: Home · Catalogue · Product detail · Mobile 390 px · caption demo backup
 - **Images**: site_home.png, site_catalogue.png, site_product.png, site_mobile.png
 
-#### Slide 13 - Demo
+#### Slide 16 - Demo
 
 - **Audience move**: slides → live product
 - **Relationships**: none
@@ -241,7 +267,15 @@
 
 ### Part 5: Validation and process
 
-#### Slide 14 - Testing
+#### Slide 17 - Section: Testing
+
+- **Audience move**: lost in a long talk → knows which section starts now
+- **Relationships**: none
+- **Title**: how we know it works
+- **Core message**: where our tests run, before and after a merge.
+- **Content**: kicker, big title, one pink line
+
+#### Slide 18 - Testing
 
 - **Audience move**: trust us → sees automated checks
 - **Relationships**: membership of unit tests and browser tests under testing
@@ -249,7 +283,15 @@
 - **Core message**: Automated tests protect the riskiest logic.
 - **Content**: Unit tests (bun test): search spelling, word order, full-width, Chinese, rejects <script>; unique routes; known categories · Browser test (agent-browser): no reload, 4 viewports 320/390/768/1440, no overflow, 44 px actions · Code block test search matches ... with 3 asserts
 
-#### Slide 15 - Git workflow
+#### Slide 19 - Section: Process
+
+- **Audience move**: lost in a long talk → knows which section starts now
+- **Relationships**: none
+- **Title**: how we work together
+- **Core message**: pull requests and automatic deploys.
+- **Content**: kicker, big title, one pink line
+
+#### Slide 20 - Git workflow
 
 - **Audience move**: unknown teamwork → sees branch-PR-review-merge
 - **Relationships**: order branch → commit → pull --rebase → push → PR → review → merge
@@ -257,7 +299,7 @@
 - **Core message**: Branches and reviewed pull requests keep main working.
 - **Content**: Code block git switch -c feature/build-compatibility-check; git commit; git pull --rebase origin main; git push; PR · Rule pull --rebase before push · Example PR #3 compatibility checker, 20 files +1453/−106, in review
 
-#### Slide 16 - CI/CD today
+#### Slide 21 - CI/CD today
 
 - **Audience move**: deploy unknown → sees push-to-live
 - **Relationships**: order push main → Workers Builds → bun run build → live
@@ -267,7 +309,15 @@
 
 ### Part 6: Evolution
 
-#### Slide 17 - Proposed CI
+#### Slide 22 - Section: Evolution
+
+- **Audience move**: lost in a long talk → knows which section starts now
+- **Relationships**: none
+- **Title**: what comes next
+- **Core message**: CI, Docker and a roadmap.
+- **Content**: kicker, big title, one pink line
+
+#### Slide 23 - Proposed CI
 
 - **Audience move**: deploy without checks → sees the planned quality gate
 - **Relationships**: order install → check → test → build
@@ -275,7 +325,7 @@
 - **Core message**: GitHub Actions will run check, tests and build on every pull request.
 - **Content**: Tag Proposed · not yet in repo · Code block .github/workflows/ci.yml (on pull_request and push main; oven-sh/setup-bun; bun install --frozen-lockfile; bun run check; bun test; bun run build)
 
-#### Slide 18 - Proposed Docker
+#### Slide 24 - Proposed Docker
 
 - **Audience move**: works on my machine → same build everywhere
 - **Relationships**: order build stage → serve stage
@@ -283,7 +333,7 @@
 - **Core message**: A two-stage Dockerfile gives every member the same environment and prepares for the API.
 - **Content**: Tag Proposed · not yet in repo · Code block Dockerfile: FROM oven/bun AS build; bun install; bun run build; FROM nginx:alpine; COPY dist · Why: no local Node/Bun setup, ready for the planned API container
 
-#### Slide 19 - Issues and roadmap
+#### Slide 25 - Issues and roadmap
 
 - **Audience move**: vague future → tracked roadmap
 - **Relationships**: order roadmap items; membership of issues in board columns
@@ -293,7 +343,7 @@
 
 ### Part 7: Closing
 
-#### Slide 20 - Summary and Q&A
+#### Slide 26 - Summary and Q&A
 
 - **Audience move**: details → one memorable summary and open floor
 - **Relationships**: order of done, doing, next

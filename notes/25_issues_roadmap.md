@@ -1,0 +1,1 @@
+[Speaker F] Third, we will track the roadmap as GitHub issues, one per feature, on one board. To do: shopping cart, API and database, payment gateway, and the Dockerfile. Up next: the CI workflow. Done: catalogue and search, category filter, responsive layout, the custom PC builder, and thirty-eight tests.

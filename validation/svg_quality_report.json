@@ -4,8 +4,8 @@
   "target": "/mnt/4tbhdd/Git/Organizations/Comp3500-SoftwareEngineering/Presentation",
   "source_fingerprint": {
     "algorithm": "sha256",
-    "digest": "e77bd255c52b4aae4bac13dccde373ffda435f43bcb9031a3d4d5a130da0ecb0",
-    "file_count": 20,
+    "digest": "a9c92aa1698d32bb86faad14afb94abde1c9419f1963a3523cc30ecc418307c3",
+    "file_count": 26,
     "files": [
       {
         "file": "01_cover.svg",
@@ -13,86 +13,110 @@
       },
       {
         "file": "02_agenda.svg",
-        "sha256": "38c4a65e15f2e8ef4e193e64bbc110e853b841b4e6516e7c077ec780bda6c28c"
+        "sha256": "af13b21498f817f4b174286dba6f5d96c9247a861fd16789ab8ad6cfa11a989e"
       },
       {
-        "file": "03_problem_users.svg",
-        "sha256": "09be67807689227f2794fb2c9a699ff80777076a9bb464ebc13b34f75f00a211"
+        "file": "03_section_requirements.svg",
+        "sha256": "7157dd9912fddfad0878a48a4a1ebdc20720ebba2c5c2d36dedbdb484a4927e0"
       },
       {
-        "file": "04_functional_requirements.svg",
-        "sha256": "8b0ee3be285457934661e9df753ccf6670a02b0d52251b91eb5c65cdb82726fb"
+        "file": "04_problem_users.svg",
+        "sha256": "a65642f1b1d7ec6d1375af365e5556069543d53b6b7006b038e64fa41cd8496f"
       },
       {
-        "file": "05_nonfunctional_requirements.svg",
-        "sha256": "b9d5ca87f596d9688ca547bd228119874fbefc561857646005df51267382ba5a"
+        "file": "05_functional_requirements.svg",
+        "sha256": "6ba33a3a01aea51dd1291fcaeb06bab069ab0e36854117eb7ef405a4134bc90f"
       },
       {
-        "file": "06_architecture.svg",
-        "sha256": "dcf5e629562f7bc2f349c9140ca32f3e66646ae94d702d6fc089a17dd165e1fb"
+        "file": "06_nonfunctional_requirements.svg",
+        "sha256": "bb91dee0e7a939bac25d47923bc44cb62a1b27ff2cf1aa344f6ed035f67420de"
       },
       {
-        "file": "07_design_alternatives.svg",
-        "sha256": "6bdfdab981112b97f2ea32a3fcb4ea1d162f42882f1a78f6eceff860d04bd98e"
+        "file": "07_section_design.svg",
+        "sha256": "80c0b116048f0d776808369aed966a0a809382c66d8143c44979241dab5fe682"
       },
       {
-        "file": "08_component_structure.svg",
-        "sha256": "a8854238990f5259eddd9572230bd02d7bc6b7a8d007d0070f3eef0bacc0badf"
+        "file": "08_architecture.svg",
+        "sha256": "40d9153502aff8775b4384e410e62b61fb192dc0e8494179e0830071b9612afa"
       },
       {
-        "file": "09_data_model.svg",
-        "sha256": "e908131a5f9de6818ac3c39eb5a1cbe0b9381f7272a0120f58ba906e77738a76"
+        "file": "09_design_alternatives.svg",
+        "sha256": "8dbecabaaca483a45be104054ed782fe2ae7dab691ddd01eb580105fb4322b64"
       },
       {
-        "file": "10_search_sequence.svg",
-        "sha256": "5b2dfb68c3832926a49914c12eea380913be8cf87b5386b7c09b5419f9bce414"
+        "file": "10_component_structure.svg",
+        "sha256": "f992c8f949d0471008a4682ef460cc3fc81e0f91b516f9b84b559f16258f6caf"
       },
       {
-        "file": "11_tech_stack.svg",
-        "sha256": "c7e372383c8cba392e45b914b43d03ad77b02d2e7900ab95854d52d01b090f35"
+        "file": "11_data_model.svg",
+        "sha256": "dd3ff34f0c4a805884c0dd22069d187f8baab5662e1bbb1e36d53f2583d2fea4"
       },
       {
-        "file": "12_live_screens.svg",
-        "sha256": "21ebdf746554100412e4d80c0db81fd69aa5a2e8905c0eb33c35705b9d580a7f"
+        "file": "12_search_sequence.svg",
+        "sha256": "52919429056ad5110f949274a4452e38c02dc44d8f357a35ee1da992da0d83c2"
       },
       {
-        "file": "13_demo.svg",
-        "sha256": "ac7613bbb1c99ca5dfdccf821aed62ef86d8b4115dc6a0e9eb81cd4b5399d4a1"
+        "file": "13_section_implementation.svg",
+        "sha256": "013c8de481386147ea0e03f4d5012409e8f5190d3d991480997734ea84f2970a"
       },
       {
-        "file": "14_testing.svg",
-        "sha256": "abd945c13cc3d6a246db8ab291e5f44dce2ecf33e4e485364b8621a5d6b13293"
+        "file": "14_tech_stack.svg",
+        "sha256": "7adb19876afd4e340bfd9d4502ce4132a3ed0f8dcce58919ec60967390d263e0"
       },
       {
-        "file": "15_git_workflow.svg",
-        "sha256": "c39eb6166ac82c134163fa2961834912d9b34bb24cc845c081e26835318e61d5"
+        "file": "15_live_screens.svg",
+        "sha256": "9845585de190a29f7c5b34870e1ae9c8f5f67ef58c7d4d5a9da36aa4124ba634"
       },
       {
-        "file": "16_cicd_today.svg",
-        "sha256": "fba129ce79cce75fa9103c2833d0c88484ab349cfcef5b88487869cd8d0fbef3"
+        "file": "16_demo.svg",
+        "sha256": "67d570807029261b18ac32699f32c64b75a46fd31b21d9a8838313c72388ab6e"
       },
       {
-        "file": "17_proposed_ci.svg",
-        "sha256": "61ae7997087c95b50dce220f342b1c670e76f75d713238937851f6a42b4d244f"
+        "file": "17_section_testing.svg",
+        "sha256": "121482eab265a880510e08a037b8956b414d1596c5a5bbe7fe70646b2f20f748"
       },
       {
-        "file": "18_proposed_docker.svg",
-        "sha256": "db5566b2e801b7231ab07679cb405397c854eeed1bd7a5f7b2caf2340890c6fc"
+        "file": "18_testing.svg",
+        "sha256": "9c7e6abc9a792288e6f688b563c6481db0da3b71c0702dd94b024f2df133abb4"
       },
       {
-        "file": "19_issues_roadmap.svg",
-        "sha256": "e8448495a4d333cfffa6c74d372de881949982093fd5fb66fa610c501a535792"
+        "file": "19_section_process.svg",
+        "sha256": "4fdae511c255a2c4a223078b2727bcb3550fe649c9a3414b9c2b36459da49bdd"
       },
       {
-        "file": "20_summary_qa.svg",
-        "sha256": "aa6d6b2eed525102f194d28c206124f4906512934bbe26b72d71a26e373db121"
+        "file": "20_git_workflow.svg",
+        "sha256": "f1ba913ca94414ebadf4d35863ab4bdfac43dcfa46d74b6ab557ec2831667aae"
+      },
+      {
+        "file": "21_cicd_today.svg",
+        "sha256": "10e477f7a801d8c64313cc8a2b097421e2407d0155824e2d3d748eb5dbe73a90"
+      },
+      {
+        "file": "22_section_evolution.svg",
+        "sha256": "b67c563929b9f4f61e43920380cd03dd8463670a9a5f1985b8e7376b07dbb88e"
+      },
+      {
+        "file": "23_proposed_ci.svg",
+        "sha256": "8fb0c96fcd39991eddf5e2374247d4ad38f606a747f1ac73a6052098efc00436"
+      },
+      {
+        "file": "24_proposed_docker.svg",
+        "sha256": "c9eb62fb18d5cf5b54ac38a55e118fcc632d01daf97d9789994981af4dd68a4f"
+      },
+      {
+        "file": "25_issues_roadmap.svg",
+        "sha256": "2d9a24d0f0d98412fea608d646a8ce2b23ace84874eb97b2df3a442508cfcede"
+      },
+      {
+        "file": "26_summary_qa.svg",
+        "sha256": "69cf34dea244649696183e167c4af8c38a905624c50b480eac0abc5742823c7b"
       }
     ]
   },
   "summary": {
-    "total": 20,
+    "total": 26,
     "passed": 0,
-    "warnings": 20,
+    "warnings": 26,
     "errors": 0
   },
   "issue_types": {},
@@ -102,7 +126,7 @@
       "issues": []
     },
     "introduced": {
-      "count": 23,
+      "count": 35,
       "issues": [
         {
           "file": "01_cover.svg",
@@ -113,87 +137,135 @@
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
-          "file": "03_problem_users.svg",
+          "file": "03_section_requirements.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): section-title:font-family None -> 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif'; section-title:font-weight None -> 'bold'; text[38]:font-family 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "03_section_requirements.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
-          "file": "04_functional_requirements.svg",
+          "file": "04_problem_users.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
-          "file": "05_nonfunctional_requirements.svg",
+          "file": "05_functional_requirements.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
+        },
+        {
+          "file": "06_nonfunctional_requirements.svg",
           "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (12 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): grid-rules:fill None -> 'none'; grid-rules:stroke-linecap None -> 'round'; grid-rules:stroke-width None -> '1' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
         },
         {
-          "file": "05_nonfunctional_requirements.svg",
+          "file": "06_nonfunctional_requirements.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
-          "file": "06_architecture.svg",
+          "file": "07_section_design.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): section-title:font-family None -> 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif'; section-title:font-weight None -> 'bold'; text[38]:font-family 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "07_section_design.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
-          "file": "07_design_alternatives.svg",
+          "file": "08_architecture.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
-          "file": "08_component_structure.svg",
+          "file": "09_design_alternatives.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
-          "file": "09_data_model.svg",
+          "file": "10_component_structure.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
-          "file": "10_search_sequence.svg",
+          "file": "11_data_model.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
-          "file": "11_tech_stack.svg",
+          "file": "12_search_sequence.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
-          "file": "12_live_screens.svg",
+          "file": "13_section_implementation.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): section-title:font-family None -> 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif'; section-title:font-weight None -> 'bold'; text[38]:font-family 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "13_section_implementation.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
+        },
+        {
+          "file": "14_tech_stack.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
+        },
+        {
+          "file": "15_live_screens.svg",
           "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): backup-note:font-size None -> '14'; text[61]:font-size '14' -> None; text[62]:font-size '14' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
         },
         {
-          "file": "12_live_screens.svg",
+          "file": "15_live_screens.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
-          "file": "13_demo.svg",
+          "file": "16_demo.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
-          "file": "13_demo.svg",
+          "file": "16_demo.svg",
           "message": "<text> (x=64, y=400; text='now, the demo.') exceeds <g id=\"demo-title\"> data-pptx-bounds on the horizontal axis: content (64.0, 287.8)-(1180.6, 446.2), container (64.0, 270.0)-(1164.0, 452.0), overflow horizontal 1.5%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈93.0 px per Latin char at 132px incl. headroom; ≈11 chars fit in 1100 px"
         },
         {
-          "file": "14_testing.svg",
+          "file": "17_section_testing.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): section-title:font-family None -> 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif'; section-title:font-weight None -> 'bold'; text[38]:font-family 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "17_section_testing.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
-          "file": "15_git_workflow.svg",
+          "file": "18_testing.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
-          "file": "16_cicd_today.svg",
+          "file": "19_section_process.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): section-title:font-family None -> 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif'; section-title:font-weight None -> 'bold'; text[38]:font-family 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "19_section_process.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
-          "file": "17_proposed_ci.svg",
+          "file": "20_git_workflow.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
-          "file": "18_proposed_docker.svg",
+          "file": "21_cicd_today.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
-          "file": "19_issues_roadmap.svg",
+          "file": "22_section_evolution.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): section-title:font-family None -> 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif'; section-title:font-weight None -> 'bold'; text[38]:font-family 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "22_section_evolution.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         },
         {
-          "file": "20_summary_qa.svg",
+          "file": "23_proposed_ci.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
+        },
+        {
+          "file": "24_proposed_docker.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
+        },
+        {
+          "file": "25_issues_roadmap.svg",
+          "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
+        },
+        {
+          "file": "26_summary_qa.svg",
           "message": "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
         }
       ]
@@ -215,63 +287,75 @@
       "#8A847B": [
         "01_cover.svg",
         "02_agenda.svg",
-        "03_problem_users.svg",
-        "04_functional_requirements.svg",
-        "05_nonfunctional_requirements.svg",
-        "06_architecture.svg",
-        "07_design_alternatives.svg",
-        "08_component_structure.svg",
-        "09_data_model.svg",
-        "10_search_sequence.svg",
-        "11_tech_stack.svg",
-        "12_live_screens.svg",
-        "13_demo.svg",
-        "14_testing.svg",
-        "15_git_workflow.svg",
-        "16_cicd_today.svg",
-        "17_proposed_ci.svg",
-        "18_proposed_docker.svg",
-        "19_issues_roadmap.svg",
-        "20_summary_qa.svg"
+        "03_section_requirements.svg",
+        "04_problem_users.svg",
+        "05_functional_requirements.svg",
+        "06_nonfunctional_requirements.svg",
+        "07_section_design.svg",
+        "08_architecture.svg",
+        "09_design_alternatives.svg",
+        "10_component_structure.svg",
+        "11_data_model.svg",
+        "12_search_sequence.svg",
+        "13_section_implementation.svg",
+        "14_tech_stack.svg",
+        "15_live_screens.svg",
+        "16_demo.svg",
+        "17_section_testing.svg",
+        "18_testing.svg",
+        "19_section_process.svg",
+        "20_git_workflow.svg",
+        "21_cicd_today.svg",
+        "22_section_evolution.svg",
+        "23_proposed_ci.svg",
+        "24_proposed_docker.svg",
+        "25_issues_roadmap.svg",
+        "26_summary_qa.svg"
       ],
       "#D9A3A3": [
         "02_agenda.svg",
-        "03_problem_users.svg",
-        "04_functional_requirements.svg",
-        "05_nonfunctional_requirements.svg",
-        "06_architecture.svg",
-        "07_design_alternatives.svg",
-        "08_component_structure.svg",
-        "09_data_model.svg",
-        "10_search_sequence.svg",
-        "11_tech_stack.svg",
-        "12_live_screens.svg",
-        "14_testing.svg",
-        "15_git_workflow.svg",
-        "16_cicd_today.svg",
-        "17_proposed_ci.svg",
-        "18_proposed_docker.svg",
-        "19_issues_roadmap.svg",
-        "20_summary_qa.svg"
+        "03_section_requirements.svg",
+        "04_problem_users.svg",
+        "05_functional_requirements.svg",
+        "06_nonfunctional_requirements.svg",
+        "07_section_design.svg",
+        "08_architecture.svg",
+        "09_design_alternatives.svg",
+        "10_component_structure.svg",
+        "11_data_model.svg",
+        "12_search_sequence.svg",
+        "13_section_implementation.svg",
+        "14_tech_stack.svg",
+        "15_live_screens.svg",
+        "17_section_testing.svg",
+        "18_testing.svg",
+        "19_section_process.svg",
+        "20_git_workflow.svg",
+        "21_cicd_today.svg",
+        "22_section_evolution.svg",
+        "23_proposed_ci.svg",
+        "24_proposed_docker.svg",
+        "25_issues_roadmap.svg",
+        "26_summary_qa.svg"
       ]
     },
     "fonts": {},
     "sizes": {
       "132": [
-        "13_demo.svg"
+        "16_demo.svg"
       ]
     }
   },
   "carrier_receipt": {
     "scope": "informational-not-a-quota",
-    "pages": 20,
+    "pages": 26,
     "totals": {
-      "text_elements": 348,
+      "text_elements": 372,
       "image_placements": 9,
       "icons": 0,
-      "svg_geometry_elements": 775,
+      "svg_geometry_elements": 967,
       "preset_shapes": 24,
-      "page_frame_elements": 623,
+      "page_frame_elements": 809,
       "marker_uses": 0,
       "inline_emphasis_runs": 80,
       "gradient_uses": 0,
@@ -292,13 +376,13 @@
     },
     "relationship_pages": 17,
     "geometry_elements": {
-      "circle": 560,
+      "circle": 728,
       "ellipse": 0,
       "line": 0,
-      "path": 137,
+      "path": 149,
       "polygon": 0,
       "polyline": 0,
-      "rect": 78
+      "rect": 90
     },
     "preset_names": {
       "chevron": 17,
@@ -459,11 +543,79 @@
         }
       },
       "passed": true,
-      "source_sha256": "38c4a65e15f2e8ef4e193e64bbc110e853b841b4e6516e7c077ec780bda6c28c"
+      "source_sha256": "af13b21498f817f4b174286dba6f5d96c9247a861fd16789ab8ad6cfa11a989e"
     },
     {
-      "file": "03_problem_users.svg",
-      "path": "svg_output/03_problem_users.svg",
+      "file": "03_section_requirements.svg",
+      "path": "svg_output/03_section_requirements.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): section-title:font-family None -> 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif'; section-title:font-weight None -> 'bold'; text[38]:font-family 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 4,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 28,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 2
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 31,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
+        ],
+        "text_elements": 4,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#8A847B",
+            "#D9A3A3"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "7157dd9912fddfad0878a48a4a1ebdc20720ebba2c5c2d36dedbdb484a4927e0"
+    },
+    {
+      "file": "04_problem_users.svg",
+      "path": "svg_output/04_problem_users.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -526,11 +678,11 @@
         }
       },
       "passed": true,
-      "source_sha256": "09be67807689227f2794fb2c9a699ff80777076a9bb464ebc13b34f75f00a211"
+      "source_sha256": "a65642f1b1d7ec6d1375af365e5556069543d53b6b7006b038e64fa41cd8496f"
     },
     {
-      "file": "04_functional_requirements.svg",
-      "path": "svg_output/04_functional_requirements.svg",
+      "file": "05_functional_requirements.svg",
+      "path": "svg_output/05_functional_requirements.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -594,11 +746,11 @@
         }
       },
       "passed": true,
-      "source_sha256": "8b0ee3be285457934661e9df753ccf6670a02b0d52251b91eb5c65cdb82726fb"
+      "source_sha256": "6ba33a3a01aea51dd1291fcaeb06bab069ab0e36854117eb7ef405a4134bc90f"
     },
     {
-      "file": "05_nonfunctional_requirements.svg",
-      "path": "svg_output/05_nonfunctional_requirements.svg",
+      "file": "06_nonfunctional_requirements.svg",
+      "path": "svg_output/06_nonfunctional_requirements.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -662,11 +814,79 @@
         }
       },
       "passed": true,
-      "source_sha256": "b9d5ca87f596d9688ca547bd228119874fbefc561857646005df51267382ba5a"
+      "source_sha256": "bb91dee0e7a939bac25d47923bc44cb62a1b27ff2cf1aa344f6ed035f67420de"
     },
     {
-      "file": "06_architecture.svg",
-      "path": "svg_output/06_architecture.svg",
+      "file": "07_section_design.svg",
+      "path": "svg_output/07_section_design.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): section-title:font-family None -> 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif'; section-title:font-weight None -> 'bold'; text[38]:font-family 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 4,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 28,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 2
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 31,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
+        ],
+        "text_elements": 4,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#8A847B",
+            "#D9A3A3"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "80c0b116048f0d776808369aed966a0a809382c66d8143c44979241dab5fe682"
+    },
+    {
+      "file": "08_architecture.svg",
+      "path": "svg_output/08_architecture.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -731,11 +951,11 @@
         }
       },
       "passed": true,
-      "source_sha256": "dcf5e629562f7bc2f349c9140ca32f3e66646ae94d702d6fc089a17dd165e1fb"
+      "source_sha256": "40d9153502aff8775b4384e410e62b61fb192dc0e8494179e0830071b9612afa"
     },
     {
-      "file": "07_design_alternatives.svg",
-      "path": "svg_output/07_design_alternatives.svg",
+      "file": "09_design_alternatives.svg",
+      "path": "svg_output/09_design_alternatives.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -802,11 +1022,11 @@
         }
       },
       "passed": true,
-      "source_sha256": "6bdfdab981112b97f2ea32a3fcb4ea1d162f42882f1a78f6eceff860d04bd98e"
+      "source_sha256": "8dbecabaaca483a45be104054ed782fe2ae7dab691ddd01eb580105fb4322b64"
     },
     {
-      "file": "08_component_structure.svg",
-      "path": "svg_output/08_component_structure.svg",
+      "file": "10_component_structure.svg",
+      "path": "svg_output/10_component_structure.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -870,11 +1090,11 @@
         }
       },
       "passed": true,
-      "source_sha256": "a8854238990f5259eddd9572230bd02d7bc6b7a8d007d0070f3eef0bacc0badf"
+      "source_sha256": "f992c8f949d0471008a4682ef460cc3fc81e0f91b516f9b84b559f16258f6caf"
     },
     {
-      "file": "09_data_model.svg",
-      "path": "svg_output/09_data_model.svg",
+      "file": "11_data_model.svg",
+      "path": "svg_output/11_data_model.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -938,11 +1158,11 @@
         }
       },
       "passed": true,
-      "source_sha256": "e908131a5f9de6818ac3c39eb5a1cbe0b9381f7272a0120f58ba906e77738a76"
+      "source_sha256": "dd3ff34f0c4a805884c0dd22069d187f8baab5662e1bbb1e36d53f2583d2fea4"
     },
     {
-      "file": "10_search_sequence.svg",
-      "path": "svg_output/10_search_sequence.svg",
+      "file": "12_search_sequence.svg",
+      "path": "svg_output/12_search_sequence.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -1010,11 +1230,79 @@
         }
       },
       "passed": true,
-      "source_sha256": "5b2dfb68c3832926a49914c12eea380913be8cf87b5386b7c09b5419f9bce414"
+      "source_sha256": "52919429056ad5110f949274a4452e38c02dc44d8f357a35ee1da992da0d83c2"
     },
     {
-      "file": "11_tech_stack.svg",
-      "path": "svg_output/11_tech_stack.svg",
+      "file": "13_section_implementation.svg",
+      "path": "svg_output/13_section_implementation.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): section-title:font-family None -> 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif'; section-title:font-weight None -> 'bold'; text[38]:font-family 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 4,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 28,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 2
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 31,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
+        ],
+        "text_elements": 4,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#8A847B",
+            "#D9A3A3"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "013c8de481386147ea0e03f4d5012409e8f5190d3d991480997734ea84f2970a"
+    },
+    {
+      "file": "14_tech_stack.svg",
+      "path": "svg_output/14_tech_stack.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -1078,11 +1366,11 @@
         }
       },
       "passed": true,
-      "source_sha256": "c7e372383c8cba392e45b914b43d03ad77b02d2e7900ab95854d52d01b090f35"
+      "source_sha256": "7adb19876afd4e340bfd9d4502ce4132a3ed0f8dcce58919ec60967390d263e0"
     },
     {
-      "file": "12_live_screens.svg",
-      "path": "svg_output/12_live_screens.svg",
+      "file": "15_live_screens.svg",
+      "path": "svg_output/15_live_screens.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -1151,11 +1439,11 @@
         }
       },
       "passed": true,
-      "source_sha256": "21ebdf746554100412e4d80c0db81fd69aa5a2e8905c0eb33c35705b9d580a7f"
+      "source_sha256": "9845585de190a29f7c5b34870e1ae9c8f5f67ef58c7d4d5a9da36aa4124ba634"
     },
     {
-      "file": "13_demo.svg",
-      "path": "svg_output/13_demo.svg",
+      "file": "16_demo.svg",
+      "path": "svg_output/16_demo.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -1222,11 +1510,79 @@
         }
       },
       "passed": true,
-      "source_sha256": "ac7613bbb1c99ca5dfdccf821aed62ef86d8b4115dc6a0e9eb81cd4b5399d4a1"
+      "source_sha256": "67d570807029261b18ac32699f32c64b75a46fd31b21d9a8838313c72388ab6e"
     },
     {
-      "file": "14_testing.svg",
-      "path": "svg_output/14_testing.svg",
+      "file": "17_section_testing.svg",
+      "path": "svg_output/17_section_testing.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): section-title:font-family None -> 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif'; section-title:font-weight None -> 'bold'; text[38]:font-family 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 4,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 28,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 2
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 31,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
+        ],
+        "text_elements": 4,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#8A847B",
+            "#D9A3A3"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "121482eab265a880510e08a037b8956b414d1596c5a5bbe7fe70646b2f20f748"
+    },
+    {
+      "file": "18_testing.svg",
+      "path": "svg_output/18_testing.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -1289,11 +1645,79 @@
         }
       },
       "passed": true,
-      "source_sha256": "abd945c13cc3d6a246db8ab291e5f44dce2ecf33e4e485364b8621a5d6b13293"
+      "source_sha256": "9c7e6abc9a792288e6f688b563c6481db0da3b71c0702dd94b024f2df133abb4"
     },
     {
-      "file": "15_git_workflow.svg",
-      "path": "svg_output/15_git_workflow.svg",
+      "file": "19_section_process.svg",
+      "path": "svg_output/19_section_process.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): section-title:font-family None -> 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif'; section-title:font-weight None -> 'bold'; text[38]:font-family 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 4,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 28,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 2
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 31,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
+        ],
+        "text_elements": 4,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#8A847B",
+            "#D9A3A3"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "4fdae511c255a2c4a223078b2727bcb3550fe649c9a3414b9c2b36459da49bdd"
+    },
+    {
+      "file": "20_git_workflow.svg",
+      "path": "svg_output/20_git_workflow.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -1359,11 +1783,11 @@
         }
       },
       "passed": true,
-      "source_sha256": "c39eb6166ac82c134163fa2961834912d9b34bb24cc845c081e26835318e61d5"
+      "source_sha256": "f1ba913ca94414ebadf4d35863ab4bdfac43dcfa46d74b6ab557ec2831667aae"
     },
     {
-      "file": "16_cicd_today.svg",
-      "path": "svg_output/16_cicd_today.svg",
+      "file": "21_cicd_today.svg",
+      "path": "svg_output/21_cicd_today.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -1429,11 +1853,79 @@
         }
       },
       "passed": true,
-      "source_sha256": "fba129ce79cce75fa9103c2833d0c88484ab349cfcef5b88487869cd8d0fbef3"
+      "source_sha256": "10e477f7a801d8c64313cc8a2b097421e2407d0155824e2d3d748eb5dbe73a90"
     },
     {
-      "file": "17_proposed_ci.svg",
-      "path": "svg_output/17_proposed_ci.svg",
+      "file": "22_section_evolution.svg",
+      "path": "svg_output/22_section_evolution.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): section-title:font-family None -> 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif'; section-title:font-weight None -> 'bold'; text[38]:font-family 'Shantell Sans, Segoe UI Semibold, Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Shantell Sans): Shantell Sans, Segoe UI, Arial, sans-serif"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 4,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 28,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 2
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 31,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Shantell Sans, Segoe UI Semibold, Arial, sans-serif",
+          "Shantell Sans, Segoe UI, Arial, sans-serif"
+        ],
+        "text_elements": 4,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#8A847B",
+            "#D9A3A3"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "b67c563929b9f4f61e43920380cd03dd8463670a9a5f1985b8e7376b07dbb88e"
+    },
+    {
+      "file": "23_proposed_ci.svg",
+      "path": "svg_output/23_proposed_ci.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -1499,11 +1991,11 @@
         }
       },
       "passed": true,
-      "source_sha256": "61ae7997087c95b50dce220f342b1c670e76f75d713238937851f6a42b4d244f"
+      "source_sha256": "8fb0c96fcd39991eddf5e2374247d4ad38f606a747f1ac73a6052098efc00436"
     },
     {
-      "file": "18_proposed_docker.svg",
-      "path": "svg_output/18_proposed_docker.svg",
+      "file": "24_proposed_docker.svg",
+      "path": "svg_output/24_proposed_docker.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -1569,11 +2061,11 @@
         }
       },
       "passed": true,
-      "source_sha256": "db5566b2e801b7231ab07679cb405397c854eeed1bd7a5f7b2caf2340890c6fc"
+      "source_sha256": "c9eb62fb18d5cf5b54ac38a55e118fcc632d01daf97d9789994981af4dd68a4f"
     },
     {
-      "file": "19_issues_roadmap.svg",
-      "path": "svg_output/19_issues_roadmap.svg",
+      "file": "25_issues_roadmap.svg",
+      "path": "svg_output/25_issues_roadmap.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -1637,11 +2129,11 @@
         }
       },
       "passed": true,
-      "source_sha256": "e8448495a4d333cfffa6c74d372de881949982093fd5fb66fa610c501a535792"
+      "source_sha256": "2d9a24d0f0d98412fea608d646a8ce2b23ace84874eb97b2df3a442508cfcede"
     },
     {
-      "file": "20_summary_qa.svg",
-      "path": "svg_output/20_summary_qa.svg",
+      "file": "26_summary_qa.svg",
+      "path": "svg_output/26_summary_qa.svg",
       "exists": true,
       "errors": [],
       "warnings": [
@@ -1706,7 +2198,7 @@
         }
       },
       "passed": true,
-      "source_sha256": "aa6d6b2eed525102f194d28c206124f4906512934bbe26b72d71a26e373db121"
+      "source_sha256": "69cf34dea244649696183e167c4af8c38a905624c50b480eac0abc5742823c7b"
     }
   ]
 }

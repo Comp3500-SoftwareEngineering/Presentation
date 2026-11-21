@@ -1,0 +1,1 @@
+[Speaker D · 4:30] Our stack has four tools. Astro builds every page to static HTML. UnoCSS gives us utility classes and ships only the CSS we use. Bun installs, tests and builds quickly. Cloudflare serves the site worldwide. One command, bun run build, produces the whole static site.
