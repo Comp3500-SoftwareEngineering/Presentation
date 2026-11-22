@@ -7,16 +7,42 @@
     <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">example-based vs property-based</text>
     <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">normal tests replay steps, Bombadil checks rules</text>
   </g>
-  <g id="compare" data-pptx-bounds="64 200 1152 260">
-    <path d="M 63.5 200.0 L 615.0 199.6 L 615.0 448.8 L 63.5 449.1 Z" stroke-linejoin="round" fill="#2B2926" stroke="#4A4642" stroke-width="1"/>
-    <path d="M 663.5 200.6 L 1214.9 200.3 L 1215.1 450.7 L 664.6 449.3 Z" stroke-linejoin="round" fill="#2B2926" stroke="#4A4642" stroke-width="1"/>
+  <g id="compare" data-pptx-bounds="64 200 1152 340">
+    <path d="M 64.7 201.1 L 615.0 199.0 L 616.6 519.6 L 63.7 520.9 Z" stroke-linejoin="round" fill="#2B2926" stroke="#4A4642" stroke-width="1"/>
+    <path d="M 664.6 200.4 L 1216.9 200.6 L 1216.7 520.3 L 664.2 518.9 Z" stroke-linejoin="round" fill="#2B2926" stroke="#4A4642" stroke-width="1"/>
     <text x="92" y="248" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">Example-based, like Playwright</text>
     <text x="692" y="248" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">Property-based, like Bombadil</text>
     <text x="92" y="300" font-size="20" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Click Build, pick a CPU,<tspan x="92" dy="30">expect a total of HK$ 1,399.</tspan><tspan x="92" dy="30"> </tspan><tspan x="92" dy="30">One path, written by a person.</tspan><tspan x="92" dy="30">It finds only what they thought of.</tspan></text>
     <text x="692" y="300" font-size="20" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Whatever the user does,<tspan x="692" dy="30">the total equals the sum of the lines.</tspan><tspan x="692" dy="30"> </tspan><tspan x="692" dy="30">Thousands of paths, no script.</tspan><tspan x="692" dy="30">It finds what nobody thought of.</tspan></text>
+    <path d="M 112 478 Q 179.75 474.0 248 470" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 248 470 Q 313.5 477.8 380 486" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 380 486 Q 449.5 479.4 520 474" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1.5"/>
+    <circle cx="112" cy="478" r="5" fill="#8FA3B8"/>
+    <circle cx="248" cy="470" r="5" fill="#8FA3B8"/>
+    <circle cx="380" cy="486" r="5" fill="#8FA3B8"/>
+    <circle cx="520" cy="474" r="5" fill="#8FA3B8"/>
+    <path d="M 700 480 Q 914.75 459.55 1130 440" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1"/>
+    <circle cx="1130" cy="440" r="3" fill="#8FA3B8"/>
+    <path d="M 700 480 Q 914.75 464.3 1130 448" fill="none" stroke-linecap="round" stroke="#D9A3A3" stroke-width="1"/>
+    <circle cx="1130" cy="448" r="3" fill="#D9A3A3"/>
+    <path d="M 700 480 Q 914.45 468.15 1130 456" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1"/>
+    <circle cx="1130" cy="456" r="3" fill="#8FA3B8"/>
+    <path d="M 700 480 Q 914.55 472.35 1130 464" fill="none" stroke-linecap="round" stroke="#D9A3A3" stroke-width="1"/>
+    <circle cx="1130" cy="464" r="3" fill="#D9A3A3"/>
+    <path d="M 700 480 Q 915.3 475.65 1130 472" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1"/>
+    <circle cx="1130" cy="472" r="3" fill="#8FA3B8"/>
+    <path d="M 700 480 Q 915.4 480.25 1130 480" fill="none" stroke-linecap="round" stroke="#D9A3A3" stroke-width="1"/>
+    <circle cx="1130" cy="480" r="3" fill="#D9A3A3"/>
+    <path d="M 700 480 Q 914.5 483.9 1130 488" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1"/>
+    <circle cx="1130" cy="488" r="3" fill="#8FA3B8"/>
+    <path d="M 700 480 Q 915.25 488.5 1130 496" fill="none" stroke-linecap="round" stroke="#D9A3A3" stroke-width="1"/>
+    <circle cx="1130" cy="496" r="3" fill="#D9A3A3"/>
+    <path d="M 700 480 Q 914.6 491.7 1130 504" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1"/>
+    <circle cx="1130" cy="504" r="3" fill="#8FA3B8"/>
+    <circle cx="700" cy="480" r="6" fill="#8FA3B8"/>
   </g>
-  <g id="scale" data-pptx-bounds="64 480 1152 60">
-    <text x="64" y="508" font-size="20" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">Our site has 32 products and 390,625 possible builds, so nobody can write every path.</text>
+  <g id="scale" data-pptx-bounds="64 540 1152 60">
+    <text x="64" y="566" font-size="20" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">Our site has 32 products and 390,625 possible builds, so nobody can write every path.</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">23 / 45</text>
