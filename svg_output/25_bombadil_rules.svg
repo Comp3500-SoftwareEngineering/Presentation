@@ -7,19 +7,35 @@
     <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">two things we write</text>
     <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">one extractor and eight rules in 77 lines</text>
   </g>
-  <g id="two" data-pptx-bounds="64 200 1152 340">
-    <path d="M 64.2 199.7 L 615.5 199.9 L 615.6 541.1 L 64.3 540.0 Z" stroke-linejoin="round" fill="#2B2926" stroke="#4A4642" stroke-width="1"/>
-    <path d="M 664.4 200.0 L 1215.2 198.9 L 1217.1 540.8 L 663.0 540.3 Z" stroke-linejoin="round" fill="#2B2926" stroke="#4A4642" stroke-width="1"/>
-    <text x="92" y="246" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">1  Extractor</text>
-    <text x="92" y="278" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">One function reads what the user can see:</text>
-    <text x="92" y="318" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">the heading and the tab title<tspan x="92" dy="26">the highlighted menu item</tspan><tspan x="92" dy="26">the product count</tspan><tspan x="92" dy="26">the build total</tspan><tspan x="92" dy="26">image alt text</tspan><tspan x="92" dy="26">button and link sizes</tspan></text>
-    <text x="692" y="246" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">2  Properties</text>
-    <text x="692" y="278" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">Rules written with always(...):</text>
-    <text x="692" y="318" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">no horizontal scroll<tspan x="692" dy="26">one h1 per page</tspan><tspan x="692" dy="26">tab title matches the page</tspan><tspan x="692" dy="26">menu marks the current page</tspan><tspan x="692" dy="26">result count matches the products</tspan><tspan x="692" dy="26">build total is the sum of the lines</tspan><tspan x="692" dy="26">images have alt text</tspan><tspan x="692" dy="26">controls at least 24 by 24 px</tspan></text>
+  <g id="code" data-pptx-bounds="64 196 800 450">
+    <rect x="64" y="196" width="800" height="450" fill="#2B2926"/>
+    <text x="88" y="226" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="13" fill="#A39E96">tests/ui.bombadil.ts · simplified</text>
+    <rect x="64" y="538" width="800" height="24" fill="#8FA3B8" fill-opacity="0.12"/>
+    <rect x="64" y="538" width="4" height="24" fill="#8FA3B8"/>
+    <text x="88" y="256" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0"><tspan fill="#A39E96">// 1  Extractor: one snapshot of what the user can see</tspan></tspan></text>
+    <text x="88" y="279" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">const page = <tspan fill="#8FA3B8">extract</tspan>(({ document, window }) =&gt; {</tspan></text>
+    <text x="88" y="302" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0"><tspan fill="#A39E96">  …</tspan></tspan></text>
+    <text x="88" y="325" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">  return { title, h1, overflow, navCurrent, catalogue,</tspan></text>
+    <text x="88" y="348" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">           build, missingAlt, smallTargets };</tspan></text>
+    <text x="88" y="371" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">});</tspan></text>
+    <text x="88" y="417" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0"><tspan fill="#A39E96">// 2  Properties: rules that must hold after every step</tspan></tspan></text>
+    <text x="88" y="440" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">export const noHorizontalOverflow = <tspan fill="#8FA3B8">always</tspan>(() =&gt; !page.current.overflow);</tspan></text>
+    <text x="88" y="463" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">export const oneHeadingPerPage = <tspan fill="#8FA3B8">always</tspan>(() =&gt; page.current.h1.length === 1);</tspan></text>
+    <text x="88" y="486" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">export const titleMatchesPage = <tspan fill="#8FA3B8">always</tspan>(<tspan fill="#8FA3B8">eventually</tspan>(titleIsCurrent)…);</tspan></text>
+    <text x="88" y="509" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">export const navMarksCurrentPage = <tspan fill="#8FA3B8">always</tspan>(<tspan fill="#8FA3B8">eventually</tspan>(navIsCurrent)…);</tspan></text>
+    <text x="88" y="532" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">export const resultCountMatchesVisibleProducts = <tspan fill="#8FA3B8">always</tspan>(() =&gt; …);</tspan></text>
+    <text x="88" y="555" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">export const buildTotalIsSumOfLines = <tspan fill="#8FA3B8">always</tspan>(() =&gt; …);</tspan></text>
+    <text x="88" y="578" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">export const imagesHaveAlt = <tspan fill="#8FA3B8">always</tspan>(() =&gt; page.current.missingAlt === 0);</tspan></text>
+    <text x="88" y="601" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">export const controlsAreLargeEnough = <tspan fill="#8FA3B8">always</tspan>(() =&gt; page.current.smallTargets.length === 0);</tspan></text>
   </g>
-  <g id="defaults" data-pptx-bounds="64 560 1152 90">
-    <text x="64" y="578" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Bombadil also ships four default rules: no uncaught exceptions, no unhandled promise rejections,<tspan x="64" dy="26">no console errors and no HTTP 4xx or 5xx.</tspan></text>
-    <text x="64" y="640" font-size="14" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">It finds breaks of the rules we wrote. It does not judge design or looks.</text>
+  <g id="notes" data-pptx-bounds="890 196 326 470">
+    <text x="890" y="246" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">1  Extractor</text>
+    <text x="890" y="276" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Reads what the user<tspan x="890" dy="26">can see.</tspan></text>
+    <text x="890" y="336" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">2  Properties</text>
+    <text x="890" y="366" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Eight rules written with<tspan x="890" dy="26">always(...). Each must hold</tspan><tspan x="890" dy="26">after every step.</tspan></text>
+    <text x="890" y="456" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">Defaults</text>
+    <text x="890" y="486" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Four more ship with Bombadil:<tspan x="890" dy="26">no uncaught exceptions,</tspan><tspan x="890" dy="26">no rejected promises,</tspan><tspan x="890" dy="26">no console errors,</tspan><tspan x="890" dy="26">no HTTP 4xx or 5xx.</tspan></text>
+    <text x="890" y="636" font-size="14" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">It finds breaks of the rules we wrote.<tspan x="890" dy="21">It does not judge design or looks.</tspan></text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">25 / 45</text>
