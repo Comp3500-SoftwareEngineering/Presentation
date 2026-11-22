@@ -1,1 +1,1 @@
-[Speaker E · 5:00] Show new arrivals, filter to Graphics cards and search for full-width 4070. In the builder, choose the Ryzen 7 7800X3D. Under Motherboards, choose Show all parts and select MAG B760 TOMAHAWK WIFI to show the warning. Use the backup screenshots if offline. Keep this to ninety seconds.
+[Speaker D] Open website.ummit.workers.dev/build/. Choose a category, filter the options and select a part. The builder evaluates compatibility. If a warning appears, try another part and check again. Review the selected parts and total.

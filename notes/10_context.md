@@ -1,1 +1,1 @@
-[Speaker C] At the highest level, the shopper deals with one system, the storefront. It offers the catalogue, search, product details and the PC builder.
+[Speaker C] The shopper uses the PC parts storefront, which Cloudflare Workers hosts. The storefront includes browsing, search, filters and the PC Builder. Payments and delivery are planned integrations.

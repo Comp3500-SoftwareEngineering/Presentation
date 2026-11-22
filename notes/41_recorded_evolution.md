@@ -1,1 +1,1 @@
-[Speaker F] Our git history shows how the site changed. On the thirtieth of October we added the static storefront and a dark theme. On the third of November we removed the dark theme. On the eighth we replaced daisyUI with plain utility classes. On the nineteenth the custom PC builder was merged, and on the twentieth we released version zero point one point zero.
+[Speaker F] Git history records the first catalogue, interface and filter updates, and the custom PC Builder. Release v0.1.0 included share and save regression work. GitHub Actions was added afterwards.

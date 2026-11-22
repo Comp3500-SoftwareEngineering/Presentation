@@ -4,19 +4,37 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">02  Design · Interaction</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">a search from the shopper’s view</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">two messages, one result</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">filtering parts in the builder</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">sequence of calls after a picker filter changes</text>
   </g>
-  <g id="interaction" data-pptx-bounds="64 196 1152 440">
-    <text x="325" y="246" font-size="24" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC" text-anchor="middle">Shopper</text>
-    <text x="955" y="246" font-size="24" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC" text-anchor="middle">Storefront</text>
-    <path d="M 325 266 Q 325.0 443.1 325 620" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1.5"/>
-    <path d="M 955 266 Q 954.5 443.5 955 620" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1.5"/>
-    <path d="M 330 340 Q 640.1 340.0 950 340" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1.5"/><path d="M 940 334 L 950 340 L 940 346" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="640" y="322" font-size="20" fill="#E8E4DC" text-anchor="middle">Enter search terms</text>
-    <path d="M 950 465 Q 640.5 464.8 330 465" fill="none" stroke-linecap="round" stroke="#D9A3A3" stroke-width="1.5"/><path d="M 340 459 L 330 465 L 340 471" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#D9A3A3" stroke-width="1.5"/>
-    <text x="640" y="447" font-size="20" fill="#E8E4DC" text-anchor="middle">Show matching products</text>
-    <text x="640" y="580" font-size="17" fill="#A39E96" text-anchor="middle">what the shopper sees, not how it works inside</text>
+  <g id="diagram" data-pptx-bounds="64 196 1152 440">
+
+    <text x="150" y="235" font-size="24" fill="#E8E4DC" text-anchor="middle">Shopper</text>
+    <path d="M 150 249 L 150 612" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <text x="400" y="235" font-size="24" fill="#E8E4DC" text-anchor="middle">Builder Picker</text>
+    <path d="M 400 249 L 400 612" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <text x="690" y="235" font-size="24" fill="#E8E4DC" text-anchor="middle">part-filter</text>
+    <path d="M 690 249 L 690 612" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <text x="1030" y="235" font-size="24" fill="#E8E4DC" text-anchor="middle">build-match</text>
+    <path d="M 1030 249 L 1030 612" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <path d="M 150 295 L 400 295" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 391.0 290.0 L 400 295 L 391.0 300.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="275.0" y="283" font-size="17" fill="#E8E4DC" text-anchor="middle">Change filter</text>
+    <path d="M 400 357 L 690 357" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 681.0 352.0 L 690 357 L 681.0 362.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="545.0" y="345" font-size="17" fill="#E8E4DC" text-anchor="middle">filterParts(parts, filter)</text>
+    <path d="M 690 402 L 400 402" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <path d="M 409.0 407.0 L 400 402 L 409.0 397.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="545.0" y="390" font-size="17" fill="#E8E4DC" text-anchor="middle">Filtered parts</text>
+    <path d="M 400 465 L 1030 465" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 1021.0 460.0 L 1030 465 L 1021.0 470.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="855" y="453" font-size="17" fill="#E8E4DC" text-anchor="middle">[Compatible only] filterOptions()</text>
+    <path d="M 1030 510 L 400 510" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <path d="M 409.0 515.0 L 400 510 L 409.0 505.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="855" y="498" font-size="17" fill="#E8E4DC" text-anchor="middle">Compatible parts</text>
+    <path d="M 400 580 L 150 580" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 159.0 585.0 L 150 580 L 159.0 575.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="275.0" y="568" font-size="17" fill="#E8E4DC" text-anchor="middle">Display results</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">16 / 47</text>

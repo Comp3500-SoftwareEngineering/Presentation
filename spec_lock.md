@@ -87,7 +87,7 @@
 - P17: anchor
 - P18: dense
 - P19: dense
-- P20: breathing
+- P20: dense
 - P21: anchor
 - P22: dense
 - P23: dense

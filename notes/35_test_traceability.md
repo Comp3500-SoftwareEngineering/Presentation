@@ -1,1 +1,1 @@
-[Speaker E] Each requirement maps to a test. Search maps to the variant and Chinese brand tests. Product URLs map to unique slugs. Mobile browsing maps to the viewport, overflow and touch checks.
+[Speaker E] This V-model view links requirements to tests. Catalogue and browser navigation tests cover search and category filters. Builder and share-link tests cover compatibility and encoded builds. Browser tests cover mobile layout at multiple viewport widths.

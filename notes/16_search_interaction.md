@@ -1,1 +1,1 @@
-[Speaker C] From the shopper's side, a search is two messages. The shopper enters search terms, and the storefront shows matching products. What happens inside was on the previous slide.
+[Speaker C] When the shopper changes a picker filter, the browser calls filterParts with parts for the active category and the filter settings. With compatible-only enabled, filterOptions further narrows the results against the active build. The page then updates the visible list.
