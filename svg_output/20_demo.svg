@@ -1,25 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" data-pptx-page-role="section">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" data-pptx-page-role="content">
   <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1F1D1B"/>
   <g id="paper-grain" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" fill="#8A847B" fill-opacity="0.35"><circle cx="1166" cy="31" r="1"/><circle cx="1091" cy="328" r="1.2"/><circle cx="881" cy="256" r="0.8"/><circle cx="787" cy="653" r="0.8"/><circle cx="710" cy="678" r="1"/><circle cx="1195" cy="232" r="0.8"/><circle cx="1192" cy="235" r="0.8"/><circle cx="1211" cy="590" r="0.8"/><circle cx="807" cy="51" r="0.8"/><circle cx="809" cy="272" r="0.8"/><circle cx="212" cy="649" r="0.8"/><circle cx="1164" cy="243" r="1"/><circle cx="398" cy="414" r="0.8"/><circle cx="149" cy="239" r="1.2"/><circle cx="389" cy="214" r="0.8"/><circle cx="296" cy="582" r="1"/><circle cx="759" cy="25" r="1.2"/><circle cx="91" cy="617" r="1"/><circle cx="21" cy="601" r="1.2"/><circle cx="21" cy="558" r="1.2"/><circle cx="221" cy="644" r="1"/><circle cx="808" cy="388" r="1"/><circle cx="781" cy="218" r="1.2"/><circle cx="971" cy="583" r="1"/><circle cx="110" cy="236" r="0.8"/><circle cx="723" cy="498" r="0.8"/><circle cx="39" cy="215" r="1"/><circle cx="309" cy="616" r="1"/><path d="M 0 182 C 214 172 394 190 604 178 C 854 166 1032 186 1280 172" fill="none" stroke="#8A847B" stroke-opacity="0.18" stroke-width="1"/><path d="M 0 534 C 238 520 438 544 686 526 C 898 510 1068 530 1280 516" fill="none" stroke="#8A847B" stroke-opacity="0.14" stroke-width="1"/></g>
-  <g id="demo-kicker" data-pptx-bounds="64 196 600 36">
-    <rect x="64" y="208" width="4" height="16" fill="#8FA3B8"/>
-    <text x="76" y="220" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">03  Implementation · Live</text>
+  <g id="header" data-pptx-bounds="64 44 1152 120">
+    <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
+    <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">03  Implementation · Live demo</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">how we use the PC Builder</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">View summary stays available after a warning</text>
   </g>
-  <g id="demo-title" data-pptx-bounds="64 270 1152 182">
-    <text x="64" y="400" font-size="132" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">now, the demo.</text>
-  </g>
-  <g id="demo-url" data-pptx-bounds="64 456 700 64">
-    <rect x="64" y="460" width="160" height="4" fill="#8FA3B8"/>
-    <text x="64" y="506" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="24" fill="#B9B2A6">website.ummit.workers.dev</text>
-  </g>
-  <g id="demo-sketch" data-pptx-bounds="840 466 376 184" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M 902 482 C 960 479 1060 481 1158 478 C 1161 520 1159 566 1161 602 C 1080 605 980 603 900 606 C 898 566 901 522 902 482 Z" fill="#2B2926" stroke="#E8E4DC" stroke-width="1.6"/>
-    <path d="M 916 494 C 990 492 1070 495 1146 492" stroke="#A39E96" stroke-width="1"/>
-    <path d="M 924 520 C 960 518 990 521 1024 519 M 924 540 C 950 539 980 541 1004 540 M 1040 520 C 1080 518 1110 521 1138 519 M 1040 540 C 1070 539 1096 541 1120 540" stroke="#8FA3B8" stroke-width="1.2"/>
-    <path d="M 1014 606 C 1016 618 1012 628 1016 638 M 1046 606 C 1044 618 1048 628 1046 638 M 990 640 C 1020 637 1050 641 1074 638" stroke="#E8E4DC" stroke-width="1.4"/>
-    <path d="M 1100 560 L 1112 590 L 1116 578 L 1128 575 Z" fill="#8FA3B8" stroke="#8FA3B8" stroke-width="1"/>
-    <path d="M 866 508 C 876 530 884 552 896 566" stroke="#A39E96" stroke-width="1"/>
-    <text x="846" y="500" font-size="13" fill="#A39E96" stroke="none">click along</text>
+  <g id="diagram" data-pptx-bounds="64 180 1152 475">
+    <rect x="72" y="221" width="200" height="64" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="172.0" y="260.0" font-size="24" fill="#E8E4DC" text-anchor="middle">Choose category</text>
+    <rect x="300" y="221" width="190" height="64" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="395.0" y="260.0" font-size="24" fill="#E8E4DC" text-anchor="middle">Filter parts</text>
+    <rect x="518" y="221" width="190" height="64" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="613.0" y="260.0" font-size="24" fill="#E8E4DC" text-anchor="middle">Select part</text>
+    <rect x="736" y="221" width="345" height="64" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="908.5" y="260.0" font-size="24" fill="#E8E4DC" text-anchor="middle">Check compatibility</text>
+    <path d="M 272 253 L 300 253" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 291.0 248.0 L 300 253 L 291.0 258.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 490 253 L 518 253" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 509.0 248.0 L 518 253 L 509.0 258.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 708 253 L 736 253" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 727.0 248.0 L 736 253 L 727.0 258.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="72" y="345" font-size="17" fill="#D9A3A3" text-anchor="start">Both parts stay selected after a socket warning.</text>
+    <path d="M 909 285 L 909 333" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 914.0 324.0 L 909 333 L 904.0 324.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 909 333 L 1081 387 L 909 441 L 737 387 L 909 333" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="909" y="381" font-size="17" fill="#E8E4DC" text-anchor="middle">What does the shopper</text>
+    <text x="909" y="402" font-size="17" fill="#E8E4DC" text-anchor="middle">do next?</text>
+    <path d="M 737 387 L 609 387 L 609 285" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 604.0 294.0 L 609 285 L 614.0 294.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="681" y="414" font-size="17" fill="#E8E4DC" text-anchor="middle">Continue editing</text>
+    <path d="M 909 441 L 909 491" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 914.0 482.0 L 909 491 L 904.0 482.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="1000" y="474" font-size="17" fill="#E8E4DC" text-anchor="middle">View summary</text>
+    <rect x="745" y="491" width="328" height="67" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="909.0" y="531.5" font-size="24" fill="#E8E4DC" text-anchor="middle">Review parts and total</text>
+    <a href="https://website.ummit.workers.dev/build/"><text x="72" y="604" font-size="24" fill="#8FA3B8" text-anchor="start">https://website.ummit.workers.dev/build/</text></a>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">20 / 47</text>

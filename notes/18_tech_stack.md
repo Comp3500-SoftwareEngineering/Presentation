@@ -1,1 +1,1 @@
-[Speaker D · 4:30] Astro builds the home, catalogue, product details and builder as static pages. UnoCSS styles the site, Bun runs the tools and Cloudflare serves the output. On the builder page, browser code runs the compatibility rules and saves builds locally.
+[Speaker D · 4:30] Astro builds the home page, catalogue, product pages and Builder as static pages. UnoCSS handles styling. Bun runs the tools, and Cloudflare serves the site. The Builder checks compatibility in the browser and saves builds locally.

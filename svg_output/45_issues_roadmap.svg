@@ -6,14 +6,13 @@
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">06  Evolution · Roadmap</text>
     <path d="M 980.7 49.2 L 1214.9 47.5 L 1216.6 73.4 L 980.0 74.7 Z" stroke-linejoin="round" fill="none" stroke="#B9B2A6" stroke-width="1.5"/>
     <text x="1098" y="66" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14" fill="#B9B2A6" text-anchor="middle">Proposed · not yet in repo</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">next: track the roadmap as GitHub issues</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">one issue per feature</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">proposed GitHub issues for the roadmap</text>
   </g>
   <g id="code-issue" data-pptx-bounds="60 164 1160 84">
     <rect x="64" y="168" width="1152" height="76" fill="#2B2926"/>
     <rect x="64" y="168" width="4" height="76" fill="#8FA3B8"/>
     <text x="88" y="196" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">One issue per feature</text>
-    <text x="88" y="226" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC">$ gh issue create --title <tspan fill="#8FA3B8">"Shopping cart"</tspan> --label <tspan fill="#8FA3B8">feature</tspan> --milestone <tspan fill="#8FA3B8" font-weight="bold">v2</tspan></text>
+    <text x="88" y="226" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC">$ gh issue create --title <tspan fill="#8FA3B8">"Shopping cart"</tspan> --label <tspan fill="#8FA3B8">enhancement</tspan></text>
   </g>
   <g id="lane-todo" data-pptx-bounds="64 268 376 364">
     <path d="M 63.9 272.8 L 439.3 272.0 L 441.1 627.4 L 64.7 628.5 Z" stroke-linejoin="round" fill="#2B2926" fill-opacity="0.5" stroke="#4A4642" stroke-width="1"/>
@@ -50,7 +49,7 @@
       <path d="M 852.4 492.6 L 1203.5 492.1 L 1203.8 541.0 L 851.4 541.2 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#4A4642" stroke-width="1"/>
       <text x="868" y="523">Custom PC builder</text>
       <path d="M 851.6 550.3 L 1203.9 549.8 L 1204.2 597.4 L 851.3 598.6 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#4A4642" stroke-width="1"/>
-      <text x="868" y="581">38 tests and CI</text>
+      <text x="868" y="581">Bun suite and CI</text>
     </g>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">

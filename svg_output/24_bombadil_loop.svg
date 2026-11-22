@@ -4,7 +4,7 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">04  Testing · Bombadil</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">the loop</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">how Bombadil explores the site</text>
     <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">observe, act, check, save, repeat</text>
   </g>
   <g id="cycle" data-pptx-bounds="64 190 600 452">
@@ -40,7 +40,7 @@
     <text x="708" y="354" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">A random click, scroll, typing,<tspan x="708" dy="26">Back or reload, from what is on screen.</tspan></text>
     <path d="M 700 406 Q 947.75 405.75 1196 406" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
     <text x="708" y="426" font-size="15" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">03  ACT</text>
-    <text x="708" y="454" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Do it, then wait until the page settles.</text>
+    <text x="708" y="454" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Run the action and wait for the page to settle.</text>
     <path d="M 700 481 Q 947.6 481.15 1196 481" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
     <text x="708" y="501" font-size="15" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">04  CHECK</text>
     <text x="708" y="529" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Test every property against the new state.</text>

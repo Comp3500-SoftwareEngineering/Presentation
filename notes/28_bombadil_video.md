@@ -1,1 +1,1 @@
-[Speaker E] Here is a real run of Bombadil on our site. The clip is seventeen seconds long and has no sound. Bombadil moves between the home page, the catalogue, the builder and product pages without a script. The link to the clip is on the slide.
+[Speaker E] This seventeen-second Bombadil clip visits the home page, catalogue, Builder and product pages in a separate browser run.

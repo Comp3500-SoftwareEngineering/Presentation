@@ -1,1 +1,1 @@
-[Speaker B] This diagram shows what a shopper can do on the site: browse the catalogue, filter by category, search for parts, open a product page, and build a PC and check that the parts fit. The dashed box is the system boundary.
+[Speaker B] The dashed box marks the system boundary. The shopper can browse the catalogue, filter by category, search, open a product page and build a PC to check whether the parts fit.

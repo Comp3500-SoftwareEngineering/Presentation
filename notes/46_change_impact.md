@@ -1,1 +1,1 @@
-[Speaker F] A change like the shopping cart touches more than one area. We would assess product selection, cart state and the mobile layout, and add tests for adding and removing items, quantities and totals, and controls at phone width. This is an example; we have not assessed it yet.
+[Speaker F] A shopping cart would affect how we select products, store cart state and lay out controls on phones. Those are the areas we’d assess first, with the tests shown here as candidates.

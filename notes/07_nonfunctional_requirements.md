@@ -1,1 +1,1 @@
-[Speaker B] We used static pages to reduce work at request time. The responsive tests cover four widths and check that mobile product actions are at least forty-four pixels tall. A browser test also checks that Escape closes the category menu and restores focus. Type checking helps us maintain the shared product data.
+[Speaker B] The build generates static HTML. Scripted browser checks cover layout, touch targets and keyboard use. A type check verifies the catalogue’s types.

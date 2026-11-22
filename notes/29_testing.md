@@ -1,1 +1,1 @@
-[Speaker E · 6:30] The website snapshot passed thirty-eight Bun tests. For US3, both model variants matched in the unit test and returned the RTX 4070 SUPER in Chromium. We also keep tests for bugs we have already found.
+[Speaker E · 6:30] The recorded CI run passed 38 Bun tests. For US3, we also tried the full-width model query on the live site and got one RTX 4070 SUPER result. The save issue came from a simulated two-tab test.

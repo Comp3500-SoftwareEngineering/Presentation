@@ -1,1 +1,1 @@
-[Speaker C] From the shopper's side, a search is two messages. The shopper enters search terms, and the storefront shows matching products. What happens inside was on the previous slide.
+[Speaker C] The picker starts with the list from filterParts. With Compatible only, it passes the active slot, build and filtered list to filterOptions. With Show all parts, it keeps the filtered list and marks the parts that fit. The picker refreshes the rows and the Parts count in both modes.

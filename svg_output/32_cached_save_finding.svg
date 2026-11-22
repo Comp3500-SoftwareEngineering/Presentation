@@ -4,7 +4,7 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" font-size="16" fill="#A39E96" font-weight="bold">04  Testing · Known issue</text>
-    <text x="64" y="124" font-size="38" fill="#E8E4DC" font-weight="bold">what if Tab B reads an older copy?</text>
+    <text x="64" y="124" font-size="38" fill="#E8E4DC" font-weight="bold">what happens when Tab B reads an old save?</text>
     <text x="64" y="156" font-size="17" fill="#D9A3A3" font-weight="bold">the two-tab simulation models a delay between saving and seeing the update</text>
   </g>
   <g id="tab-a-saves" data-pptx-bounds="64 220 348 125">
@@ -39,7 +39,7 @@
     <text x="670" y="464" font-size="20" fill="#E8E4DC" font-weight="bold">Tab B overwrites Tab A’s build.</text>
   </g>
   <g id="finding" data-pptx-bounds="64 536 1152 108">
-    <text x="64" y="573" font-size="20" fill="#B9B2A6" font-weight="bold">This test passes when it reproduces the bug. This is a known finding.</text>
+    <text x="64" y="573" font-size="20" fill="#B9B2A6" font-weight="bold">In this simulation, the test checks that Tab B overwrites the newer save.</text>
     <text x="64" y="631" font-size="14" fill="#A39E96" font-family="Comic Shanns Mono, Consolas, Courier New, monospace">tests/build-session.interleavings.test.mjs</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">

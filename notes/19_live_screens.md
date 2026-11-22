@@ -1,1 +1,1 @@
-[Speaker D] These screenshots are the offline backup. The builder image shows the socket warning we reproduced in Chromium with the website snapshot.
+[Speaker D] We picked an AM5 CPU and an LGA1700 board. The Builder warns us that the sockets don’t match, and both parts stay selected. The picker and View summary show the same total, HK$4,598. The smaller screenshots show the catalogue, a product page and the mobile home page.

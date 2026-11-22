@@ -1,1 +1,1 @@
-[Speaker E · 5:00] Show new arrivals, filter to Graphics cards and search for full-width 4070. In the builder, choose the Ryzen 7 7800X3D. Under Motherboards, choose Show all parts and select MAG B760 TOMAHAWK WIFI to show the warning. Use the backup screenshots if offline. Keep this to ninety seconds.
+[Speaker D] Open website.ummit.workers.dev/build/ and pick the two parts from the last slide. The socket warning appears, and both parts stay selected. We can keep editing them or click View summary to see the parts and the HK$4,598 total.

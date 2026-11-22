@@ -1,1 +1,1 @@
-[Speaker F] We propose tracking work as GitHub issues. CI already runs on every pull request. The two-tab save finding gives us a concrete issue to investigate, alongside the Docker build and future store features.
+[Speaker F] We propose using GitHub issues for follow-up work. The shopping cart issue would use the existing enhancement label. Docker and the simulated two-tab save issue are also on the list.

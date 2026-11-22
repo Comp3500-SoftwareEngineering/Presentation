@@ -4,39 +4,45 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">02  Design · Data model</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">every page reads one typed product list</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">change the data once, every page follows</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">the PC Builder data model</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">selected fields and relationships from the TypeScript types</text>
   </g>
-  <g id="code-product" data-pptx-bounds="60 168 584 456">
-    <rect x="64" y="176" width="576" height="440" fill="#2B2926"/>
-    <text x="88" y="208" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="13" fill="#A39E96">src/data/products.ts · simplified</text>
-    <rect x="64" y="258" width="576" height="28" fill="#8FA3B8" fill-opacity="0.12"/>
-    <rect x="64" y="258" width="4" height="28" fill="#8FA3B8"/>
-    <text x="88" y="248" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC"><tspan x="88" dy="0"><tspan fill="#8FA3B8">export interface</tspan> Product {</tspan><tspan x="88" dy="28" font-weight="bold">  category: string;   <tspan fill="#A39E96" font-weight="normal">// one of 8 ids</tspan></tspan><tspan x="88" dy="28">  code: string;       <tspan fill="#A39E96">// 'GPU / PCIe 4.0'</tspan></tspan><tspan x="88" dy="28">  kind: ProductKind;  <tspan fill="#A39E96">// picks the icon</tspan></tspan><tspan x="88" dy="28">  name: string;</tspan><tspan x="88" dy="28">  price: string;      <tspan fill="#A39E96">// 'HK$ 5,299'</tspan></tspan><tspan x="88" dy="28">  spec: string;</tspan><tspan x="88" dy="28">  image?: string;     <tspan fill="#A39E96">// optional photo</tspan></tspan><tspan x="88" dy="28">  latest?: boolean;   <tspan fill="#A39E96">// new arrival</tspan></tspan><tspan x="88" dy="28">  match?: ProductMatch;</tspan><tspan x="88" dy="28">}</tspan></text>
-    <text x="88" y="596" font-size="14" fill="#A39E96">Compatibility uses typed facts like socket and wattage</text>
-  </g>
-  <g id="model-diagram" data-pptx-bounds="676 168 540 300">
-    <path d="M 680.2 175.3 L 899.5 176.3 L 900.2 286.9 L 680.0 288.1 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#E8E4DC" stroke-width="1.5"/>
-    <path d="M 680 212 Q 782.8 211.8 900 212" fill="none" stroke-linecap="round" stroke="#E8E4DC" stroke-width="1"/>
-    <text x="696" y="202" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" font-weight="bold" fill="#E8E4DC">Category</text>
-    <text x="696" y="240" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC">id<tspan x="696" dy="26">name</tspan></text>
-    <path d="M 996.4 175.1 L 1217.0 176.1 L 1216.6 288.6 L 995.5 287.2 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#8FA3B8" stroke-width="2"/>
-    <path d="M 996 212 Q 1098.8 210.2 1216 212" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1"/>
-    <text x="1012" y="202" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" font-weight="bold" fill="#E8E4DC">Product</text>
-    <text x="1012" y="240" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC">category<tspan x="1012" dy="26">name, price, spec</tspan></text>
-    <path d="M 900 232 Q 950.4 233.8 996 232" fill="none" stroke-linecap="round" stroke="#E8E4DC" stroke-width="1.5"/>
-    <text x="910" y="224" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="13" fill="#A39E96">1</text>
-    <text x="984" y="224" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="13" fill="#A39E96" text-anchor="end">*</text>
-    <text x="680" y="330" font-size="42" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">8</text>
-    <text x="712" y="330" font-size="20" fill="#E8E4DC">categories</text>
-    <text x="996" y="330" font-size="42" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">32</text>
-    <text x="1052" y="330" font-size="20" fill="#E8E4DC">products</text>
-  </g>
-  <g id="slug-example" data-pptx-bounds="676 484 540 140">
-    <path d="M 680 488 Q 948.0 488.6 1216 488" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
-    <text x="680" y="520" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">Name → URL (productSlug)</text>
-    <text x="680" y="556" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC">"GeForce RTX 4060 Ti"<tspan x="680" dy="28">→ /products/geforce-rtx-4060-ti/</tspan></text>
-    <text x="680" y="616" font-size="14" fill="#A39E96">Every product gets its own page automatically</text>
+  <g id="diagram" data-pptx-bounds="64 196 1152 440">
+
+    <rect x="76" y="277" width="250" height="109" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="201.0" y="307" font-size="24" fill="#E8E4DC" text-anchor="middle">BuildState</text>
+    <text x="201.0" y="334" font-size="17" fill="#B9B2A6" text-anchor="middle">activeId: string</text>
+    <text x="201.0" y="358" font-size="17" fill="#B9B2A6" text-anchor="middle">builds: Build[]</text>
+    <rect x="414" y="265" width="300" height="133" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="564.0" y="295" font-size="24" fill="#E8E4DC" text-anchor="middle">Build</text>
+    <text x="564.0" y="322" font-size="17" fill="#B9B2A6" text-anchor="middle">id, name: string</text>
+    <text x="564.0" y="346" font-size="17" fill="#B9B2A6" text-anchor="middle">parts: BuildParts</text>
+    <text x="564.0" y="370" font-size="17" fill="#B9B2A6" text-anchor="middle">0..8 selected parts</text>
+    <rect x="828" y="277" width="290" height="109" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="973.0" y="307" font-size="24" fill="#E8E4DC" text-anchor="middle">BuildPart</text>
+    <text x="973.0" y="334" font-size="17" fill="#B9B2A6" text-anchor="middle">slug: string</text>
+    <text x="973.0" y="358" font-size="17" fill="#B9B2A6" text-anchor="middle">quantity: number</text>
+    <path d="M 326 333 L 414 333" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 405.0 328.0 L 414 333 L 405.0 338.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="370" y="318" font-size="17" fill="#E8E4DC" text-anchor="middle">1..*</text>
+    <path d="M 714 333 L 828 333" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 819.0 328.0 L 828 333 L 819.0 338.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="771" y="318" font-size="17" fill="#E8E4DC" text-anchor="middle">contains</text>
+    <rect x="828" y="481" width="290" height="135" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="973.0" y="511" font-size="24" fill="#E8E4DC" text-anchor="middle">Product</text>
+    <text x="973.0" y="538" font-size="17" fill="#B9B2A6" text-anchor="middle">category, name, price</text>
+    <text x="973.0" y="562" font-size="17" fill="#B9B2A6" text-anchor="middle">kind: ProductKind</text>
+    <text x="973.0" y="586" font-size="17" fill="#B9B2A6" text-anchor="middle">match?: ProductMatch</text>
+    <rect x="414" y="494" width="300" height="109" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="564.0" y="524" font-size="24" fill="#E8E4DC" text-anchor="middle">ProductMatch</text>
+    <text x="564.0" y="551" font-size="17" fill="#B9B2A6" text-anchor="middle">socket?, memoryGeneration?</text>
+    <text x="564.0" y="575" font-size="17" fill="#B9B2A6" text-anchor="middle">wattage?, formFactor?</text>
+    <path d="M 973 386 L 973 481" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <path d="M 978.0 472.0 L 973 481 L 968.0 472.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="991" y="441" font-size="17" fill="#B9B2A6" text-anchor="start">lookup by slot and slug</text>
+    <path d="M 828 549 L 714 549" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 723.0 554.0 L 714 549 L 723.0 544.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="771" y="533" font-size="17" fill="#E8E4DC" text-anchor="middle">0..1</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">14 / 47</text>

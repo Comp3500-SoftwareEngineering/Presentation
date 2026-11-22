@@ -1,1 +1,1 @@
-[Speaker A] We will go through the five course activities, show the live site, and explain our review and deployment process.
+[Speaker A] We’ll cover the five course activities, starting with what shoppers need. We’ll also show the live site and explain how we review and deploy changes.

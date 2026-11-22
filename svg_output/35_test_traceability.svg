@@ -4,21 +4,26 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">04  Testing · Traceability</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">link requirements to tests</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">each row pairs a requirement with a test</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">requirements-to-test traceability</text>
   </g>
-  <g id="trace" data-pptx-bounds="64 196 1152 420">
-    <text x="80" y="224" font-size="15" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">REQUIREMENT</text>
-    <text x="560" y="224" font-size="15" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">TEST</text>
-    <path d="M 64 240 Q 639.6 239.5 1216 240" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="2"/>
-    <text x="80" y="303" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">Search for parts</text>
-    <text x="560" y="303" font-size="20" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Variants and Chinese brand terms</text>
-    <path d="M 64 350 Q 639.6 350.0 1216 350" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
-    <text x="80" y="413" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">Give products distinct URLs</text>
-    <text x="560" y="413" font-size="20" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Unique product slugs</text>
-    <path d="M 64 460 Q 640.5 460.5 1216 460" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
-    <text x="80" y="523" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">Support mobile browsing</text>
-    <text x="560" y="523" font-size="20" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Viewport, overflow and touch checks</text>
+  <g id="diagram" data-pptx-bounds="64 180 1152 475">
+    <text x="86" y="218" font-size="20" fill="#8FA3B8" text-anchor="start">Requirement</text>
+    <text x="330" y="218" font-size="20" fill="#8FA3B8" text-anchor="start">Test evidence</text>
+    <text x="730" y="218" font-size="20" fill="#8FA3B8" text-anchor="start">Expected behaviour</text>
+    <rect x="72" y="241" width="1136" height="104" rx="8" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="86" y="278" font-size="19" fill="#E8E4DC" text-anchor="start">US3 · Find a part</text>
+    <text x="330" y="278" font-size="17" fill="#E8E4DC" text-anchor="start">catalogue.test.mjs</text>
+    <text x="730" y="278" font-size="16" fill="#E8E4DC" text-anchor="start">A full-width model query matches the RTX 4070 SUPER.</text>
+    <rect x="72" y="359" width="1136" height="104" rx="8" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="86" y="396" font-size="19" fill="#E8E4DC" text-anchor="start">US6 · Check sockets</text>
+    <text x="330" y="396" font-size="17" fill="#E8E4DC" text-anchor="start">build-match.test.mjs</text>
+    <text x="330" y="421" font-size="17" fill="#E8E4DC" text-anchor="start">Live Builder check on slides 19–20</text>
+    <text x="730" y="396" font-size="16" fill="#E8E4DC" text-anchor="start">Both parts stay selected after a socket mismatch.</text>
+    <text x="730" y="421" font-size="16" fill="#E8E4DC" text-anchor="start">A warning appears and View summary still opens.</text>
+    <rect x="72" y="477" width="1136" height="104" rx="8" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="86" y="514" font-size="19" fill="#E8E4DC" text-anchor="start">US5 · Use a phone</text>
+    <text x="330" y="514" font-size="17" fill="#E8E4DC" text-anchor="start">navigation.browser.mjs</text>
+    <text x="730" y="514" font-size="16" fill="#E8E4DC" text-anchor="start">Four widths render without horizontal overflow.</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">35 / 47</text>

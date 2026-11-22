@@ -4,8 +4,7 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">06  Evolution · CI</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">CI now runs on the website</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">check, test and build on every pull request</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">results from a website CI run</text>
   </g>
   <g id="screenshot" data-pptx-bounds="64 196 720 430">
     <image href="../images/ci_run.png" x="64" y="196" width="720" height="443" preserveAspectRatio="xMidYMid meet"/>
@@ -18,7 +17,7 @@
     <text x="848" y="306" font-size="14" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">1 hint</text>
     <path d="M 818.9 343.7 L 1216.5 343.0 L 1216.1 471.7 L 819.3 471.8 Z" stroke-linejoin="round" fill="#2B2926" stroke="#4A4642" stroke-width="1"/>
     <text x="848" y="384" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">bun test</text>
-    <text x="848" y="422" font-size="24" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">38 pass, 0 fail</text>
+    <text x="848" y="422" font-size="24" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">38 Bun tests pass</text>
     <text x="848" y="454" font-size="14" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">6 files, 18 seconds</text>
     <text x="820" y="520" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">GitHub Actions on the<tspan x="820" dy="26">website repository.</tspan></text>
   </g>

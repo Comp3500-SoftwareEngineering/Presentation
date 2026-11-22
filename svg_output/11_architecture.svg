@@ -4,64 +4,44 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">02  Design · Architecture</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">five zones, two still to build</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">dashed boxes are planned and make up the logistics core of the next phase</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">how the static site reaches the browser</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">Saving and restoring builds happens in the browser</text>
     <path d="M 843.2 58.2 L 872.9 58.2 L 872.5 71.1 L 845.1 73.1 Z" stroke-linejoin="round" fill="none" stroke="#E8E4DC" stroke-width="1.5"/>
     <text x="880" y="70" font-size="14" fill="#A39E96">Built</text>
     <path d="M 950.9 57.4 L 978.2 58.6 L 977.1 71.1 L 951.0 72.1 Z" stroke-linejoin="round" fill="none" stroke="#B9B2A6" stroke-width="1.5" stroke-dasharray="4,4"/>
     <text x="986" y="70" font-size="14" fill="#A39E96">Planned</text>
   </g>
-  <g id="zone-browser" data-pptx-bounds="64 172 258 340">
-    <path d="M 65.0 175.8 L 323.1 176.5 L 321.3 507.4 L 65.0 507.1 Z" stroke-linejoin="round" fill="none" stroke="#E8E4DC" stroke-width="1.5"/>
-    <text x="84" y="208" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">01  Browser</text>
-    <text x="84" y="252" font-size="20" font-weight="bold" fill="#E8E4DC">Desktop + mobile</text>
-    <text x="84" y="280" font-size="14" fill="#A39E96">Any modern browser<tspan x="84" dy="21">Phones from 320 px wide</tspan></text>
-    <text x="84" y="486" fill="#E8E4DC" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">Built</text>
-  </g>
-  <g id="zone-cloudflare" data-pptx-bounds="362 172 258 340">
-    <path d="M 363.1 176.3 L 621.1 175.3 L 618.9 509.0 L 362.1 507.5 Z" stroke-linejoin="round" fill="none" stroke="#E8E4DC" stroke-width="1.5"/>
-    <rect x="362" y="176" width="258" height="4" fill="#8FA3B8"/>
-    <text x="382" y="208" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">02  Cloudflare</text>
-    <text x="382" y="252" font-size="20" font-weight="bold" fill="#E8E4DC">DNS + CDN</text>
-    <text x="382" y="276" font-size="14" fill="#A39E96">Cached at the edge</text>
-    <text x="382" y="320" font-size="20" font-weight="bold" fill="#E8E4DC">WAF</text>
-    <text x="382" y="344" font-size="14" fill="#A39E96">Filters bad traffic</text>
-    <text x="382" y="388" font-size="20" font-weight="bold" fill="#E8E4DC">Workers</text>
-    <text x="382" y="412" font-size="14" fill="#A39E96">Serves the static site</text>
-    <text x="382" y="486" fill="#E8E4DC" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">Built</text>
-  </g>
-  <g id="zone-api" data-pptx-bounds="660 172 258 340">
-    <path d="M 660.3 175.1 L 918.5 176.3 L 918.4 507.7 L 659.8 507.4 Z" stroke-linejoin="round" fill="none" stroke="#B9B2A6" stroke-width="1.5" stroke-dasharray="4,4"/>
-    <text x="680" y="208" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">03  API + data</text>
-    <text x="680" y="252" font-size="20" font-weight="bold" fill="#E8E4DC">API service</text>
-    <text x="680" y="276" font-size="14" fill="#A39E96">Cart, orders, accounts</text>
-    <text x="680" y="320" font-size="20" font-weight="bold" fill="#E8E4DC">Database</text>
-    <text x="680" y="344" font-size="14" fill="#A39E96">Products, stock, orders</text>
-    <text x="680" y="486" fill="#B9B2A6" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">Planned</text>
-  </g>
-  <g id="zone-external" data-pptx-bounds="958 172 258 340">
-    <path d="M 956.9 176.0 L 1215.6 175.7 L 1215.1 508.6 L 958.2 507.0 Z" stroke-linejoin="round" fill="none" stroke="#B9B2A6" stroke-width="1.5" stroke-dasharray="4,4"/>
-    <text x="978" y="208" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">04  External</text>
-    <text x="978" y="252" font-size="20" font-weight="bold" fill="#E8E4DC">Payment gateway</text>
-    <text x="978" y="276" font-size="14" fill="#A39E96">Card and FPS payments</text>
-    <text x="978" y="320" font-size="20" font-weight="bold" fill="#E8E4DC">Courier</text>
-    <text x="978" y="344" font-size="14" fill="#A39E96">Delivery tracking</text>
-    <text x="978" y="486" fill="#B9B2A6" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">Planned</text>
-  </g>
-  <g id="p06-arrow-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="326 330 32 24" fill="#8FA3B8" stroke="none">
-<path d="M 326 336 L 346 336 L 346 330 L 358 342 L 346 354 L 346 348 L 326 348 Z"/>
-</g>
-  <g id="p06-arrow-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="624 330 32 24" fill="#8FA3B8" stroke="none">
-<path d="M 624 336 L 644 336 L 644 330 L 656 342 L 644 354 L 644 348 L 624 348 Z"/>
-</g>
-  <g id="p06-arrow-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="922 330 32 24" fill="#8FA3B8" stroke="none">
-<path d="M 922 336 L 942 336 L 942 330 L 954 342 L 942 354 L 942 348 L 922 348 Z"/>
-</g>
-  <g id="zone-delivery" data-pptx-bounds="64 532 1152 112">
-    <rect x="64" y="536" width="1152" height="88" fill="#2B2926"/>
-    <text x="84" y="568" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">05  Delivery + ops · Built</text>
-    <text x="84" y="602" font-size="20" fill="#E8E4DC"><tspan font-weight="bold">GitHub</tspan> pull requests  →  <tspan font-weight="bold">Workers Builds</tspan> auto deploy on main</text>
-    <text x="84" y="640" font-size="11" fill="#A39E96">Before merge · Review test evidence in the pull request</text>
+  <g id="diagram" data-pptx-bounds="64 180 1152 475">
+    <rect x="72" y="226" width="252" height="114" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="198.0" y="256" font-size="24" fill="#E8E4DC" text-anchor="middle">Astro build</text>
+    <text x="198.0" y="283" font-size="17" fill="#B9B2A6" text-anchor="middle">Generates static files</text>
+    <text x="198.0" y="307" font-size="17" fill="#B9B2A6" text-anchor="middle">HTML, JS and assets</text>
+    <rect x="408" y="226" width="232" height="114" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="524.0" y="256" font-size="24" fill="#E8E4DC" text-anchor="middle">Cloudflare</text>
+    <text x="524.0" y="283" font-size="17" fill="#B9B2A6" text-anchor="middle">Serves static files</text>
+    <rect x="724" y="207" width="480" height="156" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="964.0" y="237" font-size="24" fill="#E8E4DC" text-anchor="middle">Browser</text>
+    <text x="964.0" y="264" font-size="17" fill="#B9B2A6" text-anchor="middle">Search, filters and compatibility checks</text>
+    <text x="964.0" y="288" font-size="17" fill="#B9B2A6" text-anchor="middle">Catalogue, detail pages and PC Builder</text>
+    <text x="964.0" y="312" font-size="17" fill="#B9B2A6" text-anchor="middle">Desktop and mobile</text>
+    <path d="M 324 283 L 408 283" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 399.0 278.0 L 408 283 L 399.0 288.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 640 283 L 724 283" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 715.0 278.0 L 724 283 L 715.0 288.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <rect x="724" y="441" width="228" height="97" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="838.0" y="471" font-size="24" fill="#E8E4DC" text-anchor="middle">Product catalogue</text>
+    <text x="838.0" y="498" font-size="17" fill="#B9B2A6" text-anchor="middle">Static product data</text>
+    <rect x="976" y="441" width="228" height="97" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="1090.0" y="471" font-size="24" fill="#E8E4DC" text-anchor="middle">Local storage</text>
+    <text x="1090.0" y="498" font-size="17" fill="#B9B2A6" text-anchor="middle">Save and restore builds</text>
+    <path d="M 838 363 L 838 441" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 843.0 432.0 L 838 441 L 833.0 432.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 1090 363 L 1090 441" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 1095.0 432.0 L 1090 441 L 1085.0 432.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <rect x="72" y="411" width="568" height="127" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <text x="356.0" y="441" font-size="24" fill="#E8E4DC" text-anchor="middle">Planned services</text>
+    <text x="356.0" y="468" font-size="17" fill="#B9B2A6" text-anchor="middle">Orders and stock</text>
+    <text x="356.0" y="492" font-size="17" fill="#B9B2A6" text-anchor="middle">Payments and delivery</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">11 / 47</text>

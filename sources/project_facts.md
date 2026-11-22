@@ -1,4 +1,4 @@
-# Group 56 PC storefront — project facts (collected 2026-11-16)
+# Group 56 PC storefront — project facts (collected 2026-11-16, updated 2026-11-22)
 
 Sources: GitHub repo Comp3500-SoftwareEngineering/website (private), live site https://website.ummit.workers.dev/, course docs (presentation_order_Software Engineering_L03.pdf, Course_Introduction_Software_Engineering.pdf), Assignment 1 architecture-full.svg (MBC banking, adapted).
 
@@ -12,6 +12,7 @@ Sources: GitHub repo Comp3500-SoftwareEngineering/website (private), live site h
 - Search across name/spec/brand with Traditional Chinese brand keywords (技嘉, 芝奇, 金士頓, 海韻).
 - Category filter via ?category= query; product detail page per product (/products/<slug>/).
 - Responsive: 1 column <640px, 2 columns <1024px, 4 columns desktop; 44px minimum mobile action height.
+- The live Build menu opens /build/. Shoppers can select parts and quantities, see compatibility warnings, review prices and totals, save builds in the browser and share a build by link.
 - No cart, checkout, accounts or backend yet.
 
 ## Stack
@@ -35,8 +36,8 @@ Sources: GitHub repo Comp3500-SoftwareEngineering/website (private), live site h
 
 ## Process
 - GitHub org repo, branch → pull request → review → merge into main; rule: git pull --rebase before push.
-- PR #3 "Add PC build compatibility checker and suggested builds" (feature/build-compatibility-check → main, 20 files, +1453/−106) open, in review. PRs #1, #2 closed earlier attempts.
-- Not yet in repo (proposed): GitHub Actions CI, Dockerfile, GitHub Issues board (0 issues so far).
+- PR #3 "Add PC build compatibility checker and suggested builds" (feature/build-compatibility-check → main, 20 files, +1453/−106) was closed. The Custom PC Builder shipped through PR #4, merged on 20 Nov 2026.
+- GitHub Actions checks pull requests and pushes to main. Docker and an issues roadmap are proposed.
 
 ## Architecture (adapted from Assignment 1 five-zone layout)
 - 01 Browser (desktop + mobile) → 02 Cloudflare (DNS, CDN, WAF, Workers static assets) → 03 planned API + database (product, cart, order) → 04 external services (payment gateway, courier) → 05 delivery & ops (GitHub, Workers Builds, tests).

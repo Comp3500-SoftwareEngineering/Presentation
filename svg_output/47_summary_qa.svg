@@ -4,8 +4,7 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">Summary</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">where we are</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">built, checked, next</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">what we built, tested and still plan to add</text>
   </g>
   <g id="p20-step-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="64 200 380 64" fill="#8FA3B8" stroke="none">
 <path d="M 64 200 L 412 200 L 444 232 L 412 264 L 64 264 L 96 232 Z"/>
@@ -25,7 +24,7 @@
     <text x="76" y="320" font-size="20" fill="#E8E4DC">Requirements + design<tspan x="76" dy="30">Store, 32 parts</tspan><tspan x="76" dy="30">Custom PC builder</tspan><tspan x="76" dy="30">Release v0.1.0</tspan><tspan x="76" dy="30">CI on every pull request</tspan></text>
   </g>
   <g id="review-list" data-pptx-bounds="432 288 340 180">
-    <text x="468" y="320" font-size="20" fill="#E8E4DC">38 tests pass<tspan x="468" dy="30">Random UI clicks (Bombadil)</tspan><tspan x="468" dy="30">Every share link, all parts</tspan><tspan x="468" dy="30">4 screen widths</tspan></text>
+    <text x="468" y="320" font-size="20" fill="#E8E4DC">38 Bun tests pass<tspan x="468" dy="30">Random UI clicks (Bombadil)</tspan><tspan x="468" dy="30">Quantity-one share cases</tspan><tspan x="468" dy="30">Browser checks at 4 widths</tspan></text>
   </g>
   <g id="next-list" data-pptx-bounds="788 288 428 180">
     <text x="824" y="320" font-size="20" fill="#E8E4DC">Docker image<tspan x="824" dy="30">Issues board</tspan><tspan x="824" dy="30">Cart, API, payments</tspan><tspan x="824" dy="30">Stock, orders, delivery tracking</tspan></text>

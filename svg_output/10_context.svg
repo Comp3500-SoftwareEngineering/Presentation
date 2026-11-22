@@ -4,18 +4,31 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">02  Design · Context</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">the storefront boundary</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">the shopper deals with one system</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">what the storefront includes</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">who uses or hosts the storefront</text>
   </g>
-  <g id="context" data-pptx-bounds="64 196 1152 440">
-    <path d="M 255.9 316.0 L 255.7 319.2 L 255.7 323.4 L 253.5 326.9 L 249.1 327.6 L 246.6 330.4 L 243.4 330.4 L 240.0 333.3 L 236.5 330.9 L 232.6 331.0 L 229.9 327.6 L 227.0 325.1 L 225.2 323.4 L 223.4 319.7 L 225.5 316.0 L 225.0 312.7 L 225.2 309.0 L 226.9 305.6 L 231.0 303.3 L 233.5 301.9 L 236.7 301.1 L 240.0 299.9 L 243.9 301.4 L 246.9 302.5 L 250.4 303.3 L 252.9 305.7 L 254.6 308.8 L 255.7 312.6 Z" stroke-linejoin="round" fill="none" stroke="#E8E4DC" stroke-width="1.5"/><path d="M 240 332 Q 239.9 357.0 240 382" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1.5"/><path d="M 210 352 Q 239.9 351.6 270 352" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1.5"/><path d="M 240 382 Q 227.9 401.6 216 422" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1.5"/><path d="M 240 382 Q 251.9 402.3 264 422" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1.5"/>
-    <text x="240" y="470" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC" text-anchor="middle">Shopper</text>
-    <path d="M 619.1 249.9 L 1181.0 248.8 L 1180.5 510.6 L 619.0 509.1 Z" stroke-linejoin="round" fill="#8FA3B8" fill-opacity="0.08" stroke="#8FA3B8" stroke-width="2"/>
-    <text x="900" y="350" font-size="24" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC" text-anchor="middle">PC parts storefront</text>
-    <text x="900" y="396" font-size="20" fill="#A39E96" text-anchor="middle">catalogue · search · product details</text>
-    <text x="900" y="432" font-size="20" fill="#A39E96" text-anchor="middle">PC builder</text>
-    <path d="M 320 380 Q 465.6 380.3 610 380" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1.5"/><path d="M 600 374 L 610 380 L 600 386" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="465" y="360" font-size="17" fill="#A39E96" text-anchor="middle">browses and searches</text>
+  <g id="diagram" data-pptx-bounds="64 196 1152 440">
+
+    <rect x="85" y="303" width="210" height="74" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="190.0" y="347.0" font-size="24" fill="#E8E4DC" text-anchor="middle">Shopper</text>
+    <rect x="425" y="273" width="390" height="134" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="620.0" y="303" font-size="24" fill="#E8E4DC" text-anchor="middle">PC parts storefront</text>
+    <text x="620.0" y="330" font-size="17" fill="#B9B2A6" text-anchor="middle">Browse, search and filter</text>
+    <text x="620.0" y="354" font-size="17" fill="#B9B2A6" text-anchor="middle">Build a PC and check compatibility</text>
+    <rect x="945" y="303" width="230" height="74" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="1060.0" y="347.0" font-size="20" fill="#E8E4DC" text-anchor="middle">Cloudflare Workers</text>
+    <path d="M 295 340 L 425 340" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 416.0 335.0 L 425 340 L 416.0 345.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="360" y="325" font-size="17" fill="#E8E4DC" text-anchor="middle">uses</text>
+    <path d="M 815 340 L 945 340" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 936.0 335.0 L 945 340 L 936.0 345.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="880" y="325" font-size="17" fill="#E8E4DC" text-anchor="middle">hosted on</text>
+    <rect x="455" y="496" width="330" height="98" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <text x="620.0" y="526" font-size="24" fill="#E8E4DC" text-anchor="middle">Planned services</text>
+    <text x="620.0" y="553" font-size="17" fill="#B9B2A6" text-anchor="middle">Orders, stock, payments and delivery</text>
+    <path d="M 620 407 L 620 496" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <path d="M 625.0 487.0 L 620 496 L 615.0 487.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="640" y="461" font-size="17" fill="#B9B2A6" text-anchor="start">planned</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">10 / 47</text>

@@ -1,1 +1,1 @@
-[Speaker E] Each requirement maps to a test. Search maps to the variant and Chinese brand tests. Product URLs map to unique slugs. Mobile browsing maps to the viewport, overflow and touch checks.
+[Speaker E] For US6, the compatibility test checks whether the sockets match. In the live demo, we also check what the shopper sees. The warning appears, both parts stay selected and View summary opens with the total.

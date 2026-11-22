@@ -1,1 +1,1 @@
-[Speaker C] The shared layout provides the header and footer. The home page supplies the category navigation and product grid, and the catalogue reuses the grid. The builder uses the same layout, separate compatibility rules and local browser storage.
+[Speaker C] BaseLayout provides the header and footer. The home page fills the content slot with CategoryNav and two ProductGrid sections. The navigation has All components and eight categories. The grids show new arrivals and motherboards and cooling.

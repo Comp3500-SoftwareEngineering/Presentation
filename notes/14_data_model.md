@@ -1,1 +1,1 @@
-[Speaker D · 3:30] Each product belongs to one of eight categories, with thirty-two products overall. The typed list includes optional compatibility facts such as the socket and wattage. The builder uses those facts to compare parts. Each product name also generates the slug for its detail page.
+[Speaker D · 3:30] BuildState always has at least one build. Each build can have up to eight selected parts, one per category. BuildPart stores the slug and quantity. We use the slot and slug to find the product, and ProductMatch stores the facts used to check compatibility.
