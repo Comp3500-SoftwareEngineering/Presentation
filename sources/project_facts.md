@@ -1,6 +1,6 @@
 # Group 56 PC storefront — project facts (collected 2026-11-16)
 
-Sources: GitHub repo Comp3500-SoftwareEngineering/website (private), live site https://website.ummit.workers.dev/, course docs (presentation_order_Software Engineering_L03.pdf, Course_Introduction_Software_Engineering.pdf), Assignment 1 architecture-full.svg (MBC banking, adapted).
+Sources: GitHub repo Comp3500-SoftwareEngineering/website (private), live site https://store.hkmu-computer.win/, course docs (presentation_order_Software Engineering_L03.pdf, Course_Introduction_Software_Engineering.pdf), Assignment 1 architecture-full.svg (MBC banking, adapted).
 
 ## Course context
 - COMP 3500SEF L03, Group 56, progress review 2026-11-23, 10 minutes, all members on stage.

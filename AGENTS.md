@@ -4,18 +4,18 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Group 56's slides for the COMP 3500SEF (Software Engineering, HKMU, lecture group L03) progress review on 23 Nov 2026, with all members on stage. The deliverable is `Group56_Progress_Review.pptx` (47 slides); the group leader uploads it to the SE03 form at least 24 h before the lecture. A PDF copy is public at https://drive.lamkin.me/Group56_Progress_Review.pdf.
+Group 56's slides for the COMP 3500SEF (Software Engineering, HKMU, lecture group L03) progress review on 23 Nov 2026, with all members on stage. The deliverable is `Group56_Progress_Review.pptx` (47 slides); the group leader uploads it to the SE03 form at least 24 h before the lecture. A PDF and a PPTX copy are public at https://drive.lamkin.me/Group56_Progress_Review.pdf and https://drive.lamkin.me/Group56_Progress_Review.pptx.
 
 The repo root is a [ppt-master](~/tools/ppt-master) project. `svg_output/*.svg` (one file per slide) and `notes/total.md` are the source. Everything else is generated or reference material.
 
-The deck presents a separate repo, `../website` (Astro + UnoCSS + Bun storefront, live at https://website.ummit.workers.dev/). That repo changes quickly. Before you change any number on a slide (tests, commits, PRs, releases), re-check it there with `bun test`, `git log --oneline main | wc -l`, `gh pr list --state all` and `gh release list`. Mark anything not in that repo yet as "Proposed · not yet in repo".
+The deck presents a separate repo, `../website` (Astro + UnoCSS + Bun storefront, live at https://store.hkmu-computer.win/). That repo changes quickly. Before you change any number on a slide (tests, commits, PRs, releases), re-check it there with `bun test`, `git log --oneline main | wc -l`, `gh pr list --state all` and `gh release list`. Mark anything not in that repo yet as "Proposed · not yet in repo".
 
 ## Commands
 
 ```bash
 ./build.sh                                   # full rebuild: clean → check → split notes → finalize → export → copy → embed fonts → PDF
 rsvg-convert -w 1280 svg_output/22_testing_map.svg -o /tmp/preview.png   # preview one slide with the real fonts
-cf r2 objects put Group56_Progress_Review.pdf --bucket-name drive --file Group56_Progress_Review.pdf --content-type application/pdf   # publish the PDF
+cf r2 objects put Group56_Progress_Review.pdf --bucket-name drive --file Group56_Progress_Review.pdf --content-type application/pdf   # publish the PDF (the PPTX goes the same way)
 ```
 
 - `build.sh` runs the ppt-master scripts with `~/tools/ppt-master/.venv/bin/python` (not the system python). It deletes `exports/`, `svg_final/`, `validation/` and the old split notes first, so a renamed or dropped slide leaves nothing behind.
@@ -45,7 +45,7 @@ Four members each have a tag that marks the deck after their work was merged in:
 | `v3-ericli0408` | Ericli0408 (PR #3) | 38 slides |
 | `v4-sideman759` | sideman759 (PR #4) | 40 slides |
 
-PR #2 was pushed by mistake; it is the same work as #3, so ignore it.
+PR #2 was pushed by mistake; it is the same work as #3, so ignore it. From PR #6 only slide 16 is in the deck.
 
 Members send their work as a zip or pptx in a PR. Handle one PR at a time and never batch:
 

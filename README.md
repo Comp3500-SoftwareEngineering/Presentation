@@ -1,13 +1,17 @@
 # Group 56 · Progress review slides
 
-These are the slides for Group 56's COMP 3500SEF progress review (23 Nov 2026, L03). The talk presents our PC parts storefront: [website.ummit.workers.dev](https://website.ummit.workers.dev/).
+These are the slides for Group 56's COMP 3500SEF progress review (23 Nov 2026, L03). The talk presents our PC parts storefront: [store.hkmu-computer.win](https://store.hkmu-computer.win/).
 
 **Deliverable:** [`Group56_Progress_Review.pptx`](Group56_Progress_Review.pptx). It has 47 slides, each with speaker notes, and the fonts are embedded.
 
-A PDF copy (no speaker notes) is built by `./build.sh` and published at https://drive.lamkin.me/Group56_Progress_Review.pdf:
+`./build.sh` also writes a PDF copy (no speaker notes). Both files are published on R2:
+
+- https://drive.lamkin.me/Group56_Progress_Review.pptx
+- https://drive.lamkin.me/Group56_Progress_Review.pdf
 
 ```bash
 cf r2 objects put Group56_Progress_Review.pdf --bucket-name drive --file Group56_Progress_Review.pdf --content-type application/pdf
+cf r2 objects put Group56_Progress_Review.pptx --bucket-name drive --file Group56_Progress_Review.pptx --content-type application/vnd.openxmlformats-officedocument.presentationml.presentation
 ```
 
 ## Edit and rebuild
@@ -51,7 +55,7 @@ Each tag marks the deck after that member's work was merged in.
 | `v3-ericli0408` | Ericli0408 | #3 | 38 |
 | `v4-sideman759` | sideman759 | #4 | 40 |
 
-PR #2 was pushed by mistake. It is the same work as #3.
+PR #2 was pushed by mistake. It is the same work as #3. From PR #6 we kept slide 16 only, redrawn in the deck style, and fixed the PR #4 date on slide 41.
 
 ## Layout
 

@@ -41,7 +41,7 @@
     <path d="M 988.7 300.3 L 1216.9 298.9 L 1216.5 419.1 L 986.8 420.1 Z" stroke-linejoin="round" fill="#8FA3B8" fill-opacity="0.08" stroke="#8FA3B8" stroke-width="2"/>
     <text x="1008" y="332" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">04</text>
     <text x="1008" y="368" font-size="20" font-weight="bold" fill="#E8E4DC">Live</text>
-    <text x="1008" y="398" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="13" fill="#B9B2A6">ummit.workers.dev</text>
+    <text x="1008" y="398" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="13" fill="#B9B2A6">store.hkmu-computer.win</text>
   </g>
   <g id="fact-line" data-pptx-bounds="64 476 1152 100">
     <path d="M 64 480 Q 631.2 478.7 1216 480" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>

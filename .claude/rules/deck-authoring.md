@@ -45,5 +45,5 @@ paths:
 
 - Write one `# NN_name` section per slide, separated by `---`. Sections must match the SVG file names.
 - Start each section with `[Speaker A]`…`[Speaker F]`. Some sections also carry a time mark such as `[Speaker E · 7:00]`. The talk must total 10 minutes, so keep the marks consistent when a section grows.
-- Spell out numbers and URLs as they are spoken ("website dot ummit dot workers dot dev").
+- Spell out numbers and URLs as they are spoken ("store dot hkmu dash computer dot win").
 - When a slide's wording or facts change, update its notes in the same commit.

@@ -137,7 +137,7 @@
 - **Relationships**: none
 - **Title**: PC Parts Storefront
 - **Core message**: Group 56 presents the progress of a static PC parts storefront.
-- **Content**: COMP 3500SEF Software Engineering · Group 56 · Project progress review · 23 Nov 2026 · website.ummit.workers.dev
+- **Content**: COMP 3500SEF Software Engineering · Group 56 · Project progress review · 23 Nov 2026 · store.hkmu-computer.win
 - **Images**: site_home.png pressed to the right edge
 - **Cover impact**: one large title on white with the live home page bleeding off the right edge
 
@@ -300,7 +300,7 @@
 - **Relationships**: none
 - **Title**: Now, the demo.
 - **Core message**: Live demo of the storefront.
-- **Content**: Now, the demo. · website.ummit.workers.dev
+- **Content**: Now, the demo. · store.hkmu-computer.win
 
 ### Part 5: Validation and process
 
@@ -451,7 +451,7 @@
 - **Relationships**: order push main → Workers Builds → bun run build → live
 - **Title**: Push to main, live in minutes
 - **Core message**: Cloudflare Workers Builds deploys every commit on main automatically.
-- **Content**: push to main → Cloudflare Workers Builds → install + astro build → website.ummit.workers.dev · 21 commits so far
+- **Content**: push to main → Cloudflare Workers Builds → install + astro build → store.hkmu-computer.win · 21 commits so far
 
 ### Part 6: Evolution
 
