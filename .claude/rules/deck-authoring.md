@@ -30,13 +30,13 @@ paths:
   - lowercase title at y=124, 38 px (keep acronyms and proper nouns: PC, CI, PR, GitHub, Docker)
   - one short pink subtitle at y=156, 17 px
   - content starts at about y≥172
-- **Footer.** Only the page number `NN / 45` at x=1216, y=684, anchor end. No running brand footer.
+- **Footer.** Only the page number `NN / 47` at x=1216, y=684, anchor end. No running brand footer.
 - **Hand-drawn look.** Lines and frames are slightly uneven `path`s, e.g. `Q` curves with ±1 px jitter, rounded caps. Planned or unbuilt items use dashed frames.
 - **Code text.** Indentation and spaces at `<tspan>` boundaries must be NBSP (U+00A0), or they collapse in export.
 - **Wrapping.** Every text box exports as `wrap="none"`, so wrap long lines yourself with `<tspan x=… dy=…>`.
 - **Slide count.** If you add, drop or reorder a slide, renumber:
   - the files
-  - every footer `NN / 45`
+  - every footer `NN / 47`
   - the agenda on slide 02
   - the `# NN_name` headings in `notes/total.md`
   - `Page Count` in `design_spec.md`

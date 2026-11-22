@@ -160,108 +160,120 @@
 
 ---
 
-# 28_testing
+# 28_bombadil_video
+
+[Speaker E] Here is a real run of Bombadil on our site. The clip is seventeen seconds long and has no sound. Bombadil moves between the home page, the catalogue, the builder and product pages without a script. The link to the clip is on the slide.
+
+---
+
+# 29_testing
 
 [Speaker E · 6:30] The website snapshot passed thirty-eight Bun tests. For US3, both model variants matched in the unit test and returned the RTX 4070 SUPER in Chromium. We also keep tests for bugs we have already found.
 
 ---
 
-# 29_regression_workflow
+# 30_regression_workflow
 
 [Speaker E] We start by reproducing a bug. Then we write a test for what should happen and check that it fails. After the fix, we rerun it and keep it in the suite.
 
 ---
 
-# 30_save_regression_cases
+# 31_save_regression_cases
 
 [Speaker E] Our save fix gives us two scenarios in one test. Without Web Locks, a fresh build must save. If another tab has saved a newer build, the test checks that the old draft is refused.
 
 ---
 
-# 31_cached_save_finding
+# 32_cached_save_finding
 
 [Speaker E] What if Tab B still sees an old copy? We simulated that delay, and Tab B overwrote Tab A’s save. The test passes by reproducing the bug, which is a known finding.
 
 ---
 
-# 32_test_search
+# 33_test_search
 
 [Speaker E] These are the search cases our tests cover: terms in a different order, English or Chinese brand terms, full-width characters, spacing and spelling variants, and script-like input, which must be rejected.
 
 ---
 
-# 33_test_browser
+# 34_test_browser
 
 [Speaker E] The browser test runs at four widths: 320, 390, 768 and 1440 pixels. At each width it checks the number of columns, that nothing scrolls sideways, and that mobile buttons are at least forty-four pixels tall.
 
 ---
 
-# 34_test_traceability
+# 35_test_traceability
 
 [Speaker E] Each requirement maps to a test. Search maps to the variant and Chinese brand tests. Product URLs map to unique slugs. Mobile browsing maps to the viewport, overflow and touch checks.
 
 ---
 
-# 35_section_process
+# 36_section_process
 
 [Speaker F · 7:45] Here is how we review changes and deploy them.
 
 ---
 
-# 36_git_workflow
+# 37_git_workflow
 
 [Speaker F] We branch, rebase and resolve conflicts on the branch, then open a pull request. We can attach the test result during review so reviewers can see what behaviour the change protects.
 
 ---
 
-# 37_agent_workflow
+# 38_agent_workflow
 
 [Speaker F] Agents help us inside the same pull-request workflow rather than bypassing it. We give the agent a small task and clear acceptance criteria. It changes the code on a branch, runs the type check, tests and build, then opens a pull request with the results. A person reviews that evidence and decides whether to merge. Pull request four is a real example: the custom PC builder passed thirty-three tests, the type check and the build before it was merged.
 
 ---
 
-# 38_cicd_today
+# 39_cicd_today
 
 [Speaker F] Cloudflare builds the static site when changes land on main. The first release documented in the repository is version zero point one point zero. Tests are still separate from deployment.
 
 ---
 
-# 39_section_evolution
+# 40_section_evolution
 
 [Speaker F · 8:40] Our first release also fixed a page navigation stall. Here is what we want to improve next.
 
 ---
 
-# 40_recorded_evolution
+# 41_recorded_evolution
 
 [Speaker F] Our git history shows how the site changed. On the thirtieth of October we added the static storefront and a dark theme. On the third of November we removed the dark theme. On the eighth we replaced daisyUI with plain utility classes. On the nineteenth the custom PC builder was merged, and on the twentieth we released version zero point one point zero.
 
 ---
 
-# 41_proposed_ci
+# 42_proposed_ci
 
 [Speaker F · 8:30] Our next step is to make these checks automatic for every pull request, whether a person or an agent writes the change. Lauren Tan's main lesson is that each correction should become a deterministic check instead of another instruction that may be ignored. GitHub Actions will run the type check, tests and build. A failure blocks the merge, while the pull request carries the evidence for review. This is still proposed and is not yet in our repository.
 
 ---
 
-# 42_proposed_docker
+# 43_ci_run
+
+[Speaker F] This is the CI run on the website repository. GitHub Actions runs on every pull request and on every push to main. It installs with a frozen lockfile, then runs the type check, the tests and the build. In this run the type check had zero errors and zero warnings, and thirty-eight tests passed in about eighteen seconds.
+
+---
+
+# 44_proposed_docker
 
 [Speaker F] The proposed Dockerfile builds with Bun and serves the static output with nginx. It gives the team a reproducible way to preview the site and could run alongside a future API container.
 
 ---
 
-# 43_issues_roadmap
+# 45_issues_roadmap
 
 [Speaker F] We propose tracking work as GitHub issues. The CI gate comes first. The two-tab save finding gives us a concrete issue to investigate, alongside the Docker build and future store features.
 
 ---
 
-# 44_change_impact
+# 46_change_impact
 
 [Speaker F] A change like the shopping cart touches more than one area. We would assess product selection, cart state and the mobile layout, and add tests for adding and removing items, quantities and totals, and controls at phone width. This is an example; we have not assessed it yet.
 
 ---
 
-# 45_summary_qa
+# 47_summary_qa
 
 [Speaker A · 9:30] We defined the requirements, compared designs and shipped a working storefront and builder. We verified the search and builder paths and documented a save limitation. Next we want a CI gate and a roadmap to track follow-up work. After that comes the logistics core, covering stock, orders and delivery tracking. Thank you.

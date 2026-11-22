@@ -59,6 +59,10 @@
 - site_filter: images/site_filter.png | source=user | crop=adaptive
 - site_mobile: images/site_mobile.png | source=user | crop=adaptive
 - site_builder_warning: images/site_builder_warning.png | source=web | crop=no-crop
+- bombadil_run_1: images/bombadil_run_1.png | source=user | crop=adaptive
+- bombadil_run_2: images/bombadil_run_2.png | source=user | crop=adaptive
+- bombadil_run_3: images/bombadil_run_3.png | source=user | crop=adaptive
+- ci_run: images/ci_run.png | source=user | crop=no-crop
 - proto_a: images/proto_A.png | source=user | crop=adaptive
 - proto_b: images/proto_B.png | source=user | crop=adaptive
 - proto_c: images/proto_C.png | source=user | crop=adaptive
@@ -98,17 +102,19 @@
 - P32: dense
 - P33: dense
 - P34: dense
-- P35: anchor
-- P36: dense
+- P35: dense
+- P36: anchor
 - P37: dense
-- P38: breathing
-- P39: anchor
-- P40: dense
+- P38: dense
+- P39: breathing
+- P40: anchor
 - P41: dense
 - P42: dense
 - P43: dense
 - P44: dense
-- P45: anchor
+- P45: dense
+- P46: dense
+- P47: anchor
 
 ## pptx_structure
 - mode: flat

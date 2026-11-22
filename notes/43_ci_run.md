@@ -1,0 +1,1 @@
+[Speaker F] This is the CI run on the website repository. GitHub Actions runs on every pull request and on every push to main. It installs with a frozen lockfile, then runs the type check, the tests and the build. In this run the type check had zero errors and zero warnings, and thirty-eight tests passed in about eighteen seconds.
