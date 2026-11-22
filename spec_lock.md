@@ -53,12 +53,12 @@
 - inventory: none
 
 ## images
-- site_home: images/site_home.png | source=web | crop=adaptive
-- site_catalogue: images/site_catalogue.png | source=web | crop=adaptive
-- site_product: images/site_product.png | source=web | crop=adaptive
-- site_search: images/site_search.png | source=web | crop=adaptive
-- site_mobile: images/site_mobile.png | source=web | crop=adaptive
-- site_builder: images/site_builder.png | source=web | crop=no-crop
+- site_home: images/site_home.png | source=user | crop=adaptive
+- site_catalogue: images/site_catalogue.png | source=user | crop=adaptive
+- site_product: images/site_product.png | source=user | crop=adaptive
+- site_filter: images/site_filter.png | source=user | crop=adaptive
+- site_mobile: images/site_mobile.png | source=user | crop=adaptive
+- site_builder_warning: images/site_builder_warning.png | source=web | crop=no-crop
 - bombadil_run_1: images/bombadil_run_1.png | source=user | crop=adaptive
 - bombadil_run_2: images/bombadil_run_2.png | source=user | crop=adaptive
 - bombadil_run_3: images/bombadil_run_3.png | source=user | crop=adaptive
@@ -87,7 +87,7 @@
 - P17: anchor
 - P18: dense
 - P19: dense
-- P20: dense
+- P20: breathing
 - P21: anchor
 - P22: dense
 - P23: dense

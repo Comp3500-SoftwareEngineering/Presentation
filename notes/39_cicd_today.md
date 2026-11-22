@@ -1,1 +1,1 @@
-[Speaker F] GitHub Actions installs dependencies, checks types, runs tests and builds on pull requests and pushes to main. A push to main also starts Cloudflare Workers Builds. When Cloudflare’s build succeeds, it deploys the static site to website.ummit.workers.dev.
+[Speaker F] Cloudflare builds the static site when changes land on main. The first release documented in the repository is version zero point one point zero. Tests are still separate from deployment.

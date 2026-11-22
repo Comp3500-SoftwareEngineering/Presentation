@@ -1,1 +1,1 @@
-[Speaker E] We test model formatting, word order and the English and Chinese brand aliases we support. A query that looks like markup returns no results.
+[Speaker E] These are the search cases our tests cover: terms in a different order, English or Chinese brand terms, full-width characters, spacing and spelling variants, and script-like input, which must be rejected.

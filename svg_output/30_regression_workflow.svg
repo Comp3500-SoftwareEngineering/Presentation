@@ -4,7 +4,7 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" font-size="16" fill="#A39E96" font-weight="bold">04  Testing · Regression</text>
-    <text x="64" y="124" font-size="38" fill="#E8E4DC" font-weight="bold">how a bug becomes a regression test</text>
+    <text x="64" y="124" font-size="38" fill="#E8E4DC" font-weight="bold">how we build our tests</text>
     <text x="64" y="156" font-size="17" fill="#D9A3A3" font-weight="bold">one bug can lead to several test cases</text>
   </g>
   <g id="sequence" data-pptx-bounds="64 218 1152 225">

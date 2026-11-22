@@ -1,12 +1,12 @@
 # 01_cover
 
-[Speaker A · 0:00] Good morning. We’re Group 56. For our Logistics Management System project, we started with the PC parts storefront. We’ll explain the design, show the site and share what we tested.
+[Speaker A · 0:00] Good morning. We are Group 56. Our group topic is the Logistics Management System, and we present its first part, a PC parts storefront. Here is how we designed, built and tested it.
 
 ---
 
 # 02_agenda
 
-[Speaker A] We’ll cover the five course activities, starting with what shoppers need. We’ll also show the live site and explain how we review and deploy changes.
+[Speaker A] We will go through the five course activities, show the live site, and explain our review and deployment process.
 
 ---
 
@@ -18,31 +18,31 @@
 
 # 04_problem_users
 
-[Speaker B · 0:30] PC shoppers need to compare specs across products. We built a catalogue, a page for each product and a PC Builder. Ordering, stock, payments and delivery are still planned.
+[Speaker B · 0:30] Our users are first-time PC builders, people upgrading a part, and Hong Kong shoppers. Product specs are scattered across shops, and model names vary in spacing and character width. We brought thirty-two parts in eight categories into one catalogue. Search also supports selected Traditional Chinese brand keywords. The storefront is the customer-facing entry point of the logistics flow. A shopper browses and orders, then stock, dispatch and delivery tracking follow.
 
 ---
 
 # 05_functional_requirements
 
-[Speaker B] We wrote six user stories for browsing, finding parts, checking specs and using the Builder. To find a part, shoppers can enter a model name or a supported brand alias. In the Builder, the acceptance check uses two parts with different sockets. Both parts stay selected and a warning appears. Ordering, stock, payments and delivery are planned.
+[Speaker B] We translated the catalogue problem into user stories, then compared three prototypes against the browsing needs. The builder adds one more story. A builder needs a warning when parts do not fit. Our acceptance check keeps an AM5 CPU and an LGA1700 board selected and shows the socket mismatch.
 
 ---
 
 # 06_use_cases
 
-[Speaker B] The dashed box marks the system boundary. The shopper can browse the catalogue, filter by category, search, open a product page and build a PC to check whether the parts fit.
+[Speaker B] This diagram shows what a shopper can do on the site: browse the catalogue, filter by category, search for parts, open a product page, and build a PC and check that the parts fit. The dashed box is the system boundary.
 
 ---
 
 # 07_nonfunctional_requirements
 
-[Speaker B] The build generates static HTML. Scripted browser checks cover layout, touch targets and keyboard use. A type check verifies the catalogue’s types.
+[Speaker B] We used static pages to reduce work at request time. The responsive tests cover four widths and check that mobile product actions are at least forty-four pixels tall. A browser test also checks that Escape closes the category menu and restores focus. Type checking helps us maintain the shared product data.
 
 ---
 
 # 08_requirement_evidence
 
-[Speaker B] Bun tests cover model variants, supported brand aliases and unique product slugs. In the recorded run, 38 tests passed. We checked layout and touch targets separately in a browser at four widths.
+[Speaker B] Each requirement has a test that checks it. Finding a product is checked by search tests for spelling, word order and Chinese terms. Product URLs are checked by a test for unique slugs. Using a phone is checked in the browser at four widths, for overflow and touch targets. Thirty-eight tests pass.
 
 ---
 
@@ -54,37 +54,37 @@
 
 # 10_context
 
-[Speaker C] Cloudflare Workers hosts the storefront. Shoppers can browse, search, filter and build a PC. We plan to add ordering, stock, payments and delivery.
+[Speaker C] At the highest level, the shopper deals with one system, the storefront. It offers the catalogue, search, product details and the PC builder.
 
 ---
 
 # 11_architecture
 
-[Speaker C · 2:00] Astro builds the HTML, scripts and other assets, and Cloudflare serves them. The browser handles search, filters and compatibility checks. It also saves and restores builds locally. Ordering, stock, payments and delivery are planned.
+[Speaker C · 2:00] We adapted the five-zone layout from Assignment 1. Browsers load the static storefront from Cloudflare. The API, database, payments and delivery integrations are planned. They make up the logistics core of the next phase, covering stock, orders and delivery tracking. Tests are reviewed before merging. Cloudflare automatically builds and deploys from main.
 
 ---
 
 # 12_design_alternatives
 
-[Speaker C] We tried three layouts before building the site. A grouped parts into a catalogue. B focused on a single build, which made browsing harder. C mapped connections between parts and was too complex for the first version. A fit our user stories best. We used C’s idea for compatibility checks in the Builder.
+[Speaker C] Before writing the real site, we built three prototypes. A was a catalogue that groups parts by role. B was a workbench that shows one build sheet at a time, but it was too narrow for browsing. C was a system map that shows how parts connect, but it was too complex for version one. We chose A because it fits our user stories best. C's idea came back in the PC builder, which checks that parts fit together.
 
 ---
 
 # 13_component_structure
 
-[Speaker C] BaseLayout provides the header and footer. The home page fills the content slot with CategoryNav and two ProductGrid sections. The navigation has All components and eight categories. The grids show new arrivals and motherboards and cooling.
+[Speaker C] The shared layout provides the header and footer. The home page supplies the category navigation and product grid, and the catalogue reuses the grid. The builder uses the same layout, separate compatibility rules and local browser storage.
 
 ---
 
 # 14_data_model
 
-[Speaker D · 3:30] BuildState always has at least one build. Each build can have up to eight selected parts, one per category. BuildPart stores the slug and quantity. We use the slot and slug to find the product, and ProductMatch stores the facts used to check compatibility.
+[Speaker D · 3:30] Each product belongs to one of eight categories, with thirty-two products overall. The typed list includes optional compatibility facts such as the socket and wattage. The builder uses those facts to compare parts. Each product name also generates the slug for its detail page.
 
 ---
 
 # 15_search_sequence
 
-[Speaker D] Here’s what happens when we type ＲＴＸ４０７０ in full-width characters. The catalogue normalizes character width, case and punctuation, then checks that every term matches. The ASUS TUF Gaming GeForce RTX 4070 SUPER is the one result.
+[Speaker D] Here is how a search works. The user types, maybe in full-width characters. We normalize the text: same character width, lowercase, symbols removed. Then every word in the query must match. The highlighted line is that rule. The grid then shows only the matches. The category filter on the right uses the same grid with a query parameter.
 
 ---
 
@@ -102,19 +102,19 @@
 
 # 18_tech_stack
 
-[Speaker D · 4:30] Astro builds the home page, catalogue, product pages and Builder as static pages. UnoCSS handles styling. Bun runs the tools, and Cloudflare serves the site. The Builder checks compatibility in the browser and saves builds locally.
+[Speaker D · 4:30] Astro builds the home, catalogue, product details and builder as static pages. UnoCSS styles the site, Bun runs the tools and Cloudflare serves the output. On the builder page, browser code runs the compatibility rules and saves builds locally.
 
 ---
 
 # 19_live_screens
 
-[Speaker D] We picked an AM5 CPU and an LGA1700 board. The Builder warns us that the sockets don’t match, and both parts stay selected. The picker and View summary show the same total, HK$4,598. The smaller screenshots show the catalogue, a product page and the mobile home page.
+[Speaker D] These screenshots are the offline backup. The builder image shows the socket warning we reproduced in Chromium with the website snapshot.
 
 ---
 
 # 20_demo
 
-[Speaker D] Open website.ummit.workers.dev/build/ and pick the two parts from the last slide. The socket warning appears, and both parts stay selected. We can keep editing them or click View summary to see the parts and the HK$4,598 total.
+[Speaker E · 5:00] Show new arrivals, filter to Graphics cards and search for full-width 4070. In the builder, choose the Ryzen 7 7800X3D. Under Motherboards, choose Show all parts and select MAG B760 TOMAHAWK WIFI to show the warning. Use the backup screenshots if offline. Keep this to ninety seconds.
 
 ---
 
@@ -126,154 +126,154 @@
 
 # 22_testing_map
 
-[Speaker E · 7:00] In the recorded Bun run, 38 tests passed. They include catalogue, share-link and simulated two-tab cases. We also ran scripted browser checks at four widths. Bombadil runs separately and checks rules as it explores the site. Cloudflare builds and deploys after changes reach main.
+[Speaker E · 7:00] This map shows where our tests run. Almost everything happens before a merge. astro check catches wrong data types. Thirty-eight unit tests cover search, product URLs and the builder. Two tests are exhaustive: one tries every share link over the whole catalogue, and one tries every order of actions across two browser tabs. Bombadil clicks around the site at random and checks the page after every step, and a browser test checks four screen widths. People review last, and they mostly read the proof. After the merge, Cloudflare builds and deploys, and we tagged our first release, v0.1.0. Monitoring after release is not done yet.
 
 ---
 
 # 23_bombadil_vs
 
-[Speaker E] A scripted browser check follows steps we choose. Bombadil tries actions and checks rules along the way. For share and save testing, each of the eight slots has four products or an empty choice. That makes 390,625 configurations when every selected part has quantity one.
+[Speaker E] Normal UI tests replay steps that a person wrote, like clicking Build, picking a CPU and expecting a total. That finds only what the author thought of. Bombadil works from a rule instead: whatever the user does, the total equals the sum of the lines. Our site has thirty-two products and 390,625 possible builds, so nobody can write every path.
 
 ---
 
 # 24_bombadil_loop
 
-[Speaker E] In its browser run, Bombadil reads the page, picks an action and waits for the page to settle. Then it checks the properties and saves a trace.
+[Speaker E] Bombadil runs one loop. It reads the page state, picks a random action from what is actually on screen, does it and waits for the page to settle, checks every rule against the new state, and saves the state and a screenshot to a trace file. Then it repeats until the time limit or a violation. It acts about twenty-five times a second, far faster than a person.
 
 ---
 
 # 25_bombadil_rules
 
-[Speaker E] The extractor reads what’s on the page. Bombadil uses that information to check properties such as product counts, totals and image descriptions.
+[Speaker E] We write two things in one file of under eighty lines. An extractor reads what a user can see, such as the heading, the tab title, the current menu item, the product count, the build total, image alt text and button sizes. Then eight properties say what must always be true. Bombadil also ships four default rules about exceptions, console errors and failed HTTP requests. It finds breaks of the rules we wrote. It does not judge design or looks, and it is random exploration plus rules, not machine learning.
 
 ---
 
 # 26_bombadil_violation
 
-[Speaker E] When a property fails, Bombadil records the rule and the page state. We can inspect the trace or replay it. The result can differ if the page behaves differently.
+[Speaker E] When a rule breaks, Bombadil prints the name of the property, the rule and the page state at that moment. Every run is saved as a trace file. The inspect command replays it step by step with screenshots, and the reproduce option replays the same actions to confirm a bug. A replay can differ if the page behaves differently. If there is time, open the inspect view.
 
 ---
 
 # 27_bombadil_findings
 
-[Speaker E] Bombadil led us to two issues. A view transition stalled navigation on the site. In a separate case, the test ran into Chrome’s history-rate limit. We investigated each using the trace.
+[Speaker E] It found one real bug and one false alarm. The real bug: Chrome's native view transitions froze the page and aborted after four seconds, so we turned them off. The false alarm was our test, not the site: Bombadil clicks so fast that Chrome stops recording history updates after about two hundred in ten seconds, so the address stopped following the page. We fixed that with a Chrome flag in the test setup. A failing property is a lead to investigate, not automatically a site bug.
 
 ---
 
 # 28_bombadil_video
 
-[Speaker E] This seventeen-second Bombadil clip visits the home page, catalogue, Builder and product pages in a separate browser run.
+[Speaker E] Here is a real run of Bombadil on our site. The clip is seventeen seconds long and has no sound. Bombadil moves between the home page, the catalogue, the builder and product pages without a script. The link to the clip is on the slide.
 
 ---
 
 # 29_testing
 
-[Speaker E · 6:30] The recorded CI run passed 38 Bun tests. For US3, we also tried the full-width model query on the live site and got one RTX 4070 SUPER result. The save issue came from a simulated two-tab test.
+[Speaker E · 6:30] The website snapshot passed thirty-eight Bun tests. For US3, both model variants matched in the unit test and returned the RTX 4070 SUPER in Chromium. We also keep tests for bugs we have already found.
 
 ---
 
 # 30_regression_workflow
 
-[Speaker E] We reproduce the bug and write down what we expect to happen. Once we fix it, we rerun the test and keep it in the suite.
+[Speaker E] We start by reproducing a bug. Then we write a test for what should happen and check that it fails. After the fix, we rerun it and keep it in the suite.
 
 ---
 
 # 31_save_regression_cases
 
-[Speaker E] The save test exercises two cases without Web Locks. A fresh build saves. If the test can see a newer stored build, it checks that the older draft can’t overwrite it.
+[Speaker E] Our save fix gives us two scenarios in one test. Without Web Locks, a fresh build must save. If another tab has saved a newer build, the test checks that the old draft is refused.
 
 ---
 
 # 32_cached_save_finding
 
-[Speaker E] In our two-tab simulation, Tab B reads an old copy and overwrites Tab A’s newer save. The test reproduces that lost update under the simulated conditions.
+[Speaker E] What if Tab B still sees an old copy? We simulated that delay, and Tab B overwrote Tab A’s save. The test passes by reproducing the bug, which is a known finding.
 
 ---
 
 # 33_test_search
 
-[Speaker E] We test model formatting, word order and the English and Chinese brand aliases we support. A query that looks like markup returns no results.
+[Speaker E] These are the search cases our tests cover: terms in a different order, English or Chinese brand terms, full-width characters, spacing and spelling variants, and script-like input, which must be rejected.
 
 ---
 
 # 34_test_browser
 
-[Speaker E] We run a separate browser check at 320, 390, 768 and 1440 pixels. It checks the number of columns, sideways scrolling and the height of mobile controls.
+[Speaker E] The browser test runs at four widths: 320, 390, 768 and 1440 pixels. At each width it checks the number of columns, that nothing scrolls sideways, and that mobile buttons are at least forty-four pixels tall.
 
 ---
 
 # 35_test_traceability
 
-[Speaker E] For US6, the compatibility test checks whether the sockets match. In the live demo, we also check what the shopper sees. The warning appears, both parts stay selected and View summary opens with the total.
+[Speaker E] Each requirement maps to a test. Search maps to the variant and Chinese brand tests. Product URLs map to unique slugs. Mobile browsing maps to the viewport, overflow and touch checks.
 
 ---
 
 # 36_section_process
 
-[Speaker F · 7:45] We’ll use the Builder pull request to show how we review changes. Then we’ll trace the checks and the deployment.
+[Speaker F · 7:45] Here is how we review changes and deploy them.
 
 ---
 
 # 37_git_workflow
 
-[Speaker F] We shipped the Builder through website PR #4. It shows the path from a feature branch and commit through rebase, push, review and merge into main.
+[Speaker F] We branch, rebase and resolve conflicts on the branch, then open a pull request. We can attach the test result during review so reviewers can see what behaviour the change protects.
 
 ---
 
 # 38_agent_workflow
 
-[Speaker F] PR #4 shows the evidence available to reviewers. The team reported 33 Bun tests, a type check and a successful build.
+[Speaker F] Agents help us inside the same pull-request workflow rather than bypassing it. We give the agent a small task and clear acceptance criteria. It changes the code on a branch, runs the type check, tests and build, then opens a pull request with the results. A person reviews that evidence and decides whether to merge. Pull request four is a real example: the custom PC builder passed thirty-three tests, the type check and the build before it was merged.
 
 ---
 
 # 39_cicd_today
 
-[Speaker F] GitHub Actions installs dependencies, checks types, runs tests and builds on pull requests and pushes to main. A push to main also starts Cloudflare Workers Builds. When Cloudflare’s build succeeds, it deploys the static site to website.ummit.workers.dev.
+[Speaker F] Cloudflare builds the static site when changes land on main. The first release documented in the repository is version zero point one point zero. Tests are still separate from deployment.
 
 ---
 
 # 40_section_evolution
 
-[Speaker F · 8:40] Our first release also fixed a navigation stall. Next up are Docker and the roadmap.
+[Speaker F · 8:40] Our first release also fixed a page navigation stall. Here is what we want to improve next.
 
 ---
 
 # 41_recorded_evolution
 
-[Speaker F] We started with the catalogue, updated the interface and added the PC Builder. We released v0.1.0 and added GitHub Actions. Cloudflare Workers Builds handles deployment.
+[Speaker F] Our git history shows how the site changed. On the thirtieth of October we added the static storefront and a dark theme. On the third of November we removed the dark theme. On the eighth we replaced daisyUI with plain utility classes. On the twentieth the custom PC builder was merged as pull request four, and the same day we released version zero point one point zero.
 
 ---
 
 # 42_ci_workflow
 
-[Speaker F · 8:30] For a pull request or a push to main, GitHub Actions installs dependencies from the frozen lockfile. Then it checks types, runs Bun tests and builds the site. Cloudflare Workers Builds handles deployment, as shown on slide 39.
+[Speaker F · 8:30] Lauren Tan's main lesson is that each correction should become a deterministic check instead of another instruction that may be ignored. We now do that in the website repository. GitHub Actions runs the type check, the tests and the build on every pull request and every push to main, for people and for agents. A failing check shows on the pull request. Deploys through Workers Builds are not gated on CI yet.
 
 ---
 
 # 43_ci_run
 
-[Speaker F] In this GitHub Actions run, the type check reported zero errors and zero warnings. All 38 Bun tests passed.
+[Speaker F] This is the CI run on the website repository. GitHub Actions runs on every pull request and on every push to main. It installs with a frozen lockfile, then runs the type check, the tests and the build. In this run the type check had zero errors and zero warnings, and thirty-eight tests passed in about eighteen seconds.
 
 ---
 
 # 44_proposed_docker
 
-[Speaker F] With the proposed Dockerfile, Bun would build the site and nginx would serve the static output. That would give the team the same setup for local previews.
+[Speaker F] The proposed Dockerfile builds with Bun and serves the static output with nginx. It gives the team a reproducible way to preview the site and could run alongside a future API container.
 
 ---
 
 # 45_issues_roadmap
 
-[Speaker F] We propose using GitHub issues for follow-up work. The shopping cart issue would use the existing enhancement label. Docker and the simulated two-tab save issue are also on the list.
+[Speaker F] We propose tracking work as GitHub issues. CI already runs on every pull request. The two-tab save finding gives us a concrete issue to investigate, alongside the Docker build and future store features.
 
 ---
 
 # 46_change_impact
 
-[Speaker F] A shopping cart would affect how we select products, store cart state and lay out controls on phones. Those are the areas we’d assess first, with the tests shown here as candidates.
+[Speaker F] A change like the shopping cart touches more than one area. We would assess product selection, cart state and the mobile layout, and add tests for adding and removing items, quantities and totals, and controls at phone width. This is an example; we have not assessed it yet.
 
 ---
 
 # 47_summary_qa
 
-[Speaker A · 9:30] The catalogue and PC Builder are live. In the recorded Bun run, 38 tests passed. We checked the UI separately with scripted browser tests and Bombadil. GitHub Actions checks website changes, and Cloudflare builds and deploys main. Ordering, stock, payments and delivery are planned.
+[Speaker A · 9:30] We defined the requirements, compared designs and shipped a working storefront and builder. We verified the search and builder paths and documented a save limitation. CI now runs on every pull request. Next we want a Docker image and a roadmap to track follow-up work. After that comes the logistics core, covering stock, orders and delivery tracking. Thank you.

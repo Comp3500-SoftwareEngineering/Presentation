@@ -1,40 +1,10 @@
 {
   "items": [
     {
-      "filename": "site_home.png",
-      "source_page_url": "https://website.ummit.workers.dev/",
+      "filename": "site_builder_warning.png",
+      "source_page_url": "http://127.0.0.1:48156/build/",
       "license_tier": "manual",
-      "note": "Desktop home page with the Build menu entry."
-    },
-    {
-      "filename": "site_catalogue.png",
-      "source_page_url": "https://website.ummit.workers.dev/products/",
-      "license_tier": "manual",
-      "note": "Desktop components catalogue."
-    },
-    {
-      "filename": "site_product.png",
-      "source_page_url": "https://website.ummit.workers.dev/products/asus-tuf-gaming-geforce-rtx-4070-super/",
-      "license_tier": "manual",
-      "note": "Desktop RTX 4070 SUPER product detail."
-    },
-    {
-      "filename": "site_search.png",
-      "source_page_url": "https://website.ummit.workers.dev/products/?q=%EF%BC%B2%EF%BC%B4%EF%BC%B8%EF%BC%94%EF%BC%90%EF%BC%97%EF%BC%90",
-      "license_tier": "manual",
-      "note": "Live full-width RTX search showing exactly one result."
-    },
-    {
-      "filename": "site_mobile.png",
-      "source_page_url": "https://website.ummit.workers.dev/",
-      "license_tier": "manual",
-      "note": "390 px home page with the Build menu entry."
-    },
-    {
-      "filename": "site_builder.png",
-      "source_page_url": "https://website.ummit.workers.dev/build/",
-      "license_tier": "manual",
-      "note": "Desktop Build screen after selecting Ryzen 7 7800X3D and MAG B760 TOMAHAWK WIFI."
+      "note": "Chromium capture of the Group 56 website ZIP built and served locally, after selecting the Ryzen 7 7800X3D and MAG B760 TOMAHAWK WIFI."
     }
   ]
 }

@@ -4,23 +4,24 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">04  Testing</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">test results and a live search example</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">how we validate the storefront</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">automated checks and one verified search case</text>
   </g>
   <g id="test-map" data-pptx-bounds="64 176 1152 464">
     <text x="64" y="196" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="15" fill="#8FA3B8">PRE-PRODUCTION</text>
     <path d="M 64 210 Q 290.0 211 516 210" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1.5"/><path d="M 73 205 L 64 210 L 73 215" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8FA3B8" stroke-width="1.5"/><path d="M 507 205 L 516 210 L 507 215" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8FA3B8" stroke-width="1.5"/>
     <text x="528" y="196" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="15" fill="#D9A3A3">VERIFIED ACCEPTANCE CASE · US3</text>
     <path d="M 528 210 Q 872.0 211 1216 210" fill="none" stroke-linecap="round" stroke="#D9A3A3" stroke-width="1.5"/><path d="M 537 205 L 528 210 L 537 215" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#D9A3A3" stroke-width="1.5"/><path d="M 1207 205 L 1216 210 L 1207 215" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#D9A3A3" stroke-width="1.5"/>
-    <text x="80" y="244" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14" fill="#8FA3B8">Bun suite · 38 passed, 0 failed</text>
+    <text x="80" y="244" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14" fill="#8FA3B8">Bun suite · 38 pass, 0 fail</text>
     <path d="M 63.1 256.5 L 516.4 257.1 L 515.5 635.4 L 64.6 636.4 Z" stroke-linejoin="round" fill="#8FA3B8" fill-opacity="0.08" stroke="#8FA3B8" stroke-width="1.5"/>
     <text x="82" y="290" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="15" fill="#E8E4DC">- TYPE CHECK</text>
     <text x="98" y="310" font-size="13" fill="#A39E96">astro check</text>
     <text x="82" y="340" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="15" fill="#E8E4DC">- UNIT TESTS</text>
     <text x="98" y="360" font-size="13" fill="#A39E96">bun test · search, URLs, builds</text>
     <text x="82" y="390" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="15" fill="#E8E4DC">- EXHAUSTIVE TESTS</text>
-    <text x="98" y="410" font-size="13" fill="#A39E96">quantity-one share and save cases</text>
+    <text x="98" y="410" font-size="13" fill="#A39E96">share and save round-trips across all parts</text>
     <text x="82" y="440" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="15" fill="#E8E4DC">- INTERLEAVING TESTS</text>
-    <text x="98" y="460" font-size="13" fill="#A39E96">simulated two-tab save sequences</text>
+    <text x="98" y="460" font-size="13" fill="#A39E96">two-tab save sequences</text>
     <text x="82" y="490" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="15" fill="#E8E4DC">- PROPERTY-BASED UI TESTS</text>
     <text x="98" y="510" font-size="13" fill="#A39E96">Bombadil clicks at random</text>
     <text x="82" y="540" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="15" fill="#E8E4DC">- RESPONSIVE TESTS</text>
@@ -35,7 +36,7 @@
 <text x="556" y="447" font-size="20" fill="#E8E4DC">Expected · both match the RTX 4070 SUPER.</text>
 <text x="556" y="493" font-size="20" fill="#E8E4DC">Observed · both passed and found the GPU in Chromium.</text>
 <text x="556" y="546" font-size="20" fill="#8FA3B8" font-weight="bold">Catalogue suite · 4 passed, 0 failed</text>
-<text x="556" y="594" font-size="16" fill="#B9B2A6">Simulated two-tab case · a stale save can overwrite a newer build.</text>
+<text x="556" y="594" font-size="16" fill="#B9B2A6">Known finding · one two-tab test confirms a possible lost update.</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">29 / 47</text>

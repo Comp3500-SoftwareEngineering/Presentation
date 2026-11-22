@@ -4,44 +4,49 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">05  Process · CI/CD today</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">how we check and deploy website changes</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">A push to main can start both workflows</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">each push to main deploys automatically</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">tests do not block a deploy yet</text>
   </g>
-  <g id="diagram" data-pptx-bounds="64 180 1152 475">
-    <text x="72" y="216" font-size="24" fill="#8FA3B8" text-anchor="start">GitHub Actions</text>
-    <rect x="72" y="239" width="220" height="73" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="182.0" y="282.5" font-size="20" fill="#E8E4DC" text-anchor="middle">PR or push to main</text>
-    <rect x="316" y="239" width="166" height="73" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="399.0" y="282.5" font-size="20" fill="#E8E4DC" text-anchor="middle">Install</text>
-    <rect x="506" y="239" width="166" height="73" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="589.0" y="282.5" font-size="20" fill="#E8E4DC" text-anchor="middle">Type check</text>
-    <rect x="696" y="239" width="166" height="73" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="779.0" y="282.5" font-size="20" fill="#E8E4DC" text-anchor="middle">Tests</text>
-    <rect x="886" y="239" width="166" height="73" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="969.0" y="282.5" font-size="20" fill="#E8E4DC" text-anchor="middle">Build</text>
-    <path d="M 292 275 L 316 275" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 307.0 270.0 L 316 275 L 307.0 280.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 482 275 L 506 275" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 497.0 270.0 L 506 275 L 497.0 280.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 672 275 L 696 275" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 687.0 270.0 L 696 275 L 687.0 280.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 862 275 L 886 275" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 877.0 270.0 L 886 275 L 877.0 280.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="72" y="430" font-size="24" fill="#8FA3B8" text-anchor="start">Cloudflare Workers Builds</text>
-    <rect x="72" y="453" width="220" height="73" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="182.0" y="496.5" font-size="20" fill="#E8E4DC" text-anchor="middle">Push to main</text>
-    <rect x="316" y="453" width="216" height="73" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="424.0" y="496.5" font-size="20" fill="#E8E4DC" text-anchor="middle">Build static files</text>
-    <rect x="556" y="453" width="214" height="73" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="663.0" y="496.5" font-size="20" fill="#E8E4DC" text-anchor="middle">Deploy on success</text>
-    <rect x="794" y="453" width="410" height="73" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="999.0" y="496.5" font-size="20" fill="#E8E4DC" text-anchor="middle">website.ummit.workers.dev</text>
-    <path d="M 292 489 L 316 489" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 307.0 484.0 L 316 489 L 307.0 494.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 532 489 L 556 489" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 547.0 484.0 L 556 489 L 547.0 494.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 770 489 L 794 489" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 785.0 484.0 L 794 489 L 785.0 494.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+  <g id="lead" data-pptx-bounds="64 168 1152 64">
+    <text x="64" y="210" font-size="24" fill="#E8E4DC">Cloudflare builds and deploys every commit on main. Nobody uploads files by hand.</text>
+  </g>
+  <g id="node-push" data-pptx-bounds="64 296 230 128">
+    <path d="M 64.3 299.1 L 295.0 299.5 L 294.9 418.8 L 63.3 420.6 Z" stroke-linejoin="round" fill="none" stroke="#E8E4DC" stroke-width="1.5"/>
+    <text x="84" y="332" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">01</text>
+    <text x="84" y="368" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" font-weight="bold" fill="#E8E4DC">git push</text>
+    <text x="84" y="398" font-size="14" fill="#A39E96">merge PR into main</text>
+  </g>
+  <g id="p16-arrow-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="309 346 50 28" fill="#8FA3B8" stroke="none">
+<path d="M 309 353 L 345 353 L 345 346 L 359 360 L 345 374 L 345 367 L 309 367 Z"/>
+</g>
+  <g id="node-builds" data-pptx-bounds="372 296 230 128">
+    <path d="M 371.8 300.3 L 601.2 300.3 L 603.0 419.1 L 372.9 421.2 Z" stroke-linejoin="round" fill="none" stroke="#E8E4DC" stroke-width="1.5"/>
+    <text x="392" y="332" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">02</text>
+    <text x="392" y="368" font-size="20" font-weight="bold" fill="#E8E4DC">Workers Builds</text>
+    <text x="392" y="398" font-size="14" fill="#A39E96">Cloudflare sees the commit</text>
+  </g>
+  <g id="p16-arrow-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="617 346 50 28" fill="#8FA3B8" stroke="none">
+<path d="M 617 353 L 653 353 L 653 346 L 667 360 L 653 374 L 653 367 L 617 367 Z"/>
+</g>
+  <g id="node-build" data-pptx-bounds="680 296 230 128">
+    <path d="M 680.6 300.7 L 910.0 300.9 L 910.5 419.5 L 680.6 420.0 Z" stroke-linejoin="round" fill="none" stroke="#E8E4DC" stroke-width="1.5"/>
+    <text x="700" y="332" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">03</text>
+    <text x="700" y="368" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" font-weight="bold" fill="#E8E4DC">bun run build</text>
+    <text x="700" y="398" font-size="14" fill="#A39E96">astro build → dist/</text>
+  </g>
+  <g id="p16-arrow-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="925 346 50 28" fill="#8FA3B8" stroke="none">
+<path d="M 925 353 L 961 353 L 961 346 L 975 360 L 961 374 L 961 367 L 925 367 Z"/>
+</g>
+  <g id="node-live" data-pptx-bounds="986 296 230 128">
+    <path d="M 988.7 300.3 L 1216.9 298.9 L 1216.5 419.1 L 986.8 420.1 Z" stroke-linejoin="round" fill="#8FA3B8" fill-opacity="0.08" stroke="#8FA3B8" stroke-width="2"/>
+    <text x="1008" y="332" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">04</text>
+    <text x="1008" y="368" font-size="20" font-weight="bold" fill="#E8E4DC">Live</text>
+    <text x="1008" y="398" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="13" fill="#B9B2A6">ummit.workers.dev</text>
+  </g>
+  <g id="fact-line" data-pptx-bounds="64 476 1152 100">
+    <path d="M 64 480 Q 631.2 478.7 1216 480" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
+    <text x="64" y="540" font-size="42" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">49</text>
+    <text x="140" y="540" font-size="20" fill="#E8E4DC">commits on main (30 Oct to 22 Nov). First release v0.1.0 on 20 Nov.</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">39 / 47</text>

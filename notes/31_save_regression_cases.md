@@ -1,1 +1,1 @@
-[Speaker E] The save test exercises two cases without Web Locks. A fresh build saves. If the test can see a newer stored build, it checks that the older draft can’t overwrite it.
+[Speaker E] Our save fix gives us two scenarios in one test. Without Web Locks, a fresh build must save. If another tab has saved a newer build, the test checks that the old draft is refused.

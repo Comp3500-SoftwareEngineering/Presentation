@@ -1,1 +1,1 @@
-[Speaker E] We reproduce the bug and write down what we expect to happen. Once we fix it, we rerun the test and keep it in the suite.
+[Speaker E] We start by reproducing a bug. Then we write a test for what should happen and check that it fails. After the fix, we rerun it and keep it in the suite.

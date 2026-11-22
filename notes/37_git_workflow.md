@@ -1,1 +1,1 @@
-[Speaker F] We shipped the Builder through website PR #4. It shows the path from a feature branch and commit through rebase, push, review and merge into main.
+[Speaker F] We branch, rebase and resolve conflicts on the branch, then open a pull request. We can attach the test result during review so reviewers can see what behaviour the change protects.

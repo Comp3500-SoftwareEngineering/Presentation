@@ -1,1 +1,1 @@
-[Speaker E] In our two-tab simulation, Tab B reads an old copy and overwrites Tab A’s newer save. The test reproduces that lost update under the simulated conditions.
+[Speaker E] What if Tab B still sees an old copy? We simulated that delay, and Tab B overwrote Tab A’s save. The test passes by reproducing the bug, which is a known finding.

@@ -1,1 +1,1 @@
-[Speaker E] In its browser run, Bombadil reads the page, picks an action and waits for the page to settle. Then it checks the properties and saves a trace.
+[Speaker E] Bombadil runs one loop. It reads the page state, picks a random action from what is actually on screen, does it and waits for the page to settle, checks every rule against the new state, and saves the state and a screenshot to a trace file. Then it repeats until the time limit or a violation. It acts about twenty-five times a second, far faster than a person.

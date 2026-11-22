@@ -1,1 +1,1 @@
-[Speaker C] Cloudflare Workers hosts the storefront. Shoppers can browse, search, filter and build a PC. We plan to add ordering, stock, payments and delivery.
+[Speaker C] At the highest level, the shopper deals with one system, the storefront. It offers the catalogue, search, product details and the PC builder.

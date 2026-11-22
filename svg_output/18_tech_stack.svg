@@ -5,7 +5,7 @@
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">03  Implementation · Stack</text>
     <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">our tech stack</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">static pages served without an application server</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">all static, no server to run</text>
   </g>
   <g id="tool-list" data-pptx-bounds="64 168 540 456">
     <path d="M 64 176 Q 336.8 176.0 600 176" fill="none" stroke-linecap="round" stroke="#E8E4DC" stroke-width="1"/>
@@ -16,7 +16,7 @@
     <text x="260" y="302" font-size="20" fill="#E8E4DC">utility classes and design tokens</text>
     <path d="M 64 336 Q 332.8 337.3 600 336" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
     <text x="64" y="382" font-size="24" font-weight="bold" fill="#E8E4DC">Bun</text>
-    <text x="260" y="382" font-size="20" fill="#E8E4DC">installs, tests and builds</text>
+    <text x="260" y="382" font-size="20" fill="#E8E4DC">installs, tests and builds fast</text>
     <path d="M 64 416 Q 325.6 414.6 600 416" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
     <text x="64" y="462" font-size="24" font-weight="bold" fill="#8FA3B8">Cloudflare</text>
     <text x="260" y="462" font-size="20" fill="#E8E4DC">serves the site worldwide</text>

@@ -1,1 +1,1 @@
-[Speaker E] When a property fails, Bombadil records the rule and the page state. We can inspect the trace or replay it. The result can differ if the page behaves differently.
+[Speaker E] When a rule breaks, Bombadil prints the name of the property, the rule and the page state at that moment. Every run is saved as a trace file. The inspect command replays it step by step with screenshots, and the reproduce option replays the same actions to confirm a bug. A replay can differ if the page behaves differently. If there is time, open the inspect view.

@@ -1,1 +1,1 @@
-[Speaker F] We started with the catalogue, updated the interface and added the PC Builder. We released v0.1.0 and added GitHub Actions. Cloudflare Workers Builds handles deployment.
+[Speaker F] Our git history shows how the site changed. On the thirtieth of October we added the static storefront and a dark theme. On the third of November we removed the dark theme. On the eighth we replaced daisyUI with plain utility classes. On the twentieth the custom PC builder was merged as pull request four, and the same day we released version zero point one point zero.

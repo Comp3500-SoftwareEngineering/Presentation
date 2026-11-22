@@ -8,35 +8,35 @@
     <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">two ways to show filtered parts</text>
   </g>
   <g id="diagram" data-pptx-bounds="64 180 1152 475">
-    <text x="142" y="220" font-size="24" fill="#E8E4DC" text-anchor="middle">Shopper</text>
-    <path d="M 142 236 L 142 621" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6"/>
-    <text x="385" y="220" font-size="24" fill="#E8E4DC" text-anchor="middle">Builder Picker</text>
-    <path d="M 385 236 L 385 621" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6"/>
-    <text x="678" y="220" font-size="24" fill="#E8E4DC" text-anchor="middle">part-filter</text>
-    <path d="M 678 236 L 678 621" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6"/>
-    <text x="1070" y="220" font-size="24" fill="#E8E4DC" text-anchor="middle">build-match</text>
-    <path d="M 1070 236 L 1070 621" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6"/>
-    <path d="M 142 266 L 385 266" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="142" y="220" font-size="24" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC" text-anchor="middle">Shopper</text>
+    <path d="M 142 236 Q 141.7 428.5 142 621" fill="none" stroke="#4A4642" stroke-width="1.5" stroke-dasharray="6 6" stroke-linecap="round"/>
+    <text x="385" y="220" font-size="24" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC" text-anchor="middle">Builder Picker</text>
+    <path d="M 385 236 Q 385 428.5 385 621" fill="none" stroke="#4A4642" stroke-width="1.5" stroke-dasharray="6 6" stroke-linecap="round"/>
+    <text x="678" y="220" font-size="24" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC" text-anchor="middle">part-filter</text>
+    <path d="M 678 236 Q 677.8 428.5 678 621" fill="none" stroke="#4A4642" stroke-width="1.5" stroke-dasharray="6 6" stroke-linecap="round"/>
+    <text x="1070" y="220" font-size="24" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC" text-anchor="middle">build-match</text>
+    <path d="M 1070 236 Q 1069.9 428.5 1070 621" fill="none" stroke="#4A4642" stroke-width="1.5" stroke-dasharray="6 6" stroke-linecap="round"/>
+    <path d="M 142 266 Q 263.5 265.8 385 266" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-linecap="round"/>
     <path d="M 376.0 261.0 L 385 266 L 376.0 271.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
     <text x="263.5" y="256" font-size="17" fill="#E8E4DC" text-anchor="middle">Change filter</text>
-    <path d="M 385 313 L 678 313" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 385 313 Q 531.5 313.3 678 313" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-linecap="round"/>
     <path d="M 669.0 308.0 L 678 313 L 669.0 318.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
     <text x="531.5" y="303" font-size="17" fill="#E8E4DC" text-anchor="middle">filterParts(parts, filter)</text>
-    <path d="M 678 352 L 385 352" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <path d="M 678 352 Q 531.5 351.5 385 352" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6" stroke-linecap="round"/>
     <path d="M 394.0 357.0 L 385 352 L 394.0 347.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
     <text x="531.5" y="342" font-size="17" fill="#E8E4DC" text-anchor="middle">Filtered parts</text>
-    <rect x="362" y="368" width="828" height="191" rx="8" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 362.3 368.4 L 1190.5 367.6 L 1189.8 559.3 L 361.7 558.6 Z" stroke-linejoin="round" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
     <text x="377" y="387" font-size="16" fill="#D9A3A3" text-anchor="start">Compatible only</text>
-    <path d="M 385 425 L 1070 425" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 385 425 Q 727.5 425.3 1070 425" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-linecap="round"/>
     <path d="M 1061.0 420.0 L 1070 425 L 1061.0 430.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
     <text x="863" y="412" font-size="16" fill="#E8E4DC" text-anchor="middle">filterOptions(activeSlot, build, filtered)</text>
-    <path d="M 1070 454 L 385 454" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <path d="M 1070 454 Q 727.5 453 385 454" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6" stroke-linecap="round"/>
     <path d="M 394.0 459.0 L 385 454 L 394.0 449.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
     <text x="870" y="446" font-size="16" fill="#E8E4DC" text-anchor="middle">Compatible parts</text>
-    <path d="M 362 472 L 1190 472" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <path d="M 362 472 Q 776 471.6 1190 472" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6" stroke-linecap="round"/>
     <text x="377" y="492" font-size="16" fill="#D9A3A3" text-anchor="start">Show all parts</text>
     <text x="702" y="532" font-size="17" fill="#E8E4DC" text-anchor="start">Keep filtered parts. Mark those that fit.</text>
-    <path d="M 385 607 L 142 607" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 385 607 Q 263.5 606.7 142 607" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-linecap="round"/>
     <path d="M 151.0 612.0 L 142 607 L 151.0 602.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
     <text x="276" y="594" font-size="16" fill="#E8E4DC" text-anchor="middle">Display updated results</text>
     <text x="702" y="614" font-size="19" fill="#8FA3B8" text-anchor="start">Update the list and result count</text>

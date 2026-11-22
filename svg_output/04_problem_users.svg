@@ -4,27 +4,27 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">01  Requirements</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">shoppers need specs they can compare</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">PC builders need specs they can compare fast</text>
     <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">model names appear in different formats</text>
   </g>
   <g id="users" data-pptx-bounds="64 164 1152 64">
     <text x="64" y="204" font-size="24" fill="#E8E4DC"><tspan font-weight="bold" fill="#8FA3B8">Users: </tspan>first-time builders, upgraders, HK shoppers using English or Chinese</text>
   </g>
   <g id="pain" data-pptx-bounds="64 260 540 290">
-    <text x="64" y="284" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">What makes comparison hard</text>
+    <text x="64" y="284" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">The pain</text>
     <path d="M 64 300 Q 328.0 298.9 600 300" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
     <text x="64" y="364" font-size="42" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">RTX4070 / RTX 4070</text>
     <text x="64" y="420" font-size="20" fill="#E8E4DC">Specs are scattered across shops<tspan x="64" dy="30">Model names use different spacing</tspan><tspan x="64" dy="30">Comparing two GPUs takes many tabs</tspan></text>
   </g>
   <g id="answer" data-pptx-bounds="676 260 540 290">
-    <text x="676" y="284" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">What the site does</text>
+    <text x="676" y="284" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">Our answer</text>
     <path d="M 676 300 Q 949.2 300.6 1216 300" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="2"/>
     <text x="676" y="364" font-size="42" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">One catalogue</text>
     <text x="676" y="420" font-size="20" fill="#E8E4DC">32 parts in 8 categories, one spec format<tspan x="676" dy="30">Search handles spacing and character width</tspan><tspan x="676" dy="30">Works on desktop and phone</tspan></text>
   </g>
   <g id="logistics-link" data-pptx-bounds="64 560 1152 84">
     <path d="M 64 566 Q 640 564.6 1216 566" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
-    <text x="64" y="604" font-size="20" fill="#E8E4DC">Live scope: catalogue, product pages and PC Builder.<tspan x="64" dy="30">Planned: ordering, stock, payments and delivery.</tspan></text>
+    <text x="64" y="604" font-size="20" fill="#E8E4DC">The storefront is the customer-facing entry point of the logistics flow.<tspan x="64" dy="30">A shopper browses and orders, then stock, dispatch and delivery tracking follow.</tspan></text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">04 / 47</text>
