@@ -58,6 +58,7 @@
 - site_product: images/site_product.png | source=user | crop=adaptive
 - site_filter: images/site_filter.png | source=user | crop=adaptive
 - site_mobile: images/site_mobile.png | source=user | crop=adaptive
+- site_builder_warning: images/site_builder_warning.png | source=web | crop=no-crop
 - proto_a: images/proto_A.png | source=user | crop=adaptive
 - proto_b: images/proto_B.png | source=user | crop=adaptive
 - proto_c: images/proto_C.png | source=user | crop=adaptive

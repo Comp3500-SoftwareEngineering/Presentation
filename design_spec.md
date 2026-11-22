@@ -118,6 +118,7 @@
 | site_product.png | 1440x900 | 1.60 | Product detail evidence | Screenshot | Offset frame in a screenshot set | adaptive | user | Existing | RTX 4070 SUPER detail page | no-overlay | evidence |
 | site_filter.png | 1440x900 | 1.60 | Category filter evidence | Screenshot | Small frame beside sequence diagram | adaptive | user | Existing | Graphics cards filtered list | no-overlay | evidence |
 | site_mobile.png | 390x844 | 0.46 | Mobile layout evidence | Screenshot | Tall phone strip bleeding off the bottom edge | adaptive | user | Existing | Home page at 390 px | no-overlay | evidence |
+| site_builder_warning.png | 1070x138 | 7.75 | Socket warning evidence | Screenshot | Focused warning strip | no-crop | web | Sourced | Local Chromium capture of builder with AM5 CPU and LGA1700 board | no-overlay | evidence |
 | proto_A.png | 1440x900 | 1.60 | Prototype A Catalogue | Screenshot | Three offset prototype frames on one baseline | adaptive | user | Existing | Prototype A blue catalogue | no-overlay | evidence |
 | proto_B.png | 1440x900 | 1.60 | Prototype B Workbench | Screenshot | Three offset prototype frames on one baseline | adaptive | user | Existing | Prototype B yellow workbench | no-overlay | evidence |
 | proto_C.png | 1440x900 | 1.60 | Prototype C System map | Screenshot | Three offset prototype frames on one baseline | adaptive | user | Existing | Prototype C red system map | no-overlay | evidence |

@@ -13,7 +13,7 @@
     <text x="260" y="222" font-size="20" fill="#E8E4DC">builds every page to static HTML</text>
     <path d="M 64 256 Q 339.2 257.9 600 256" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
     <text x="64" y="302" font-size="24" font-weight="bold" fill="#E8E4DC">UnoCSS</text>
-    <text x="260" y="302" font-size="20" fill="#E8E4DC">utility classes, only CSS we use</text>
+    <text x="260" y="302" font-size="20" fill="#E8E4DC">utility classes and design tokens</text>
     <path d="M 64 336 Q 332.8 337.3 600 336" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
     <text x="64" y="382" font-size="24" font-weight="bold" fill="#E8E4DC">Bun</text>
     <text x="260" y="382" font-size="20" fill="#E8E4DC">installs, tests and builds fast</text>
@@ -21,7 +21,7 @@
     <text x="64" y="462" font-size="24" font-weight="bold" fill="#8FA3B8">Cloudflare</text>
     <text x="260" y="462" font-size="20" fill="#E8E4DC">serves the site worldwide</text>
     <path d="M 64 496 Q 329.6 497.6 600 496" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
-    <text x="64" y="548" font-size="14" fill="#A39E96">All code is TypeScript. No server to run or pay for yet.</text>
+    <text x="64" y="548" font-size="14" fill="#A39E96">Browser code checks compatibility and saves builds locally.</text>
   </g>
   <g id="code-scripts" data-pptx-bounds="636 168 584 456">
     <rect x="640" y="176" width="576" height="440" fill="#2B2926"/>
@@ -31,7 +31,7 @@
     <text x="664" y="248" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC"><tspan x="664" dy="0">"scripts": {</tspan><tspan x="664" dy="28">  "dev":   <tspan fill="#8FA3B8">"astro dev"</tspan>,</tspan><tspan x="664" dy="28">  "check": <tspan fill="#8FA3B8">"astro check"</tspan>,</tspan><tspan x="664" dy="28">  "test":  <tspan fill="#8FA3B8">"bun test"</tspan>,</tspan><tspan x="664" dy="28" font-weight="bold">  "build": <tspan fill="#8FA3B8">"astro build"</tspan>,</tspan><tspan x="664" dy="28">  "preview": <tspan fill="#8FA3B8">"astro preview"</tspan></tspan><tspan x="664" dy="28">}</tspan></text>
     <path d="M 664 472 Q 920.0 471.2 1192 472" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
     <text x="664" y="508" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC">$ bun run build</text>
-    <text x="664" y="540" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" fill="#A39E96">→ dist/  (32 product pages + home + catalogue)</text>
+    <text x="664" y="540" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" fill="#A39E96">→ dist/  (home, catalogue, product pages, /build/)</text>
     <text x="664" y="596" font-size="14" fill="#A39E96">bun run build creates the whole static site</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">

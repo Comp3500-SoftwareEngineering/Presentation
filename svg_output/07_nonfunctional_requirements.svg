@@ -4,8 +4,8 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">01  Requirements · Non-functional</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">quality goals we can measure</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">every goal has a check</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">quality goals and how we check them</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">build output, layouts, keyboard use and types</text>
   </g>
   <g id="grid-rules" data-pptx-role="decoration" data-pptx-bounds="64 168 1152 470">
     <path d="M 64 172 Q 643.2 172.0 1216 172" fill="none" stroke-linecap="round" stroke="#E8E4DC" stroke-width="1"/>
@@ -14,27 +14,27 @@
   </g>
   <g id="nfr-performance" data-pptx-bounds="64 184 560 208">
     <text x="64" y="216" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">NFR1 · Performance</text>
-    <text x="64" y="262" font-size="24" font-weight="bold" fill="#E8E4DC">Pages load fast anywhere</text>
-    <text x="64" y="300" font-size="20" fill="#E8E4DC">Pre-built static HTML served from a CDN<tspan x="64" dy="30">No server work per request</tspan></text>
-    <text x="64" y="372" font-size="14" fill="#B9B2A6">Check: astro build output is plain HTML</text>
+    <text x="64" y="262" font-size="24" font-weight="bold" fill="#E8E4DC">Reduce page delivery overhead</text>
+    <text x="64" y="300" font-size="20" fill="#E8E4DC">Pre-built static HTML served from a CDN<tspan x="64" dy="30">Pages are rendered at build time</tspan></text>
+    <text x="64" y="372" font-size="14" fill="#B9B2A6">Build check · static HTML is generated</text>
   </g>
   <g id="nfr-usability" data-pptx-bounds="664 184 552 208">
     <text x="664" y="216" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">NFR2 · Usability</text>
-    <text x="664" y="262" font-size="24" font-weight="bold" fill="#E8E4DC">Fits every screen</text>
-    <text x="664" y="300" font-size="20" fill="#E8E4DC">1, 2 or 4 grid columns by width<tspan x="664" dy="30">Touch targets at least 44 px</tspan></text>
-    <text x="664" y="372" font-size="14" fill="#B9B2A6">Check: browser test at 320, 390, 768, 1440 px</text>
+    <text x="664" y="262" font-size="24" font-weight="bold" fill="#E8E4DC">Support phone and desktop layouts</text>
+    <text x="664" y="300" font-size="20" fill="#E8E4DC">1, 2 or 4 grid columns by width<tspan x="664" dy="30">Mobile product actions at least 44 px</tspan></text>
+    <text x="664" y="372" font-size="14" fill="#B9B2A6">Browser checks · 320, 390, 768 and 1440 px</text>
   </g>
   <g id="nfr-accessibility" data-pptx-bounds="64 416 560 208">
     <text x="64" y="448" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">NFR3 · Accessibility</text>
-    <text x="64" y="494" font-size="24" font-weight="bold" fill="#E8E4DC">Usable without a mouse</text>
-    <text x="64" y="532" font-size="20" fill="#E8E4DC">Skip link, alt text on product images<tspan x="64" dy="30">Keyboard navigation everywhere</tspan></text>
-    <text x="64" y="604" font-size="14" fill="#B9B2A6">Check: manual keyboard walkthrough</text>
+    <text x="64" y="494" font-size="24" font-weight="bold" fill="#E8E4DC">Support keyboard use</text>
+    <text x="64" y="532" font-size="20" fill="#E8E4DC">Skip link, alt text on product images<tspan x="64" dy="30">Keyboard access to the category menu</tspan></text>
+    <text x="64" y="604" font-size="14" fill="#B9B2A6">Browser check · Escape closes the category menu</text>
   </g>
   <g id="nfr-maintainability" data-pptx-bounds="664 416 552 208">
     <text x="664" y="448" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">NFR4 · Maintainability</text>
     <text x="664" y="494" font-size="24" font-weight="bold" fill="#E8E4DC">One place to change data</text>
     <text x="664" y="532" font-size="20" fill="#E8E4DC">All products in one typed file<tspan x="664" dy="30">Small reusable components</tspan></text>
-    <text x="664" y="604" font-size="14" fill="#B9B2A6">Check: astro check (TypeScript) passes</text>
+    <text x="664" y="604" font-size="14" fill="#B9B2A6">Type check · astro check</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">07 / 38</text>

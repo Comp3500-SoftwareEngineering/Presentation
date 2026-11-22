@@ -29,7 +29,7 @@
     <path d="M 676 200 Q 942.0 201.1 1216 200" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
     <text x="676" y="256" font-size="42" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">04</text>
     <text x="762" y="246" font-size="24" font-weight="bold" fill="#E8E4DC">Testing</text>
-    <text x="762" y="276" font-size="14" fill="#A39E96">Where our tests run</text>
+    <text x="762" y="276" font-size="14" fill="#A39E96">Checks and regression cases</text>
   </g>
   <g id="stop-05" data-pptx-bounds="676 316 540 104">
     <path d="M 676 320 Q 941.2 318.2 1216 320" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>

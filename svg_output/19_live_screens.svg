@@ -4,8 +4,8 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">03  Implementation · What we built</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">four screens are live now</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">our backup if the demo Wi-Fi fails</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">storefront and builder demo backup</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">browse, compare and check a build</text>
   </g>
   <g id="screen-home" data-pptx-bounds="64 168 520 400">
     <image href="../images/site_home.png" x="64" y="176" width="512" height="320" preserveAspectRatio="xMidYMid slice"/>
@@ -29,9 +29,9 @@
     <path d="M 1024.7 175.6 L 1215.8 174.8 L 1216.1 592.8 L 1024.6 590.8 Z" stroke-linejoin="round" fill="none" stroke="#4A4642" stroke-width="1"/>
     <text x="1024" y="620" font-size="20" font-weight="bold" fill="#E8E4DC">Mobile <tspan font-weight="normal" font-size="14" fill="#A39E96">(US5)</tspan></text>
   </g>
-  <g id="backup-note" data-pptx-bounds="64 580 520 60">
-    <text x="64" y="600" fill="#B9B2A6" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">Demo backup</text>
-    <text x="64" y="624" font-size="14" fill="#A39E96">If the Wi-Fi fails, we present from these screenshots.</text>
+  <g id="backup-note" data-pptx-bounds="64 569 520 88">
+    <text x="64" y="583" fill="#B9B2A6" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">Builder warning · local verification of US6</text>
+    <image href="../images/site_builder_warning.png" x="64" y="589" width="512" height="66" preserveAspectRatio="xMidYMid meet"/>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">19 / 38</text>

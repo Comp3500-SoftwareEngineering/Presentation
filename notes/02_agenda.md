@@ -1,1 +1,1 @@
-[Speaker A] Our talk follows the lifecycle from the course. We start with requirements, then design, then implementation with a short live demo. After that we cover testing and our team process, and we finish with how the system will evolve.
+[Speaker A] We will go through the five course activities, show the live site, and explain our review and deployment process.

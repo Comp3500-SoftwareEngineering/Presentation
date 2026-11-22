@@ -5,7 +5,7 @@
     <rect x="64" y="208" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="220" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">03  Implementation · Live</text>
   </g>
-  <g id="demo-title" data-pptx-bounds="64 270 1100 182">
+  <g id="demo-title" data-pptx-bounds="64 270 1152 182">
     <text x="64" y="400" font-size="132" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">now, the demo.</text>
   </g>
   <g id="demo-url" data-pptx-bounds="64 456 700 64">

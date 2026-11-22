@@ -1,12 +1,12 @@
 # 01_cover
 
-[Speaker A · 0:00] Good morning. We are Group 56, and our project is a PC parts storefront. It is already live at website dot ummit dot workers dot dev. In the next ten minutes we will go through how we built it, one software engineering activity at a time.
+[Speaker A · 0:00] Good morning. We are Group 56. Here is how we designed, built and tested our PC parts storefront.
 
 ---
 
 # 02_agenda
 
-[Speaker A] Our talk follows the lifecycle from the course. We start with requirements, then design, then implementation with a short live demo. After that we cover testing and our team process, and we finish with how the system will evolve.
+[Speaker A] We will go through the five course activities, show the live site, and explain our review and deployment process.
 
 ---
 
@@ -18,13 +18,13 @@
 
 # 04_problem_users
 
-[Speaker B · 0:30] First, the problem. Our users are first-time PC builders, people upgrading one part, and Hong Kong shoppers who search in English or Chinese. Today the specs are scattered across shops, and the same part is spelled in many ways, like RTX4070 with or without a space. Our answer is one catalogue with thirty-two parts in eight categories, one spec format, and a search that ignores spelling and spacing.
+[Speaker B · 0:30] Our users are first-time PC builders, people upgrading a part, and Hong Kong shoppers. Product specs are scattered across shops, and model names vary in spacing and character width. We brought thirty-two parts in eight categories into one catalogue. Search also supports selected Traditional Chinese brand keywords.
 
 ---
 
 # 05_functional_requirements
 
-[Speaker B] We wrote our functional requirements as user stories, using the template you see at the top. There are five. Shoppers see new arrivals first. Builders can filter by category. Search accepts any spelling or Chinese. Every product has its own detail page. And the store fits a phone screen. Every feature we built comes from one of these stories.
+[Speaker B] We translated the catalogue problem into user stories, then compared three prototypes against the browsing needs. The builder adds one more story. A builder needs a warning when parts do not fit. Our acceptance check keeps an AM5 CPU and an LGA1700 board selected and shows the socket mismatch.
 
 ---
 
@@ -36,7 +36,7 @@
 
 # 07_nonfunctional_requirements
 
-[Speaker B] We also set four quality goals, and each one has a check. Performance: pages are pre-built static HTML on a CDN. Usability: the grid changes between one, two and four columns, and touch targets are at least forty-four pixels, which our browser test checks. Accessibility: skip link, alt text and keyboard navigation. Maintainability: all products live in one typed file, and the TypeScript check must pass.
+[Speaker B] We used static pages to reduce work at request time. The responsive tests cover four widths and check that mobile product actions are at least forty-four pixels tall. A browser test also checks that Escape closes the category menu and restores focus. Type checking helps us maintain the shared product data.
 
 ---
 
@@ -60,7 +60,7 @@
 
 # 11_architecture
 
-[Speaker C · 2:00] Now the design. We reused the five-zone layout from our Assignment 1 architecture, but cut it down to what a store really needs. The browser talks to Cloudflare, which gives us DNS, CDN, a firewall and Workers to serve the site. Those parts are built. The API with a database, and external services like a payment gateway and a courier, are dashed because they are still planned. At the bottom, GitHub, automatic deploys and tests are already running.
+[Speaker C · 2:00] We adapted the five-zone layout from Assignment 1. Browsers load the static storefront from Cloudflare. The API, database, payments and delivery integrations are planned. Tests are reviewed before merging. Cloudflare automatically builds and deploys from main.
 
 ---
 
@@ -72,13 +72,13 @@
 
 # 13_component_structure
 
-[Speaker C] The site is built from six components. BaseLayout wraps every page and holds the header, the category navigation, the product grid and the footer. PartIcon sits inside the grid and shows an icon when a product has no photo. On the right is our home page code: the same ProductGrid component, given the latest products. The catalogue page reuses it with different data.
+[Speaker C] The shared layout provides the header and footer. The home page supplies the category navigation and product grid, and the catalogue reuses the grid. The builder uses the same layout, separate compatibility rules and local browser storage.
 
 ---
 
 # 14_data_model
 
-[Speaker D · 3:30] All the data comes from one typed list. This is the Product interface. Each product belongs to one of eight categories, and there are thirty-two products. Optional fields like image and latest let us mark new arrivals. Because it is TypeScript, a missing field fails before the build. The product name also becomes the URL, so every product gets its own page automatically.
+[Speaker D · 3:30] Each product belongs to one of eight categories, with thirty-two products overall. The typed list includes optional compatibility facts such as the socket and wattage. The builder uses those facts to compare parts. Each product name also generates the slug for its detail page.
 
 ---
 
@@ -102,19 +102,19 @@
 
 # 18_tech_stack
 
-[Speaker D · 4:30] Our stack has four tools. Astro builds every page to static HTML. UnoCSS gives us utility classes and ships only the CSS we use. Bun installs, tests and builds quickly. Cloudflare serves the site worldwide. One command, bun run build, produces the whole static site.
+[Speaker D · 4:30] Astro builds the home, catalogue, product details and builder as static pages. UnoCSS styles the site, Bun runs the tools and Cloudflare serves the output. On the builder page, browser code runs the compatibility rules and saves builds locally.
 
 ---
 
 # 19_live_screens
 
-[Speaker D] These four screens are live today: the home page, the catalogue with filter and search, the product detail page, and the mobile layout. Each one maps to a user story. If the Wi-Fi fails, we will present from these screenshots.
+[Speaker D] These screenshots are the offline backup. The builder image shows the socket warning we reproduced in Chromium with the website snapshot.
 
 ---
 
 # 20_demo
 
-[Speaker E · 5:00] Let us show it live. Open website dot ummit dot workers dot dev. One, the home page shows new arrivals. Two, click Graphics cards to filter. Three, type 4070 in full-width characters and show it still finds the RTX 4070 SUPER. Four, open the product page. Five, open the PC builder, pick a CPU and a board, and show the compatibility warning. Six, narrow the window to phone width. If the network fails, go back one slide and use the screenshots. Keep this to two minutes.
+[Speaker E · 5:00] Show new arrivals, filter to Graphics cards and search for full-width 4070. In the builder, choose the Ryzen 7 7800X3D. Under Motherboards, choose Show all parts and select MAG B760 TOMAHAWK WIFI to show the warning. Use the backup screenshots if offline. Keep this to ninety seconds.
 
 ---
 
@@ -126,7 +126,7 @@
 
 # 22_testing
 
-[Speaker E · 7:00] This map shows where our tests run. Almost everything happens before a merge. astro check catches wrong data types. Thirty-eight unit tests cover search, product URLs and the builder. Two tests are exhaustive: one tries every share link over the whole catalogue, and one tries every order of actions across two browser tabs. Bombadil clicks around the site at random and checks the page after every step, and a browser test checks four screen widths. People review last, and they mostly read the proof. After the merge, Cloudflare builds and deploys, and we tagged our first release, v0.1.0. Monitoring after release is not done yet.
+[Speaker E · 6:30] The website snapshot passed thirty-eight Bun tests. For US3, both model variants matched in the unit test and returned the RTX 4070 SUPER in Chromium. We also keep tests for bugs we have already found.
 
 ---
 
@@ -168,25 +168,25 @@
 
 # 29_section_process
 
-[Speaker F] How we work together.
+[Speaker F · 7:45] Here is how we review changes and deploy them.
 
 ---
 
 # 30_git_workflow
 
-[Speaker F · 7:30] Every change goes through a pull request. We branch, commit, then pull with rebase before we push. That rule stops unexpected merge conflicts on main. When we fix a bug, we add a test for it rather than a comment, so the same bug cannot come back quietly. A real example is pull request four, the custom PC builder: sixteen files and about sixteen hundred new lines, now merged. Its description lists the proof that it works: thirty-three tests, the type check and the build all passed.
+[Speaker F] We branch, rebase and resolve conflicts on the branch, then open a pull request. We can attach the test result during review so reviewers can see what behaviour the change protects.
 
 ---
 
 # 31_cicd_today
 
-[Speaker F] Deployment is already automatic. When a commit lands on main, Cloudflare Workers Builds picks it up, runs the build and puts the new version live. We have forty-eight commits on main, and we tagged our first release, v0.1.0, on the twentieth of November. Tests still do not block a deploy, and our next steps fix that.
+[Speaker F] Cloudflare builds the static site when changes land on main. The first release documented in the repository is version zero point one point zero. Tests are still separate from deployment.
 
 ---
 
 # 32_section_evolution
 
-[Speaker F] What comes next.
+[Speaker F · 8:40] Our first release also fixed a page navigation stall. Here is what we want to improve next.
 
 ---
 
@@ -198,19 +198,19 @@
 
 # 34_proposed_ci
 
-[Speaker F · 8:30] These next three slides are proposals that are not in the repository yet. First, a GitHub Actions workflow. On every pull request it installs, type-checks, runs the tests and builds. If a test fails, the merge is blocked, so Workers Builds only deploys code that passed. We are fixing our checks first and automating them second, because automating a weak process only repeats its mistakes faster.
+[Speaker F] A proposed GitHub Actions workflow would install dependencies, type-check, run tests and build. We would require that check on main to block merging when it fails.
 
 ---
 
 # 35_proposed_docker
 
-[Speaker F] Second, a Dockerfile with two stages. Stage one uses Bun to build the site. Stage two copies only the built files into a small nginx image. Every member gets the same environment without installing anything, and it can run next to the planned API container.
+[Speaker F] The proposed Dockerfile builds with Bun and serves the static output with nginx. It gives the team a reproducible way to preview the site and could run alongside a future API container.
 
 ---
 
 # 36_issues_roadmap
 
-[Speaker F] Third, we will track the roadmap as GitHub issues, one per feature, on one board. To do: shopping cart, API and database, payment gateway, and the Dockerfile. Up next: the CI workflow. Done: catalogue and search, category filter, responsive layout, the custom PC builder, and thirty-eight tests.
+[Speaker F] We propose tracking work as GitHub issues. The CI gate comes first. The two-tab save finding gives us a concrete issue to investigate, alongside the Docker build and future store features.
 
 ---
 
@@ -222,4 +222,4 @@
 
 # 38_summary_qa
 
-[Speaker A · 9:30] To sum up, we have built the requirements, the design, a working store with thirty-two parts, a custom PC builder, and our first release. Thirty-eight tests, random UI testing and exhaustive checks back it up. Next come the CI gate, Docker, an issues board, and then the cart, API and payments. Thank you. We are happy to take your questions.
+[Speaker A · 9:30] We defined the requirements, compared designs and shipped a working storefront and builder. We verified the search and builder paths and documented a save limitation. Next we want a CI gate and a roadmap to track follow-up work. Thank you.

@@ -4,8 +4,8 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">02  Design · Components</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">pages are built from six components</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">one layout, reused by every page</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">how the home page fits together</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">shared layout and page content</text>
   </g>
   <g id="component-tree" data-pptx-bounds="64 168 540 456">
     <path d="M 64.3 177.0 L 325.2 175.3 L 324.6 228.5 L 63.9 228.5 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#8FA3B8" stroke-width="2"/>
@@ -19,11 +19,11 @@
     <path d="M 100 334 Q 115.2 334.5 140 334" fill="none" stroke-linecap="round" stroke="#E8E4DC" stroke-width="1.5"/>
     <rect x="140" y="314" width="220" height="40" fill="#2B2926"/>
     <text x="156" y="340" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC">CategoryNav</text>
-    <text x="376" y="340" font-size="14" fill="#A39E96">8 category links</text>
+    <text x="376" y="340" font-size="14" fill="#A39E96">page content · 8 links</text>
     <path d="M 100 398 Q 128.0 399.1 140 398" fill="none" stroke-linecap="round" stroke="#E8E4DC" stroke-width="1.5"/>
     <rect x="140" y="378" width="220" height="40" fill="#2B2926"/>
     <text x="156" y="404" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC">ProductGrid</text>
-    <text x="376" y="404" font-size="14" fill="#A39E96">cards or list view</text>
+    <text x="376" y="404" font-size="14" fill="#A39E96">page content · product cards</text>
     <path d="M 176 418 Q 175.4 433.6 176 462" fill="none" stroke-linecap="round" stroke="#E8E4DC" stroke-width="1.5"/>
     <path d="M 176 462 Q 195.2 463.6 216 462" fill="none" stroke-linecap="round" stroke="#E8E4DC" stroke-width="1.5"/>
     <rect x="216" y="442" width="180" height="40" fill="#2B2926"/>
@@ -33,7 +33,7 @@
     <rect x="140" y="510" width="220" height="40" fill="#2B2926"/>
     <text x="156" y="536" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC">SiteFooter</text>
     <text x="376" y="536" font-size="14" fill="#A39E96">links, credits</text>
-    <text x="64" y="600" font-size="14" fill="#B9B2A6">Used by 3 pages: index · products · products/[slug]</text>
+    <text x="64" y="600" font-size="14" fill="#B9B2A6">Storefront routes · home, catalogue, product detail</text>
   </g>
   <g id="code-index" data-pptx-bounds="636 168 584 456">
     <rect x="640" y="176" width="576" height="440" fill="#2B2926"/>
@@ -41,7 +41,7 @@
     <rect x="640" y="426" width="576" height="28" fill="#8FA3B8" fill-opacity="0.12"/>
     <rect x="640" y="426" width="4" height="28" fill="#8FA3B8"/>
     <text x="664" y="248" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC"><tspan x="664" dy="0" fill="#A39E96">---</tspan><tspan x="664" dy="28"><tspan fill="#8FA3B8">import</tspan> BaseLayout <tspan fill="#8FA3B8">from</tspan> '../layouts/BaseLayout.astro';</tspan><tspan x="664" dy="28"><tspan fill="#8FA3B8">import</tspan> ProductGrid <tspan fill="#8FA3B8">from</tspan> '../components/ProductGrid.astro';</tspan><tspan x="664" dy="28"><tspan fill="#8FA3B8">import</tspan> { latestProducts } <tspan fill="#8FA3B8">from</tspan> '../data/products';</tspan><tspan x="664" dy="28" fill="#A39E96">---</tspan><tspan x="664" dy="28">&lt;BaseLayout&gt;</tspan><tspan x="664" dy="28">  &lt;CategoryNav horizontal /&gt;</tspan><tspan x="664" dy="28" font-weight="bold">  &lt;ProductGrid products={latestProducts} /&gt;</tspan><tspan x="664" dy="28">&lt;/BaseLayout&gt;</tspan></text>
-    <text x="664" y="596" font-size="14" fill="#A39E96">Each page passes its own data to the same grid</text>
+    <text x="664" y="596" font-size="14" fill="#A39E96">/build/ uses BaseLayout, compatibility rules and localStorage</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">13 / 38</text>

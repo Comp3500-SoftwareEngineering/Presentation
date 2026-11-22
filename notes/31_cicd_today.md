@@ -1,1 +1,1 @@
-[Speaker F] Deployment is already automatic. When a commit lands on main, Cloudflare Workers Builds picks it up, runs the build and puts the new version live. We have forty-eight commits on main, and we tagged our first release, v0.1.0, on the twentieth of November. Tests still do not block a deploy, and our next steps fix that.
+[Speaker F] Cloudflare builds the static site when changes land on main. The first release documented in the repository is version zero point one point zero. Tests are still separate from deployment.

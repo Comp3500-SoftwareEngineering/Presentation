@@ -60,8 +60,8 @@
   <g id="zone-delivery" data-pptx-bounds="64 532 1152 112">
     <rect x="64" y="536" width="1152" height="88" fill="#2B2926"/>
     <text x="84" y="568" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">05  Delivery + ops · Built</text>
-    <text x="84" y="602" font-size="20" fill="#E8E4DC"><tspan font-weight="bold">GitHub</tspan> pull requests  →  <tspan font-weight="bold">Workers Builds</tspan> auto deploy  →  <tspan font-weight="bold">bun test</tspan> + browser test</text>
-    <text x="84" y="640" font-size="11" fill="#A39E96">Same five-zone layout as our Assignment 1 architecture, cut down to what a store needs</text>
+    <text x="84" y="602" font-size="20" fill="#E8E4DC"><tspan font-weight="bold">GitHub</tspan> pull requests  →  <tspan font-weight="bold">Workers Builds</tspan> auto deploy on main</text>
+    <text x="84" y="640" font-size="11" fill="#A39E96">Before merge · Review test evidence in the pull request</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">11 / 38</text>

@@ -1,1 +1,1 @@
-[Speaker F] What comes next.
+[Speaker F · 8:40] Our first release also fixed a page navigation stall. Here is what we want to improve next.
