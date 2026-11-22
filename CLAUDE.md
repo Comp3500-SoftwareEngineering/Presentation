@@ -62,7 +62,8 @@ When the user corrects you, fix the mistake, then add or tighten a row here. A r
 | Rule | Enforced by |
 |---|---|
 | Slide count, numbering, footers, notes, pptx and PDF all agree | `verify.sh check` (counts) |
-| Only the palette colours and the font sizes the deck already uses; every subtitle pink | `verify.sh style`, part of `check` |
+| Only the palette colours and font sizes the deck already uses; every subtitle pink | `verify.sh style`, part of `check` |
+| Text uses only the five text colours, borders only the border colours and line widths 1 to 3, every slide has the #1F1D1B background, text contrast is at least 4.5 | `verify.sh style`, part of `check` |
 | A tag is on master and marks the slide count in the README table | `verify.sh tags`, part of `check` |
 | No stale notes or generated files after a rename or drop | `build.sh` clears them first |
 | The published PDF matches the local one | `verify.sh public`, read-only |

@@ -85,6 +85,28 @@ for f in files:
     m=re.search(r'<text x="64" y="156"[^>]*fill="(#\w+)"',f.read_text())
     if m and m.group(1).upper()!='#D9A3A3': sub[f.name]=m.group(1)
 report('subtitle',sub,'every subtitle under a title is pink #D9A3A3')
+TEXT={'#E8E4DC','#A39E96','#8FA3B8','#B9B2A6','#D9A3A3','#1F1D1B'}
+STROKE={'#8A847B','#4A4642','#8FA3B8','#A39E96','#E8E4DC','#B9B2A6','#D9A3A3'}
+WIDTHS={'1','1.2','1.4','1.5','1.6','2','3'}
+def lum(h):
+    f=lambda c:c/12.92 if c<=0.03928 else ((c+0.055)/1.055)**2.4
+    r,g,b=[f(int(h[i:i+2],16)/255) for i in (1,3,5)]; return 0.2126*r+0.7152*g+0.0722*b
+def contrast(a,b):
+    x,y=sorted((lum(a),lum(b)),reverse=True); return (x+0.05)/(y+0.05)
+def per(rx,allowed,upper=True):
+    out={}
+    for f in files:
+        got={(c.upper() if upper else c) for c in re.findall(rx,f.read_text())}-allowed
+        if got: out[f.name]=sorted(got)
+    return out
+report('text',per(r'<(?:text|tspan)\b[^>]*\bfill="(#[0-9A-Fa-f]{6})"',TEXT),'text uses only the five text colours (never a divider, panel or grain colour)')
+report('stroke',per(r'\bstroke="(#[0-9A-Fa-f]{6})"',STROKE),'borders and lines use only the border colours')
+report('width',per(r'stroke-width="([\d.]+)"',WIDTHS,False),'line widths are 1, 1.2, 1.4, 1.5, 1.6, 2 or 3')
+nobg={f.name:'no background rect' if not re.search(r'<rect id="bg"[^>]*fill="#1F1D1B"',f.read_text()) else None for f in files}
+report('bg',{k:v for k,v in nobg.items() if v},'every slide starts with the #1F1D1B background rect')
+low={f'{c} on {b}':round(contrast(c,b),1) for c in TEXT-{'#1F1D1B'} for b in ('#1F1D1B','#2B2926') if contrast(c,b)<4.5}
+low.update({f'#1F1D1B on #8FA3B8':round(contrast('#1F1D1B','#8FA3B8'),1)} if contrast('#1F1D1B','#8FA3B8')<4.5 else {})
+report('contrast',low,'text colours have contrast of at least 4.5 on the background, the panel and the blue step bar')
 sys.exit(1 if fails else 0)
 PY
 }
