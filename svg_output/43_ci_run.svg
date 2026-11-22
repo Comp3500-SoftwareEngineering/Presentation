@@ -7,20 +7,20 @@
     <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">CI now runs on the website</text>
     <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">check, test and build on every pull request</text>
   </g>
-  <g id="screenshot" data-pptx-bounds="64 196 720 430">
-    <image href="../images/ci_run.png" x="64" y="196" width="720" height="443" preserveAspectRatio="xMidYMid meet"/>
-    <path d="M 64.3 195.7 L 784.4 196.8 L 785.1 639.7 L 64.8 638.7 Z" stroke-linejoin="round" fill="none" stroke="#4A4642" stroke-width="1"/>
+  <g id="screenshot" data-pptx-bounds="64 196 580 460">
+    <image href="../images/ci_run.png" x="64" y="196" width="580" height="460" preserveAspectRatio="xMidYMid meet"/>
+    <path d="M 64.3 195.7 L 644.4 196.8 L 645.1 655.7 L 64.8 654.7 Z" stroke-linejoin="round" fill="none" stroke="#4A4642" stroke-width="1"/>
   </g>
-  <g id="callouts" data-pptx-bounds="820 196 396 440">
-    <path d="M 818.9 196.6 L 1217.2 195.9 L 1217.0 324.2 L 819.7 324.8 Z" stroke-linejoin="round" fill="#2B2926" stroke="#4A4642" stroke-width="1"/>
-    <text x="848" y="236" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">astro check</text>
-    <text x="848" y="274" font-size="24" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">0 errors, 0 warnings</text>
-    <text x="848" y="306" font-size="14" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">1 hint</text>
-    <path d="M 818.9 343.7 L 1216.5 343.0 L 1216.1 471.7 L 819.3 471.8 Z" stroke-linejoin="round" fill="#2B2926" stroke="#4A4642" stroke-width="1"/>
-    <text x="848" y="384" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">bun test</text>
-    <text x="848" y="422" font-size="24" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">38 pass, 0 fail</text>
-    <text x="848" y="454" font-size="14" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">6 files, 18 seconds</text>
-    <text x="820" y="520" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">GitHub Actions on the<tspan x="820" dy="26">website repository.</tspan></text>
+  <g id="callouts" data-pptx-bounds="680 196 536 440">
+    <path d="M 678.9 196.6 L 1217.2 195.9 L 1217.0 324.2 L 679.7 324.8 Z" stroke-linejoin="round" fill="#2B2926" stroke="#4A4642" stroke-width="1"/>
+    <text x="708" y="236" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">astro check</text>
+    <text x="708" y="274" font-size="24" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">0 errors, 0 warnings</text>
+    <text x="708" y="306" font-size="14" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">1 hint</text>
+    <path d="M 678.9 343.7 L 1216.5 343.0 L 1216.1 471.7 L 679.3 471.8 Z" stroke-linejoin="round" fill="#2B2926" stroke="#4A4642" stroke-width="1"/>
+    <text x="708" y="384" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">bun test</text>
+    <text x="708" y="422" font-size="24" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">38 pass, 0 fail</text>
+    <text x="708" y="454" font-size="14" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">6 files, 18 seconds</text>
+    <text x="680" y="520" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">GitHub Actions on the<tspan x="680" dy="26">website repository.</tspan></text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">43 / 47</text>
