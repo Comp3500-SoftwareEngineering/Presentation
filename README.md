@@ -4,12 +4,15 @@ These are the slides for Group 56's COMP 3500SEF progress review (23 Nov 2026, L
 
 **Deliverable:** [`Group56_Progress_Review.pptx`](Group56_Progress_Review.pptx). It has 49 slides, each with speaker notes, and the fonts are embedded.
 
-`./build.sh` also writes a PDF copy (no speaker notes). Both files are published on R2:
+`./build.sh` also writes a PDF copy (no speaker notes). Both files are published on R2, in the `drive` and `resource` buckets:
 
 - https://drive.lamkin.me/Group56_Progress_Review.pptx
 - https://drive.lamkin.me/Group56_Progress_Review.pdf
+- https://resource.hkmu-computer.win/Group56_Progress_Review.pptx
+- https://resource.hkmu-computer.win/Group56_Progress_Review.pdf
 
 ```bash
+# run once with --bucket-name drive and once with --bucket-name resource
 cf r2 objects put Group56_Progress_Review.pdf --bucket-name drive --file Group56_Progress_Review.pdf --content-type application/pdf
 cf r2 objects put Group56_Progress_Review.pptx --bucket-name drive --file Group56_Progress_Review.pptx --content-type application/vnd.openxmlformats-officedocument.presentationml.presentation
 ```

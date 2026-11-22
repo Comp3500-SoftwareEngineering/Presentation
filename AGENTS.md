@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Group 56's slides for the COMP 3500SEF (Software Engineering, HKMU, lecture group L03) progress review on 23 Nov 2026, with all members on stage. The deliverable is `Group56_Progress_Review.pptx` (49 slides); the group leader uploads it to the SE03 form at least 24 h before the lecture. A PDF and a PPTX copy are public at https://drive.lamkin.me/Group56_Progress_Review.pdf and https://drive.lamkin.me/Group56_Progress_Review.pptx.
+Group 56's slides for the COMP 3500SEF (Software Engineering, HKMU, lecture group L03) progress review on 23 Nov 2026, with all members on stage. The deliverable is `Group56_Progress_Review.pptx` (49 slides); the group leader uploads it to the SE03 form at least 24 h before the lecture. A PDF and a PPTX copy are public at https://drive.lamkin.me/Group56_Progress_Review.pdf and https://drive.lamkin.me/Group56_Progress_Review.pptx (R2 bucket `drive`), and at the same paths on https://resource.hkmu-computer.win/ (bucket `resource`). Publish to both.
 
 The repo root is a [ppt-master](~/tools/ppt-master) project. `svg_output/*.svg` (one file per slide) and `notes/total.md` are the source. Everything else is generated or reference material.
 
@@ -15,7 +15,7 @@ The deck presents a separate repo, `../website` (Astro + UnoCSS + Bun storefront
 ```bash
 ./build.sh                                   # full rebuild: clean → check → split notes → finalize → export → copy → embed fonts → PDF
 rsvg-convert -w 1280 svg_output/22_testing_map.svg -o /tmp/preview.png   # preview one slide with the real fonts
-cf r2 objects put Group56_Progress_Review.pdf --bucket-name drive --file Group56_Progress_Review.pdf --content-type application/pdf   # publish the PDF (the PPTX goes the same way)
+cf r2 objects put Group56_Progress_Review.pdf --bucket-name drive --file Group56_Progress_Review.pdf --content-type application/pdf   # publish the PDF (the PPTX goes the same way); repeat with --bucket-name resource
 ```
 
 - `build.sh` runs the ppt-master scripts with `~/tools/ppt-master/.venv/bin/python` (not the system python). It deletes `exports/`, `svg_final/`, `validation/` and the old split notes first, so a renamed or dropped slide leaves nothing behind.
