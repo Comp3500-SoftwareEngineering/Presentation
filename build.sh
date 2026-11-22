@@ -39,7 +39,7 @@ if ! $P $S/svg_quality_checker.py . --canonical-authoring --stage final --json >
 fi
 cp "$LOG/qc.txt" "$QC_JSON"
 FONTW=$(grep -c 'non-PPT-safe' "$LOG/qc.txt" || true)
-OTHERW=$(grep '\[WARN\]' "$LOG/qc.txt" | grep -vc 'non-PPT-safe\|With warnings' || true)
+OTHERW=$(grep '\[WARN\]' "$LOG/qc.txt" | grep -vc 'non-PPT-safe\|With warnings\|Passed (with warnings)' || true)
 ERRLINE=$(grep "With errors" "$LOG/qc.txt" | sed 's/^ *\[ERROR\] *//; s/^ *//')
 good "$ERRLINE"
 [ "$FONTW" -gt 0 ] && info "$FONTW font warnings. Shantell Sans and Comic Shanns Mono are not standard PowerPoint fonts, so step 6 embeds them."
