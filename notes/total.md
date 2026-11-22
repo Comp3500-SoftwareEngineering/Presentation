@@ -216,7 +216,7 @@
 
 # 37_github_org
 
-[Speaker F] Everything lives in one GitHub organization. It has four private repositories and seven members. The website repository holds the storefront, with forty-nine commits and release version zero point one point zero. The next slides show how changes get in.
+[Speaker F] We use GitHub to maintain the software together. One organization keeps the slides and the storefront in separate private repositories, and seven members work in it. Changes to the website reach the main branch through pull requests, and the CI workflow checks them. So far there are four pull requests, and one is merged.
 
 ---
 

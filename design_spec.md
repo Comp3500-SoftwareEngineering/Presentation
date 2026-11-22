@@ -436,8 +436,8 @@
 
 - **Audience move**: sees where the team keeps its work
 - **Relationships**: none
-- **Title**: our GitHub organization
-- **Core message**: One organization holds four private repositories and seven members.
+- **Title**: how we maintain the site on GitHub
+- **Core message**: One organization, separate repositories, and pull requests into main.
 - **Content**: see slide text
 
 #### Slide 38 - Git workflow
