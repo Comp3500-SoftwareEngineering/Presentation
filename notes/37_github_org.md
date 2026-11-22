@@ -1,1 +1,1 @@
-[Speaker F] We use GitHub to maintain the software together. One organization keeps the slides and the storefront in separate private repositories, and seven members work in it. Changes to the website reach the main branch through pull requests, and the CI workflow checks them. So far there are four pull requests, and one is merged.
+[Speaker F] We use GitHub to maintain the software together. Our organization has four private repositories, and one keeps the slides while another keeps the storefront. Seven members work in it.

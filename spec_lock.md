@@ -110,15 +110,16 @@
 - P37: dense
 - P38: dense
 - P39: dense
-- P40: breathing
-- P41: anchor
-- P42: dense
+- P40: dense
+- P41: breathing
+- P42: anchor
 - P43: dense
 - P44: dense
 - P45: dense
 - P46: dense
 - P47: dense
-- P48: anchor
+- P48: dense
+- P49: anchor
 
 ## pptx_structure
 - mode: flat

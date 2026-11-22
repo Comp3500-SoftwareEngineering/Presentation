@@ -7,7 +7,7 @@
 | --- | --- |
 | Project Name | group56_progress_review_dark |
 | Canvas Format | PPT 16:9, 1280 × 720 |
-| Page Count | 48 |
+| Page Count | 49 |
 | Primary Language | en |
 | Target Audience | COMP 3500SEF lecturer and L03 classmates at the in-class progress review |
 | Communication Intent | Walk through the software engineering process of the PC storefront in course order: requirements, design, implementation with live demo, testing, process, evolution |
@@ -124,7 +124,7 @@
 | bombadil_run_3.png | 780x565 | 1.38 | Bombadil run evidence | Screenshot | Frame from the recorded run | adaptive | user | Existing | Frame 3 of the 17-second clip | no-overlay | evidence |
 | ci_run.png | 1041x825 | 1.26 | CI run evidence | Screenshot | Edited run page with navbar and highlights | no-crop | user | Existing | website repo CI run, astro check and bun test | no-overlay | evidence |
 | gh_repos.png | 2000x1081 | 1.85 | GitHub organization repositories | Screenshot | Edited with highlight, profile picture hidden | no-crop | user | Existing | Comp3500-SoftwareEngineering organization | no-overlay | evidence |
-| gh_people.png | 1999x1057 | 1.89 | GitHub organization members | Screenshot | Edited with highlight, names and pictures hidden | no-crop | user | Existing | Comp3500-SoftwareEngineering people page | no-overlay | evidence |
+| gh_people.png | 1999x1057 | 1.89 | GitHub organization members | Screenshot | Edited with highlight, profile picture hidden | no-crop | user | Existing | Comp3500-SoftwareEngineering people page | no-overlay | evidence |
 | gh_website.png | 2000x1119 | 1.79 | GitHub website repository | Screenshot | Edited with highlight, names and links hidden | no-crop | user | Existing | website repo main page | no-overlay | evidence |
 | proto_A.png | 1440x900 | 1.60 | Prototype A Catalogue | Screenshot | Three offset prototype frames on one baseline | adaptive | user | Existing | Prototype A blue catalogue | no-overlay | evidence |
 | proto_B.png | 1440x900 | 1.60 | Prototype B Workbench | Screenshot | Three offset prototype frames on one baseline | adaptive | user | Existing | Prototype B yellow workbench | no-overlay | evidence |
@@ -436,11 +436,19 @@
 
 - **Audience move**: sees where the team keeps its work
 - **Relationships**: none
-- **Title**: how we maintain the site on GitHub
-- **Core message**: One organization, separate repositories, and pull requests into main.
+- **Title**: our GitHub organization
+- **Core message**: One organization holds four private repositories and seven members.
 - **Content**: see slide text
 
-#### Slide 38 - Git workflow
+#### Slide 38 - The website repository
+
+- **Audience move**: sees how changes reach main
+- **Relationships**: none
+- **Title**: the website repository
+- **Core message**: Changes reach main through pull requests and CI.
+- **Content**: see slide text
+
+#### Slide 39 - Git workflow
 
 - **Audience move**: unknown teamwork → sees branch-PR-review-merge
 - **Relationships**: order branch → commit → pull --rebase → push → PR → review → merge
@@ -448,7 +456,7 @@
 - **Core message**: Branches and reviewed pull requests keep main working.
 - **Content**: Code block git switch -c feature/build-compatibility-check; git commit; git pull --rebase origin main; git push; PR · Rule pull --rebase before push · Example PR #3 compatibility checker, 20 files +1453/−106, in review
 
-#### Slide 39 - Agent-assisted pull-request workflow
+#### Slide 40 - Agent-assisted pull-request workflow
 
 - **Audience move**: vague agent use → sees agents working inside the team's controls
 - **Relationships**: order define task → agent edit → type check → tests → PR with proof → human review and merge
@@ -456,7 +464,7 @@
 - **Core message**: Agents implement and verify changes; a person reviews the evidence and decides whether to merge.
 - **Content**: Commands git pull --rebase origin main; astro check; bun test; bun run build; gh pr create · Rule agents use branches and rebase before push · Example PR #4 custom PC builder, merged after 33 tests, type check and build passed
 
-#### Slide 40 - CI/CD today
+#### Slide 41 - CI/CD today
 
 - **Audience move**: deploy unknown → sees push-to-live
 - **Relationships**: order push main → Workers Builds → bun run build → live
@@ -466,7 +474,7 @@
 
 ### Part 6: Evolution
 
-#### Slide 41 - Section: Evolution
+#### Slide 42 - Section: Evolution
 
 - **Audience move**: lost in a long talk → knows which section starts now
 - **Relationships**: none
@@ -474,7 +482,7 @@
 - **Core message**: CI, Docker and a roadmap.
 - **Content**: kicker, big title, one pink line
 
-#### Slide 42 - Recorded evolution
+#### Slide 43 - Recorded evolution
 
 - **Audience move**: sees one more angle of the same topic
 - **Relationships**: none
@@ -482,7 +490,7 @@
 - **Core message**: Our git history shows how the site changed.
 - **Content**: see slide text
 
-#### Slide 43 - Proposed CI
+#### Slide 44 - Proposed CI
 
 - **Audience move**: deploy without checks → sees the planned quality gate
 - **Relationships**: order install → check → test → build
@@ -490,7 +498,7 @@
 - **Core message**: GitHub Actions will run check, tests and build on every pull request.
 - **Content**: Tag Proposed · not yet in repo · Code block .github/workflows/ci.yml (on pull_request and push main; oven-sh/setup-bun; bun install --frozen-lockfile; bun run check; bun test; bun run build)
 
-#### Slide 44 - CI runs on the website
+#### Slide 45 - CI runs on the website
 
 - **Audience move**: sees the real thing running
 - **Relationships**: none
@@ -498,7 +506,7 @@
 - **Core message**: This is the CI run on the website repository.
 - **Content**: see slide text
 
-#### Slide 45 - Proposed Docker
+#### Slide 46 - Proposed Docker
 
 - **Audience move**: works on my machine → same build everywhere
 - **Relationships**: order build stage → serve stage
@@ -506,7 +514,7 @@
 - **Core message**: A two-stage Dockerfile gives every member the same environment and prepares for the API.
 - **Content**: Tag Proposed · not yet in repo · Code block Dockerfile: FROM oven/bun AS build; bun install; bun run build; FROM nginx:alpine; COPY dist · Why: no local Node/Bun setup, ready for the planned API container
 
-#### Slide 46 - Issues and roadmap
+#### Slide 47 - Issues and roadmap
 
 - **Audience move**: vague future → tracked roadmap
 - **Relationships**: order roadmap items; membership of issues in board columns
@@ -516,7 +524,7 @@
 
 ### Part 7: Closing
 
-#### Slide 47 - Change impact
+#### Slide 48 - Change impact
 
 - **Audience move**: sees one more angle of the same topic
 - **Relationships**: none
@@ -524,7 +532,7 @@
 - **Core message**: A change like the shopping cart touches more than one area.
 - **Content**: see slide text
 
-#### Slide 48 - Summary and Q&A
+#### Slide 49 - Summary and Q&A
 
 - **Audience move**: details → one memorable summary and open floor
 - **Relationships**: order of done, doing, next

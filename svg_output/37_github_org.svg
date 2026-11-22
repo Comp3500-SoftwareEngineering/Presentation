@@ -4,37 +4,28 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">05  Process · GitHub</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">how we maintain the site on GitHub</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">one organization, shared repositories, pull requests into main</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">our GitHub organization</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">four repositories and seven members in one place</text>
   </g>
-  <g id="shot-repositories" data-pptx-bounds="64 196 368 199">
-    <image href="../images/gh_repos.png" x="64" y="196" width="368" height="199" preserveAspectRatio="xMidYMid meet"/>
-    <path d="M 64.2 196.4 L 432.5 196.7 L 432.4 395.7 L 63.2 394.9 Z" stroke-linejoin="round" fill="none" stroke="#4A4642" stroke-width="1"/>
+  <g id="shot-repositories" data-pptx-bounds="64 196 560 303">
+    <image href="../images/gh_repos.png" x="64" y="196" width="560" height="303" preserveAspectRatio="xMidYMid meet"/>
+    <path d="M 64.2 195.9 L 624.4 195.3 L 624.3 498.8 L 64.2 498.5 Z" stroke-linejoin="round" fill="none" stroke="#4A4642" stroke-width="1"/>
   </g>
-  <g id="card-repositories" data-pptx-bounds="64 424 368 140">
-    <path d="M 64.7 424.2 L 432.6 423.4 L 432.0 563.6 L 64.1 564.1 Z" stroke-linejoin="round" fill="#2B2926" stroke="#4A4642" stroke-width="1"/>
-    <text x="88" y="464" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">four repositories</text>
-    <text x="88" y="496" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">The slides and the storefront<tspan x="88" dy="26">are kept in separate private</tspan><tspan x="88" dy="26">repositories.</tspan></text>
+  <g id="card-repositories" data-pptx-bounds="64 521 560 118">
+    <path d="M 63.8 520.6 L 623.7 521.4 L 624.0 639.7 L 64.1 638.6 Z" stroke-linejoin="round" fill="#2B2926" stroke="#4A4642" stroke-width="1"/>
+    <text x="88" y="561" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">four private repositories</text>
+    <text x="88" y="593" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">One keeps the slides and one keeps<tspan x="88" dy="26">the storefront.</tspan></text>
   </g>
-  <g id="shot-people" data-pptx-bounds="456 196 368 195">
-    <image href="../images/gh_people.png" x="456" y="196" width="368" height="195" preserveAspectRatio="xMidYMid meet"/>
-    <path d="M 455.2 195.5 L 823.6 196.7 L 824.4 390.5 L 456.5 390.4 Z" stroke-linejoin="round" fill="none" stroke="#4A4642" stroke-width="1"/>
+  <g id="shot-people" data-pptx-bounds="656 196 560 296">
+    <image href="../images/gh_people.png" x="656" y="196" width="560" height="296" preserveAspectRatio="xMidYMid meet"/>
+    <path d="M 656.2 196.0 L 1215.4 196.0 L 1215.2 491.8 L 656.1 492.3 Z" stroke-linejoin="round" fill="none" stroke="#4A4642" stroke-width="1"/>
   </g>
-  <g id="card-people" data-pptx-bounds="456 424 368 140">
-    <path d="M 456.2 423.4 L 823.2 424.6 L 823.5 563.5 L 456.8 564.6 Z" stroke-linejoin="round" fill="#2B2926" stroke="#4A4642" stroke-width="1"/>
-    <text x="480" y="464" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">seven members</text>
-    <text x="480" y="496" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">Everyone works in the same<tspan x="480" dy="26">organization, so the team shares</tspan><tspan x="480" dy="26">one place for code and review.</tspan></text>
-  </g>
-  <g id="shot-website" data-pptx-bounds="848 196 368 206">
-    <image href="../images/gh_website.png" x="848" y="196" width="368" height="206" preserveAspectRatio="xMidYMid meet"/>
-    <path d="M 847.7 196.7 L 1216.1 196.3 L 1215.5 402.7 L 848.3 402.7 Z" stroke-linejoin="round" fill="none" stroke="#4A4642" stroke-width="1"/>
-  </g>
-  <g id="card-website" data-pptx-bounds="848 424 368 140">
-    <path d="M 848.6 423.7 L 1215.8 423.5 L 1215.4 563.3 L 847.7 564.2 Z" stroke-linejoin="round" fill="#2B2926" stroke="#4A4642" stroke-width="1"/>
-    <text x="872" y="464" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">pull requests into main</text>
-    <text x="872" y="496" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">4 pull requests so far, 1 merged.<tspan x="872" dy="26">The CI workflow runs on pull</tspan><tspan x="872" dy="26">requests and pushes to main.</tspan></text>
+  <g id="card-people" data-pptx-bounds="656 521 560 118">
+    <path d="M 656.7 521.2 L 1215.2 521.0 L 1215.6 639.4 L 656.6 638.3 Z" stroke-linejoin="round" fill="#2B2926" stroke="#4A4642" stroke-width="1"/>
+    <text x="680" y="561" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">seven members</text>
+    <text x="680" y="593" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">Everyone works in the same<tspan x="680" dy="26">organization.</tspan></text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
-    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">37 / 48</text>
+    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">37 / 49</text>
   </g>
 </svg>
