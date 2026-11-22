@@ -1,0 +1,1 @@
+[Speaker D] These screenshots document the home page, catalogue, product detail page and mobile layout. Each relates to a user story. They also provide a fallback if the live demonstration is unavailable.

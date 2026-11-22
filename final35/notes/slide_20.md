@@ -1,0 +1,1 @@
+[Speaker E · 5:00] If the site is available, demonstrate the home page, category filter, search, a product page and the phone layout. Demonstrate the builder only if available. If the site or network is unavailable, use the previous slide’s screenshots. Keep the demo within 90 seconds.

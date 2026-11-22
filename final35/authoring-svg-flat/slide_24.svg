@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif"><rect x="0" y="0" width="1280" height="720" fill="#1F1D1B" />
+<g id="shape-6" data-pptx-object="group" data-pptx-frame="62.48 48 578.24 118.28" data-pptx-source-ref="slide:6">
+<g id="shape-2" data-pptx-object="shape" data-pptx-frame="64 52 4 16" data-pptx-prst="rect" data-pptx-source-ref="slide:2" data-pptx-semantic-object="shape">
+<path d="M 64 52 L 68 52 L 68 68 L 64 68 Z" fill="#8FA3B8" stroke="none" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-3" data-pptx-object="shape" data-pptx-frame="75.36 48 330.53 24.64" data-pptx-prst="rect" data-pptx-source-ref="slide:3" data-pptx-semantic-object="shape">
+<path d="M 75.36 48 L 405.89 48 L 405.89 72.64 L 75.36 72.64 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="75.36" y="64" text-anchor="start" xml:space="preserve" font-size="16" fill="#A39E96" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-style="normal" text-decoration="none">04 Testing · Browser checks</tspan></text>
+</g>
+<g id="shape-4" data-pptx-object="shape" data-pptx-frame="62.48 88 742.8 58.52" data-pptx-prst="rect" data-pptx-source-ref="slide:4" data-pptx-semantic-object="shape">
+<path d="M 62.48 88 L 805.28 88 L 805.28 146.52 L 62.48 146.52 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="62.48" y="124" text-anchor="start" xml:space="preserve" font-size="38" fill="#E8E4DC" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-style="normal" text-decoration="none">check the responsive layout</tspan></text>
+</g>
+<g id="shape-5" data-pptx-object="shape" data-pptx-frame="63.32 140 622.42 26.28" data-pptx-prst="rect" data-pptx-source-ref="slide:5" data-pptx-semantic-object="shape">
+<path d="M 63.32 140 L 685.74 140 L 685.74 166.28 L 63.32 166.28 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="63.32" y="156" text-anchor="start" xml:space="preserve" font-size="17.07" fill="#D9A3A3" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-style="normal" text-decoration="none">four widths used in the documented browser checks</tspan></text>
+</g>
+</g>
+<g id="shape-18" data-pptx-object="group" data-pptx-frame="63.24 219.33 1152.76 128.67" data-pptx-source-ref="slide:18">
+<g id="shape-7" data-pptx-object="shape" data-pptx-frame="63.24 219.33 371.43 29.26" data-pptx-prst="rect" data-pptx-source-ref="slide:7" data-pptx-semantic-object="shape">
+<path d="M 63.24 219.33 L 434.67 219.33 L 434.67 248.59 L 63.24 248.59 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="63.24" y="238" text-anchor="start" xml:space="preserve" font-size="18.93" fill="#A39E96" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Documented viewport widths</tspan></text>
+</g>
+<g id="shape-12" data-pptx-object="group" data-pptx-frame="64 260 1152 88" data-pptx-source-ref="slide:12">
+<g id="shape-8" data-pptx-object="shape" data-pptx-frame="64 260 255 88" data-pptx-prst="rect" data-pptx-source-ref="slide:8" data-pptx-semantic-object="shape">
+<path d="M 64 260 L 319 260 L 319 348 L 64 348 Z" fill="#2B2926" stroke-width="1" stroke="#4A4642" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-9" data-pptx-object="shape" data-pptx-frame="352 260 255 88" data-pptx-prst="rect" data-pptx-source-ref="slide:9" data-pptx-semantic-object="shape">
+<path d="M 352 260 L 607 260 L 607 348 L 352 348 Z" fill="#2B2926" stroke-width="1" stroke="#4A4642" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-10" data-pptx-object="shape" data-pptx-frame="640 260 255 88" data-pptx-prst="rect" data-pptx-source-ref="slide:10" data-pptx-semantic-object="shape">
+<path d="M 640 260 L 895 260 L 895 348 L 640 348 Z" fill="#2B2926" stroke-width="1" stroke="#4A4642" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-11" data-pptx-object="shape" data-pptx-frame="928 260 288 88" data-pptx-prst="rect" data-pptx-source-ref="slide:11" data-pptx-semantic-object="shape">
+<path d="M 928 260 L 1216 260 L 1216 348 L 928 348 Z" fill="#2B2926" stroke-width="1" stroke="#4A4642" data-pptx-part="geometry" />
+
+</g>
+</g>
+<g id="shape-17" data-pptx-object="group" data-pptx-frame="138.88 286.67 994.42 46.2" data-pptx-source-ref="slide:17">
+<g id="shape-13" data-pptx-object="shape" data-pptx-frame="115.85 286.67 150.3 46.2" data-pptx-prst="rect" data-pptx-source-ref="slide:13" data-pptx-semantic-object="shape">
+<path d="M 115.85 286.67 L 266.15 286.67 L 266.15 332.87 L 115.85 332.87 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="191" y="316" text-anchor="middle" xml:space="preserve" font-size="30" fill="#8FA3B8" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-style="normal" text-decoration="none">320 px</tspan></text>
+</g>
+<g id="shape-14" data-pptx-object="shape" data-pptx-frame="403.85 286.67 150.3 46.2" data-pptx-prst="rect" data-pptx-source-ref="slide:14" data-pptx-semantic-object="shape">
+<path d="M 403.85 286.67 L 554.15 286.67 L 554.15 332.87 L 403.85 332.87 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="479" y="316" text-anchor="middle" xml:space="preserve" font-size="30" fill="#8FA3B8" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-style="normal" text-decoration="none">390 px</tspan></text>
+</g>
+<g id="shape-15" data-pptx-object="shape" data-pptx-frame="691.85 286.67 150.3 46.2" data-pptx-prst="rect" data-pptx-source-ref="slide:15" data-pptx-semantic-object="shape">
+<path d="M 691.85 286.67 L 842.15 286.67 L 842.15 332.87 L 691.85 332.87 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="767" y="316" text-anchor="middle" xml:space="preserve" font-size="30" fill="#8FA3B8" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-style="normal" text-decoration="none">768 px</tspan></text>
+</g>
+<g id="shape-16" data-pptx-object="shape" data-pptx-frame="985.37 286.67 173.25 46.2" data-pptx-prst="rect" data-pptx-source-ref="slide:16" data-pptx-semantic-object="shape">
+<path d="M 985.37 286.67 L 1158.63 286.67 L 1158.63 332.87 L 985.37 332.87 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="1072" y="316" text-anchor="middle" xml:space="preserve" font-size="30" fill="#8FA3B8" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-style="normal" text-decoration="none">1440 px</tspan></text>
+</g>
+</g>
+</g>
+<g id="shape-23" data-pptx-object="group" data-pptx-frame="63.12 411.67 664.39 171.97" data-pptx-source-ref="slide:23">
+<g id="shape-19" data-pptx-object="shape" data-pptx-frame="63.12 411.67 257.37 33.88" data-pptx-prst="rect" data-pptx-source-ref="slide:19" data-pptx-semantic-object="shape">
+<path d="M 63.12 411.67 L 320.49 411.67 L 320.49 445.55 L 63.12 445.55 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="63.12" y="433" text-anchor="start" xml:space="preserve" font-size="22" fill="#E8E4DC" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-style="normal" text-decoration="none">Browser checks</tspan></text>
+</g>
+<g id="shape-20" data-pptx-object="shape" data-pptx-frame="63.12 463.67 683.38 33.88" data-pptx-prst="rect" data-pptx-source-ref="slide:20" data-pptx-semantic-object="shape">
+<path d="M 63.12 463.67 L 746.5 463.67 L 746.5 497.55 L 63.12 497.55 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="63.12" y="485" text-anchor="start" xml:space="preserve" font-size="22" fill="#E8E4DC" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Responsive columns and no horizontal overflow</tspan></text>
+</g>
+<g id="shape-21" data-pptx-object="shape" data-pptx-frame="63.12 507.67 428.43 33.88" data-pptx-prst="rect" data-pptx-source-ref="slide:21" data-pptx-semantic-object="shape">
+<path d="M 63.12 507.67 L 491.55 507.67 L 491.55 541.55 L 63.12 541.55 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="63.12" y="529" text-anchor="start" xml:space="preserve" font-size="22" fill="#E8E4DC" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Mobile actions at least 44 px</tspan></text>
+</g>
+<g id="shape-22" data-pptx-object="shape" data-pptx-frame="63.36 559 850.19 24.64" data-pptx-prst="rect" data-pptx-source-ref="slide:22" data-pptx-semantic-object="shape">
+<path d="M 63.36 559 L 913.55 559 L 913.55 583.64 L 63.36 583.64 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="63.36" y="575" text-anchor="start" xml:space="preserve" font-size="16" fill="#A39E96" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Checks are documented in the project notes; current results are not asserted.</tspan></text>
+</g>
+</g>
+<g id="shape-24" data-pptx-object="shape" data-pptx-frame="1137.22 672 79.3 20.12" data-pptx-prst="rect" data-pptx-source-ref="slide:24" data-pptx-semantic-object="shape">
+<path d="M 1137.22 672 L 1216.52 672 L 1216.52 692.12 L 1137.22 692.12 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="1216.52" y="684" text-anchor="end" xml:space="preserve" font-size="13.07" fill="#A39E96" data-pptx-text-baseline="metrics-v1"><tspan fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">24 / 35</tspan></text>
+</g></svg>

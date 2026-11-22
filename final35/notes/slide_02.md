@@ -1,0 +1,1 @@
+[Speaker A] We cover requirements, design, implementation and demonstration, testing, team process, and evolution. These sections connect to the course activities of specification, development, validation and evolution. The team process supports that work throughout.
