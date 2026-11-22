@@ -95,14 +95,15 @@
 - P29: dense
 - P30: anchor
 - P31: dense
-- P32: breathing
-- P33: anchor
-- P34: dense
+- P32: dense
+- P33: breathing
+- P34: anchor
 - P35: dense
 - P36: dense
 - P37: dense
 - P38: dense
-- P39: anchor
+- P39: dense
+- P40: anchor
 
 ## pptx_structure
 - mode: flat

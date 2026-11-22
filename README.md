@@ -2,7 +2,7 @@
 
 These are the slides for Group 56's COMP 3500SEF progress review (23 Nov 2026, L03, 10 minutes). The talk presents our PC parts storefront: [website.ummit.workers.dev](https://website.ummit.workers.dev/).
 
-**Deliverable:** [`Group56_Progress_Review.pptx`](Group56_Progress_Review.pptx). It has 39 slides, each with speaker notes, and the fonts are embedded.
+**Deliverable:** [`Group56_Progress_Review.pptx`](Group56_Progress_Review.pptx). It has 40 slides, each with speaker notes, and the fonts are embedded.
 
 A PDF copy (no speaker notes) is built by `./build.sh`. Upload it with `cf r2 objects put Group56_Progress_Review.pdf --bucket-name drive --file Group56_Progress_Review.pdf --content-type application/pdf`. It is then at https://drive.lamkin.me/Group56_Progress_Review.pdf
 

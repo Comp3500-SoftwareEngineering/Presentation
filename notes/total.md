@@ -184,48 +184,54 @@
 
 ---
 
-# 32_cicd_today
+# 32_agent_workflow
+
+[Speaker F] Agents help us inside the same pull-request workflow rather than bypassing it. We give the agent a small task and clear acceptance criteria. It changes the code on a branch, runs the type check, tests and build, then opens a pull request with the results. A person reviews that evidence and decides whether to merge. Pull request four is a real example: the custom PC builder passed thirty-three tests, the type check and the build before it was merged.
+
+---
+
+# 33_cicd_today
 
 [Speaker F] Cloudflare builds the static site when changes land on main. The first release documented in the repository is version zero point one point zero. Tests are still separate from deployment.
 
 ---
 
-# 33_section_evolution
+# 34_section_evolution
 
 [Speaker F · 8:40] Our first release also fixed a page navigation stall. Here is what we want to improve next.
 
 ---
 
-# 34_recorded_evolution
+# 35_recorded_evolution
 
 [Speaker F] Our git history shows how the site changed. On the thirtieth of October we added the static storefront and a dark theme. On the third of November we removed the dark theme. On the eighth we replaced daisyUI with plain utility classes. On the nineteenth the custom PC builder was merged, and on the twentieth we released version zero point one point zero.
 
 ---
 
-# 35_proposed_ci
+# 36_proposed_ci
 
-[Speaker F] A proposed GitHub Actions workflow would install dependencies, type-check, run tests and build. We would require that check on main to block merging when it fails.
+[Speaker F · 8:30] Our next step is to make these checks automatic for every pull request, whether a person or an agent writes the change. Lauren Tan's main lesson is that each correction should become a deterministic check instead of another instruction that may be ignored. GitHub Actions will run the type check, tests and build. A failure blocks the merge, while the pull request carries the evidence for review. This is still proposed and is not yet in our repository.
 
 ---
 
-# 36_proposed_docker
+# 37_proposed_docker
 
 [Speaker F] The proposed Dockerfile builds with Bun and serves the static output with nginx. It gives the team a reproducible way to preview the site and could run alongside a future API container.
 
 ---
 
-# 37_issues_roadmap
+# 38_issues_roadmap
 
 [Speaker F] We propose tracking work as GitHub issues. The CI gate comes first. The two-tab save finding gives us a concrete issue to investigate, alongside the Docker build and future store features.
 
 ---
 
-# 38_change_impact
+# 39_change_impact
 
 [Speaker F] A change like the shopping cart touches more than one area. We would assess product selection, cart state and the mobile layout, and add tests for adding and removing items, quantities and totals, and controls at phone width. This is an example; we have not assessed it yet.
 
 ---
 
-# 39_summary_qa
+# 40_summary_qa
 
 [Speaker A · 9:30] We defined the requirements, compared designs and shipped a working storefront and builder. We verified the search and builder paths and documented a save limitation. Next we want a CI gate and a roadmap to track follow-up work. Thank you.

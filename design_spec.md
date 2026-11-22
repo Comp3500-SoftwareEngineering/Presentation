@@ -7,7 +7,7 @@
 | --- | --- |
 | Project Name | group56_progress_review_dark |
 | Canvas Format | PPT 16:9, 1280 × 720 |
-| Page Count | 39 |
+| Page Count | 40 |
 | Primary Language | en |
 | Target Audience | COMP 3500SEF lecturer and L03 classmates at the in-class progress review |
 | Communication Intent | Walk through the software engineering process of the PC storefront in course order: requirements, design, implementation with live demo, testing, process, evolution |
@@ -385,7 +385,15 @@
 - **Core message**: Branches and reviewed pull requests keep main working.
 - **Content**: Code block git switch -c feature/build-compatibility-check; git commit; git pull --rebase origin main; git push; PR · Rule pull --rebase before push · Example PR #3 compatibility checker, 20 files +1453/−106, in review
 
-#### Slide 32 - CI/CD today
+#### Slide 32 - Agent-assisted pull-request workflow
+
+- **Audience move**: vague agent use → sees agents working inside the team's controls
+- **Relationships**: order define task → agent edit → type check → tests → PR with proof → human review and merge
+- **Title**: Agents work inside our pull request loop
+- **Core message**: Agents implement and verify changes; a person reviews the evidence and decides whether to merge.
+- **Content**: Commands git pull --rebase origin main; astro check; bun test; bun run build; gh pr create · Rule agents use branches and rebase before push · Example PR #4 custom PC builder, merged after 33 tests, type check and build passed
+
+#### Slide 33 - CI/CD today
 
 - **Audience move**: deploy unknown → sees push-to-live
 - **Relationships**: order push main → Workers Builds → bun run build → live
@@ -395,7 +403,7 @@
 
 ### Part 6: Evolution
 
-#### Slide 33 - Section: Evolution
+#### Slide 34 - Section: Evolution
 
 - **Audience move**: lost in a long talk → knows which section starts now
 - **Relationships**: none
@@ -403,7 +411,7 @@
 - **Core message**: CI, Docker and a roadmap.
 - **Content**: kicker, big title, one pink line
 
-#### Slide 34 - Recorded evolution
+#### Slide 35 - Recorded evolution
 
 - **Audience move**: sees one more angle of the same topic
 - **Relationships**: none
@@ -411,7 +419,7 @@
 - **Core message**: Our git history shows how the site changed.
 - **Content**: see slide text
 
-#### Slide 35 - Proposed CI
+#### Slide 36 - Proposed CI
 
 - **Audience move**: deploy without checks → sees the planned quality gate
 - **Relationships**: order install → check → test → build
@@ -419,7 +427,7 @@
 - **Core message**: GitHub Actions will run check, tests and build on every pull request.
 - **Content**: Tag Proposed · not yet in repo · Code block .github/workflows/ci.yml (on pull_request and push main; oven-sh/setup-bun; bun install --frozen-lockfile; bun run check; bun test; bun run build)
 
-#### Slide 36 - Proposed Docker
+#### Slide 37 - Proposed Docker
 
 - **Audience move**: works on my machine → same build everywhere
 - **Relationships**: order build stage → serve stage
@@ -427,7 +435,7 @@
 - **Core message**: A two-stage Dockerfile gives every member the same environment and prepares for the API.
 - **Content**: Tag Proposed · not yet in repo · Code block Dockerfile: FROM oven/bun AS build; bun install; bun run build; FROM nginx:alpine; COPY dist · Why: no local Node/Bun setup, ready for the planned API container
 
-#### Slide 37 - Issues and roadmap
+#### Slide 38 - Issues and roadmap
 
 - **Audience move**: vague future → tracked roadmap
 - **Relationships**: order roadmap items; membership of issues in board columns
@@ -437,7 +445,7 @@
 
 ### Part 7: Closing
 
-#### Slide 38 - Change impact
+#### Slide 39 - Change impact
 
 - **Audience move**: sees one more angle of the same topic
 - **Relationships**: none
@@ -445,7 +453,7 @@
 - **Core message**: A change like the shopping cart touches more than one area.
 - **Content**: see slide text
 
-#### Slide 39 - Summary and Q&A
+#### Slide 40 - Summary and Q&A
 
 - **Audience move**: details → one memorable summary and open floor
 - **Relationships**: order of done, doing, next

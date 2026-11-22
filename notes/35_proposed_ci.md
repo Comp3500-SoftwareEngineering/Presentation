@@ -1,1 +1,0 @@
-[Speaker F] A proposed GitHub Actions workflow would install dependencies, type-check, run tests and build. We would require that check on main to block merging when it fails.
