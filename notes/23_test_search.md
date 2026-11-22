@@ -1,0 +1,1 @@
+[Speaker E] These are the search cases our tests cover: terms in a different order, English or Chinese brand terms, full-width characters, spacing and spelling variants, and script-like input, which must be rejected.

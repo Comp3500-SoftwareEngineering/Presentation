@@ -1,0 +1,1 @@
+[Speaker C] At the highest level, the shopper deals with one system, the storefront. It offers the catalogue, search, product details and the PC builder.

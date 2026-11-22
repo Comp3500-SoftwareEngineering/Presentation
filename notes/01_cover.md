@@ -1,0 +1,1 @@
+[Speaker A · 0:00] Good morning. We are Group 56, and our project is a PC parts storefront. It is already live at website dot ummit dot workers dot dev. In the next ten minutes we will go through how we built it, one software engineering activity at a time.

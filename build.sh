@@ -15,6 +15,5 @@ cp "$(ls -t exports/*.pptx | head -1)" Group56_Progress_Review.pptx
 python3 embed_font.py Group56_Progress_Review.pptx
 # PDF from svg_final (images embedded) (real fonts, one page per slide; no speaker notes)
 rsvg-convert -f pdf -o Group56_Progress_Review.pdf svg_final/*.svg
-# keep only the deliverables (pptx + pdf); everything else is generated again by the next build
+# keep the pptx, the pdf and the split notes; exports/svg_final/validation are generated again by the next build
 rm -rf exports svg_final validation
-rm -f notes/[0-9]*.md
