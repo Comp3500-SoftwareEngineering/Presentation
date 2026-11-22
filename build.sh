@@ -61,9 +61,10 @@ step "Widen the text boxes and embed the fonts"
 python3 embed_font.py Group56_Progress_Review.pptx > "$LOG/font.txt" 2>&1 || fail "embed_font failed" "$LOG/font.txt"
 while read -r l; do info "$l"; done < "$LOG/font.txt"
 done_ "The PPTX is now $(size Group56_Progress_Review.pptx)"
-step "Build the PDF"
+step "Export the PDF"
+info "One page per slide from svg_final/. The PDF has no speaker notes."
 rsvg-convert -f pdf -o Group56_Progress_Review.pdf svg_final/*.svg 2> "$LOG/pdf.txt" || fail "rsvg-convert failed" "$LOG/pdf.txt"
-done_ "$(pdfinfo Group56_Progress_Review.pdf | awk '/Pages/{print $2}') pages, $(size Group56_Progress_Review.pdf)"
+done_ "Exported Group56_Progress_Review.pdf, $(pdfinfo Group56_Progress_Review.pdf | awk '/Pages/{print $2}') pages, $(size Group56_Progress_Review.pdf)"
 rm -rf exports svg_final validation
 PS=$(unzip -l Group56_Progress_Review.pptx | grep -cE 'slides/slide[0-9]+\.xml$' || true)
 PN=$(unzip -l Group56_Progress_Review.pptx | grep -cE 'notesSlides/notesSlide[0-9]+\.xml$' || true)
