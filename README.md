@@ -29,7 +29,10 @@ cf r2 objects put Group56_Progress_Review.pdf --bucket-name drive --file Group56
 
 Requirements:
 - [ppt-master](https://github.com/hugohe3/ppt-master) cloned at `~/tools/ppt-master` with its `.venv`. `build.sh` uses that clone through `~/.claude/skills/ppt-master`.
-- `skills-lock.json` pins the ppt-master skill (commit `63a0367`). Restore it for Claude Code with `npx skills experimental_install -y`; it lands in `.claude/skills/`, which git ignores. Our own builds ran on an older clone (`3af3e8e`), so rebuild and check the slide count after updating.
+- `skills-lock.json` pins the ppt-master skill (commit `63a0367`). The installed copy lands in `.claude/skills/`, which git ignores.
+  - `npx skills experimental_install -y` restores exactly the pinned version.
+  - `npx skills update` moves it to the latest commit and rewrites `skills-lock.json`.
+  - Our own builds ran on an older clone (`3af3e8e`), so rebuild and check the slide count after updating.
 - `rsvg-convert`
 - the fonts in `fonts/` installed for previews
 
