@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Group 56's slides for the COMP 3500SEF (Software Engineering, HKMU, lecture group L03) progress review on 23 Nov 2026, with all members on stage. The deliverable is `Group56_Progress_Review.pptx` (47 slides); the group leader uploads it to the SE03 form at least 24 h before the lecture. A PDF and a PPTX copy are public at https://drive.lamkin.me/Group56_Progress_Review.pdf and https://drive.lamkin.me/Group56_Progress_Review.pptx.
+Group 56's slides for the COMP 3500SEF (Software Engineering, HKMU, lecture group L03) progress review on 23 Nov 2026, with all members on stage. The deliverable is `Group56_Progress_Review.pptx` (48 slides); the group leader uploads it to the SE03 form at least 24 h before the lecture. A PDF and a PPTX copy are public at https://drive.lamkin.me/Group56_Progress_Review.pdf and https://drive.lamkin.me/Group56_Progress_Review.pptx.
 
 The repo root is a [ppt-master](~/tools/ppt-master) project. `svg_output/*.svg` (one file per slide) and `notes/total.md` are the source. Everything else is generated or reference material.
 
@@ -30,7 +30,7 @@ cf r2 objects put Group56_Progress_Review.pdf --bucket-name drive --file Group56
 - `skills-lock.json` pins the ppt-master skill. The installed copy in `.claude/skills/` is 79 MB and git-ignored.
   - `npx skills experimental_install -y` restores exactly the pinned version.
   - `npx skills update` moves the skill to the latest commit and rewrites `skills-lock.json`.
-  - `build.sh` still runs the clone at `~/tools/ppt-master` (older than the pinned commit), so after any ppt-master update rebuild and confirm 47 slides and 47 notes.
+  - `build.sh` still runs the clone at `~/tools/ppt-master` (older than the pinned commit), so after any ppt-master update rebuild and confirm 48 slides and 48 notes.
 - The per-slide files `notes/NN_name.md` are generated from `notes/total.md` by every build, but they stay tracked. Edit `total.md` only.
 - Inserting, dropping or reordering a slide renumbers everything. See `.claude/rules/deck-authoring.md` for the checklist.
 

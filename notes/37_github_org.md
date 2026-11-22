@@ -1,0 +1,1 @@
+[Speaker F] Everything lives in one GitHub organization. It has four private repositories and seven members. The website repository holds the storefront, with forty-nine commits and release version zero point one point zero. The next slides show how changes get in.

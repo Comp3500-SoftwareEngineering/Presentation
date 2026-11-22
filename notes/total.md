@@ -214,66 +214,72 @@
 
 ---
 
-# 37_git_workflow
+# 37_github_org
+
+[Speaker F] Everything lives in one GitHub organization. It has four private repositories and seven members. The website repository holds the storefront, with forty-nine commits and release version zero point one point zero. The next slides show how changes get in.
+
+---
+
+# 38_git_workflow
 
 [Speaker F] We branch, rebase and resolve conflicts on the branch, then open a pull request. We can attach the test result during review so reviewers can see what behaviour the change protects.
 
 ---
 
-# 38_agent_workflow
+# 39_agent_workflow
 
 [Speaker F] Agents help us inside the same pull-request workflow rather than bypassing it. We give the agent a small task and clear acceptance criteria. It changes the code on a branch, runs the type check, tests and build, then opens a pull request with the results. A person reviews that evidence and decides whether to merge. Pull request four is a real example: the custom PC builder passed thirty-three tests, the type check and the build before it was merged.
 
 ---
 
-# 39_cicd_today
+# 40_cicd_today
 
 [Speaker F] Cloudflare builds the static site when changes land on main. The first release documented in the repository is version zero point one point zero. Tests are still separate from deployment.
 
 ---
 
-# 40_section_evolution
+# 41_section_evolution
 
 [Speaker F · 8:40] Our first release also fixed a page navigation stall. Here is what we want to improve next.
 
 ---
 
-# 41_recorded_evolution
+# 42_recorded_evolution
 
 [Speaker F] Our git history shows how the site changed. On the thirtieth of October we added the static storefront and a dark theme. On the third of November we removed the dark theme. On the eighth we replaced daisyUI with plain utility classes. On the twentieth the custom PC builder was merged as pull request four, and the same day we released version zero point one point zero.
 
 ---
 
-# 42_ci_workflow
+# 43_ci_workflow
 
 [Speaker F · 8:30] Lauren Tan's main lesson is that each correction should become a deterministic check instead of another instruction that may be ignored. We now do that in the website repository. GitHub Actions runs the type check, the tests and the build on every pull request and every push to main, for people and for agents. A failing check shows on the pull request. Deploys through Workers Builds are not gated on CI yet.
 
 ---
 
-# 43_ci_run
+# 44_ci_run
 
 [Speaker F] This is the CI run on the website repository. GitHub Actions runs on every pull request and on every push to main. It installs with a frozen lockfile, then runs the type check, the tests and the build. In this run the type check had zero errors and zero warnings, and thirty-eight tests passed in about eighteen seconds.
 
 ---
 
-# 44_proposed_docker
+# 45_proposed_docker
 
 [Speaker F] The proposed Dockerfile builds with Bun and serves the static output with nginx. It gives the team a reproducible way to preview the site and could run alongside a future API container.
 
 ---
 
-# 45_issues_roadmap
+# 46_issues_roadmap
 
 [Speaker F] We propose tracking work as GitHub issues. CI already runs on every pull request. The two-tab save finding gives us a concrete issue to investigate, alongside the Docker build and future store features.
 
 ---
 
-# 46_change_impact
+# 47_change_impact
 
 [Speaker F] A change like the shopping cart touches more than one area. We would assess product selection, cart state and the mobile layout, and add tests for adding and removing items, quantities and totals, and controls at phone width. This is an example; we have not assessed it yet.
 
 ---
 
-# 47_summary_qa
+# 48_summary_qa
 
 [Speaker A · 9:30] We defined the requirements, compared designs and shipped a working storefront and builder. We verified the search and builder paths and documented a save limitation. CI now runs on every pull request. Next we want a Docker image and a roadmap to track follow-up work. After that comes the logistics core, covering stock, orders and delivery tracking. Thank you.

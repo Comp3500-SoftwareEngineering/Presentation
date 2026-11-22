@@ -2,7 +2,7 @@
 
 These are the slides for Group 56's COMP 3500SEF progress review (23 Nov 2026, L03). The talk presents our PC parts storefront: [store.hkmu-computer.win](https://store.hkmu-computer.win/).
 
-**Deliverable:** [`Group56_Progress_Review.pptx`](Group56_Progress_Review.pptx). It has 47 slides, each with speaker notes, and the fonts are embedded.
+**Deliverable:** [`Group56_Progress_Review.pptx`](Group56_Progress_Review.pptx). It has 48 slides, each with speaker notes, and the fonts are embedded.
 
 `./build.sh` also writes a PDF copy (no speaker notes). Both files are published on R2:
 
