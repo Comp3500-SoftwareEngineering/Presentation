@@ -130,78 +130,96 @@
 
 ---
 
-# 23_test_search
+# 23_regression_workflow
+
+[Speaker E] We start by reproducing a bug. Then we write a test for what should happen and check that it fails. After the fix, we rerun it and keep it in the suite.
+
+---
+
+# 24_save_regression_cases
+
+[Speaker E] Our save fix gives us two scenarios in one test. Without Web Locks, a fresh build must save. If another tab has saved a newer build, the test checks that the old draft is refused.
+
+---
+
+# 25_cached_save_finding
+
+[Speaker E] What if Tab B still sees an old copy? We simulated that delay, and Tab B overwrote Tab A’s save. The test passes by reproducing the bug, which is a known finding.
+
+---
+
+# 26_test_search
 
 [Speaker E] These are the search cases our tests cover: terms in a different order, English or Chinese brand terms, full-width characters, spacing and spelling variants, and script-like input, which must be rejected.
 
 ---
 
-# 24_test_browser
+# 27_test_browser
 
 [Speaker E] The browser test runs at four widths: 320, 390, 768 and 1440 pixels. At each width it checks the number of columns, that nothing scrolls sideways, and that mobile buttons are at least forty-four pixels tall.
 
 ---
 
-# 25_test_traceability
+# 28_test_traceability
 
 [Speaker E] Each requirement maps to a test. Search maps to the variant and Chinese brand tests. Product URLs map to unique slugs. Mobile browsing maps to the viewport, overflow and touch checks.
 
 ---
 
-# 26_section_process
+# 29_section_process
 
 [Speaker F] How we work together.
 
 ---
 
-# 27_git_workflow
+# 30_git_workflow
 
 [Speaker F · 7:30] Every change goes through a pull request. We branch, commit, then pull with rebase before we push. That rule stops unexpected merge conflicts on main. When we fix a bug, we add a test for it rather than a comment, so the same bug cannot come back quietly. A real example is pull request four, the custom PC builder: sixteen files and about sixteen hundred new lines, now merged. Its description lists the proof that it works: thirty-three tests, the type check and the build all passed.
 
 ---
 
-# 28_cicd_today
+# 31_cicd_today
 
 [Speaker F] Deployment is already automatic. When a commit lands on main, Cloudflare Workers Builds picks it up, runs the build and puts the new version live. We have forty-eight commits on main, and we tagged our first release, v0.1.0, on the twentieth of November. Tests still do not block a deploy, and our next steps fix that.
 
 ---
 
-# 29_section_evolution
+# 32_section_evolution
 
 [Speaker F] What comes next.
 
 ---
 
-# 30_recorded_evolution
+# 33_recorded_evolution
 
 [Speaker F] Our git history shows how the site changed. On the thirtieth of October we added the static storefront and a dark theme. On the third of November we removed the dark theme. On the eighth we replaced daisyUI with plain utility classes. On the nineteenth the custom PC builder was merged, and on the twentieth we released version zero point one point zero.
 
 ---
 
-# 31_proposed_ci
+# 34_proposed_ci
 
 [Speaker F · 8:30] These next three slides are proposals that are not in the repository yet. First, a GitHub Actions workflow. On every pull request it installs, type-checks, runs the tests and builds. If a test fails, the merge is blocked, so Workers Builds only deploys code that passed. We are fixing our checks first and automating them second, because automating a weak process only repeats its mistakes faster.
 
 ---
 
-# 32_proposed_docker
+# 35_proposed_docker
 
 [Speaker F] Second, a Dockerfile with two stages. Stage one uses Bun to build the site. Stage two copies only the built files into a small nginx image. Every member gets the same environment without installing anything, and it can run next to the planned API container.
 
 ---
 
-# 33_issues_roadmap
+# 36_issues_roadmap
 
 [Speaker F] Third, we will track the roadmap as GitHub issues, one per feature, on one board. To do: shopping cart, API and database, payment gateway, and the Dockerfile. Up next: the CI workflow. Done: catalogue and search, category filter, responsive layout, the custom PC builder, and thirty-eight tests.
 
 ---
 
-# 34_change_impact
+# 37_change_impact
 
 [Speaker F] A change like the shopping cart touches more than one area. We would assess product selection, cart state and the mobile layout, and add tests for adding and removing items, quantities and totals, and controls at phone width. This is an example; we have not assessed it yet.
 
 ---
 
-# 35_summary_qa
+# 38_summary_qa
 
 [Speaker A · 9:30] To sum up, we have built the requirements, the design, a working store with thirty-two parts, a custom PC builder, and our first release. Thirty-eight tests, random UI testing and exhaustive checks back it up. Next come the CI gate, Docker, an issues board, and then the cart, API and payments. Thank you. We are happy to take your questions.
