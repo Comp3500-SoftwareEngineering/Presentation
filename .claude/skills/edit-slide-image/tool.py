@@ -23,7 +23,7 @@ def spotlight(im, crop=None, spot=(), sharp=(), redact=(), dim=0.8, blur=0.0, ti
     im = im.convert('RGB')
     if crop: im = im.crop(crop)
     W, H = im.size
-    base = im.filter(ImageFilter.GaussianBlur(blur)) if blur > 0 else im.copy()
+    base = im.filter(ImageFilter.GaussianBlur(blur)) if blur > 0 else im
     base = ImageEnhance.Brightness(base).enhance(dim)
     mask = Image.new('L', (W, H), 0); md = ImageDraw.Draw(mask)
     for b in list(spot) + list(sharp): md.rounded_rectangle(b, radius=10, fill=255)
@@ -40,7 +40,7 @@ def spotlight(im, crop=None, spot=(), sharp=(), redact=(), dim=0.8, blur=0.0, ti
 def grid(im, crop=None, step=50):
     im = im.convert('RGB')
     if crop: im = im.crop(crop)
-    W, H = im.size; out = im.copy(); d = ImageDraw.Draw(out, 'RGBA'); f = ImageFont.load_default()
+    W, H = im.size; out = im; d = ImageDraw.Draw(out, 'RGBA'); f = ImageFont.load_default()
     for x in range(0, W, step):
         d.line([(x, 0), (x, H)], fill=(0, 220, 255, 90 if x % (step * 2) else 150), width=1)
         d.text((x + 2, 2), str(x), fill=(255, 255, 0, 255), font=f)
@@ -53,7 +53,7 @@ def still(video, seconds, crop=None):
     with tempfile.TemporaryDirectory() as t:
         f = pathlib.Path(t) / 'f.png'
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(seconds), '-i', video, '-frames:v', '1', str(f)], check=True)
-        im = Image.open(f).convert('RGB'); return im.crop(crop) if crop else im.copy()
+        im = Image.open(f).convert('RGB'); return im.crop(crop) if crop else im
 
 def selftest():
     src = Image.new('RGB', (300, 200)); px = src.load()
