@@ -25,6 +25,7 @@ cf r2 objects put Group56_Progress_Review.pdf --bucket-name drive --file Group56
   2. It embeds the TTFs from `fonts/`.
   Run it only on a fresh export, because running it twice widens the boxes twice.
 - **Preview with `rsvg-convert`, not LibreOffice.** Even after widening, LibreOffice renders differ from PowerPoint. Use LibreOffice (`soffice --headless --convert-to pdf`) only to confirm that the pptx opens and the images appear.
+- `skills-lock.json` pins the ppt-master skill. The installed copy in `.claude/skills/` is 79 MB and git-ignored; restore it with `npx skills experimental_install -y`. `build.sh` still runs the clone at `~/tools/ppt-master` (older than the pinned commit), so after any ppt-master update rebuild and confirm 40 slides and 40 notes.
 - The per-slide files `notes/NN_name.md` are generated from `notes/total.md` by every build, but they stay tracked. Edit `total.md` only.
 - Inserting, dropping or reordering a slide renumbers everything. See `.claude/rules/deck-authoring.md` for the checklist.
 

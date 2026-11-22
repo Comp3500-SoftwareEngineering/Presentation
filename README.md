@@ -28,7 +28,8 @@ cf r2 objects put Group56_Progress_Review.pdf --bucket-name drive --file Group56
    This checks the SVGs, exports the PPTX, embeds the fonts and writes the PDF.
 
 Requirements:
-- [ppt-master](https://github.com/hugohe3/ppt-master) cloned at `~/tools/ppt-master` with its `.venv`
+- [ppt-master](https://github.com/hugohe3/ppt-master) cloned at `~/tools/ppt-master` with its `.venv`. `build.sh` uses that clone through `~/.claude/skills/ppt-master`.
+- `skills-lock.json` pins the ppt-master skill (commit `63a0367`). Restore it for Claude Code with `npx skills experimental_install -y`; it lands in `.claude/skills/`, which git ignores. Our own builds ran on an older clone (`3af3e8e`), so rebuild and check the slide count after updating.
 - `rsvg-convert`
 - the fonts in `fonts/` installed for previews
 

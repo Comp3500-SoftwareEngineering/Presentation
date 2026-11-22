@@ -4,3 +4,6 @@ live_preview/
 exports/
 svg_final/
 validation/
+# Third-party skills stay local; skills-lock.json pins them. Restore with: npx skills experimental_install -y
+.claude/skills/
+.agents/

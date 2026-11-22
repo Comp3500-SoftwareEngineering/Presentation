@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "ppt-master": {
+      "source": "hugohe3/ppt-master",
+      "commit": "63a03673d5c3c928e7f52983a2c8ec65bac30002",
+      "sourceType": "github",
+      "skillPath": "skills/ppt-master/SKILL.md",
+      "computedHash": "9db36bb4637c2c5a531d6008c55116e349a7885a3726b9031287042674ca24f6"
+    }
+  }
+}
