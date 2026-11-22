@@ -7,7 +7,7 @@
 | --- | --- |
 | Project Name | group56_progress_review_dark |
 | Canvas Format | PPT 16:9, 1280 × 720 |
-| Page Count | 40 |
+| Page Count | 45 |
 | Primary Language | en |
 | Target Audience | COMP 3500SEF lecturer and L03 classmates at the in-class progress review |
 | Communication Intent | Walk through the software engineering process of the PC storefront in course order: requirements, design, implementation with live demo, testing, process, evolution |
@@ -316,7 +316,47 @@
 - **Core message**: Most checks run before a merge; release exists, monitoring does not yet.
 - **Content**: four columns with our real checks, v0.1.0 tag, and "not yet" for monitoring
 
-#### Slide 23 - Testing
+#### Slide 23 - Bombadil: Example-based and property-based
+
+- **Audience move**: understands how the random UI test works
+- **Relationships**: none
+- **Title**: example-based vs property-based
+- **Core message**: Normal UI tests replay steps that a person wrote, like clicking Build, picking a CPU and expecting a total.
+- **Content**: see slide text
+
+#### Slide 24 - Bombadil: The loop
+
+- **Audience move**: understands how the random UI test works
+- **Relationships**: none
+- **Title**: the loop
+- **Core message**: Bombadil runs one loop.
+- **Content**: see slide text
+
+#### Slide 25 - Bombadil: Extractor and properties
+
+- **Audience move**: understands how the random UI test works
+- **Relationships**: none
+- **Title**: two things we write
+- **Core message**: We write two things in one file of under eighty lines.
+- **Content**: see slide text
+
+#### Slide 26 - Bombadil: When a rule breaks
+
+- **Audience move**: understands how the random UI test works
+- **Relationships**: none
+- **Title**: when a rule breaks
+- **Core message**: When a rule breaks, Bombadil prints the name of the property, the rule and the page state at that moment.
+- **Content**: see slide text
+
+#### Slide 27 - Bombadil: What it found
+
+- **Audience move**: understands how the random UI test works
+- **Relationships**: none
+- **Title**: what it found on our site
+- **Core message**: It found one real bug and one false alarm.
+- **Content**: see slide text
+
+#### Slide 28 - Testing
 
 - **Audience move**: trust us → sees automated checks
 - **Relationships**: membership of unit tests and browser tests under testing
@@ -324,28 +364,28 @@
 - **Core message**: Automated tests protect the riskiest logic.
 - **Content**: Unit tests (bun test): search spelling, word order, full-width, Chinese, rejects <script>; unique routes; known categories · Browser test (agent-browser): no reload, 4 viewports 320/390/768/1440, no overflow, 44 px actions · Code block test search matches ... with 3 asserts
 
-#### Slide 24 - Regression workflow
+#### Slide 29 - Regression workflow
 
 - **Audience move**: Trace a bug report through a repeatable test.
 - **Relationships**: order of reproduction, failing test, fix and repeat runs
 - **Title**: how we build our tests
 - **Content**: One bug can produce multiple cases. Each case states a setup, action and expected result.
 
-#### Slide 25 - Save regression cases
+#### Slide 30 - Save regression cases
 
 - **Audience move**: See how one save problem leads to checks for two conditions.
 - **Relationships**: two scenarios in one automated test with Web Locks unavailable
 - **Title**: one save fix, two scenarios
 - **Content**: v0.1.0 fix, with one test covering a successful save and rejection of an outdated save.
 
-#### Slide 26 - Cached save finding
+#### Slide 31 - Cached save finding
 
 - **Audience move**: Read a passing reproduction test as evidence of a known finding.
 - **Relationships**: action sequence, expected protection and observed simulation result
 - **Title**: what if Tab B reads an older copy?
 - **Content**: The test deliberately records a known two-tab overwrite in the cached-storage model.
 
-#### Slide 27 - Search tests
+#### Slide 32 - Search tests
 
 - **Audience move**: sees one more angle of the same topic
 - **Relationships**: none
@@ -353,7 +393,7 @@
 - **Core message**: These are the search cases our tests cover: terms in a different order, English or Chinese brand terms, full-width characters, spacing and spelling variants, and script-like input, which must be rejected..
 - **Content**: see slide text
 
-#### Slide 28 - Browser checks
+#### Slide 33 - Browser checks
 
 - **Audience move**: sees one more angle of the same topic
 - **Relationships**: none
@@ -361,7 +401,7 @@
 - **Core message**: The browser test runs at four widths: 320, 390, 768 and 1440 pixels.
 - **Content**: see slide text
 
-#### Slide 29 - Traceability
+#### Slide 34 - Traceability
 
 - **Audience move**: sees one more angle of the same topic
 - **Relationships**: none
@@ -369,7 +409,7 @@
 - **Core message**: Each requirement maps to a test.
 - **Content**: see slide text
 
-#### Slide 30 - Section: Process
+#### Slide 35 - Section: Process
 
 - **Audience move**: lost in a long talk → knows which section starts now
 - **Relationships**: none
@@ -377,7 +417,7 @@
 - **Core message**: pull requests and automatic deploys.
 - **Content**: kicker, big title, one pink line
 
-#### Slide 31 - Git workflow
+#### Slide 36 - Git workflow
 
 - **Audience move**: unknown teamwork → sees branch-PR-review-merge
 - **Relationships**: order branch → commit → pull --rebase → push → PR → review → merge
@@ -385,7 +425,7 @@
 - **Core message**: Branches and reviewed pull requests keep main working.
 - **Content**: Code block git switch -c feature/build-compatibility-check; git commit; git pull --rebase origin main; git push; PR · Rule pull --rebase before push · Example PR #3 compatibility checker, 20 files +1453/−106, in review
 
-#### Slide 32 - Agent-assisted pull-request workflow
+#### Slide 37 - Agent-assisted pull-request workflow
 
 - **Audience move**: vague agent use → sees agents working inside the team's controls
 - **Relationships**: order define task → agent edit → type check → tests → PR with proof → human review and merge
@@ -393,7 +433,7 @@
 - **Core message**: Agents implement and verify changes; a person reviews the evidence and decides whether to merge.
 - **Content**: Commands git pull --rebase origin main; astro check; bun test; bun run build; gh pr create · Rule agents use branches and rebase before push · Example PR #4 custom PC builder, merged after 33 tests, type check and build passed
 
-#### Slide 33 - CI/CD today
+#### Slide 38 - CI/CD today
 
 - **Audience move**: deploy unknown → sees push-to-live
 - **Relationships**: order push main → Workers Builds → bun run build → live
@@ -403,7 +443,7 @@
 
 ### Part 6: Evolution
 
-#### Slide 34 - Section: Evolution
+#### Slide 39 - Section: Evolution
 
 - **Audience move**: lost in a long talk → knows which section starts now
 - **Relationships**: none
@@ -411,7 +451,7 @@
 - **Core message**: CI, Docker and a roadmap.
 - **Content**: kicker, big title, one pink line
 
-#### Slide 35 - Recorded evolution
+#### Slide 40 - Recorded evolution
 
 - **Audience move**: sees one more angle of the same topic
 - **Relationships**: none
@@ -419,7 +459,7 @@
 - **Core message**: Our git history shows how the site changed.
 - **Content**: see slide text
 
-#### Slide 36 - Proposed CI
+#### Slide 41 - Proposed CI
 
 - **Audience move**: deploy without checks → sees the planned quality gate
 - **Relationships**: order install → check → test → build
@@ -427,7 +467,7 @@
 - **Core message**: GitHub Actions will run check, tests and build on every pull request.
 - **Content**: Tag Proposed · not yet in repo · Code block .github/workflows/ci.yml (on pull_request and push main; oven-sh/setup-bun; bun install --frozen-lockfile; bun run check; bun test; bun run build)
 
-#### Slide 37 - Proposed Docker
+#### Slide 42 - Proposed Docker
 
 - **Audience move**: works on my machine → same build everywhere
 - **Relationships**: order build stage → serve stage
@@ -435,7 +475,7 @@
 - **Core message**: A two-stage Dockerfile gives every member the same environment and prepares for the API.
 - **Content**: Tag Proposed · not yet in repo · Code block Dockerfile: FROM oven/bun AS build; bun install; bun run build; FROM nginx:alpine; COPY dist · Why: no local Node/Bun setup, ready for the planned API container
 
-#### Slide 38 - Issues and roadmap
+#### Slide 43 - Issues and roadmap
 
 - **Audience move**: vague future → tracked roadmap
 - **Relationships**: order roadmap items; membership of issues in board columns
@@ -445,7 +485,7 @@
 
 ### Part 7: Closing
 
-#### Slide 39 - Change impact
+#### Slide 44 - Change impact
 
 - **Audience move**: sees one more angle of the same topic
 - **Relationships**: none
@@ -453,7 +493,7 @@
 - **Core message**: A change like the shopping cart touches more than one area.
 - **Content**: see slide text
 
-#### Slide 40 - Summary and Q&A
+#### Slide 45 - Summary and Q&A
 
 - **Audience move**: details → one memorable summary and open floor
 - **Relationships**: order of done, doing, next
