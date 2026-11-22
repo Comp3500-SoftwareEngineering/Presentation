@@ -1,0 +1,25 @@
+name: verify-deck
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+      - name: Install pdfinfo
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Check counts, style and tags
+        run: bash .claude/skills/verify-deck/verify.sh check
+      - name: Keep the check output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verify-deck-check
+          path: /tmp/verify-deck-evidence/check.txt

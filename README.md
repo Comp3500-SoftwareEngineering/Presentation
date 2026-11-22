@@ -36,6 +36,10 @@ Requirements:
 - `rsvg-convert`
 - the fonts in `fonts/` installed for previews
 
+## Checks
+
+`.claude/skills/verify-deck/verify.sh check` verifies the slide count, numbering, notes, fonts, house style and tags. GitHub Actions runs it on every push to master and every pull request. Run it locally before you push.
+
 ## Who added what
 
 Each tag marks the deck after that member's work was merged in.

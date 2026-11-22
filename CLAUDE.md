@@ -57,6 +57,8 @@ Members send their work as a zip or pptx in a PR. Handle one PR at a time and ne
 
 ## Rules and what enforces them
 
+CI runs `verify.sh check` on every push to master and every pull request (`.github/workflows/verify-deck.yml`), so a row marked `check` is enforced in CI as well as locally. CI cannot build, because that needs ppt-master and the fonts, so it checks the committed sources, pptx and PDF.
+
 When the user corrects you, fix the mistake, then add or tighten a row here. A rule with nothing enforcing it is a repeat waiting to happen, so move it up a level in the same change.
 
 | Rule | Enforced by |
