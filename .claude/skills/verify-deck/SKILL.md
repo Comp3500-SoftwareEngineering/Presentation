@@ -29,7 +29,7 @@ Stop and cleanup: `verify.sh stop` releases the lock. Two builds cannot run side
 There is no browser. You drive the deck through its files:
 
 - **Counts and numbering:** `verify.sh check` after a build. It cross-checks slide files, footers, `design_spec.md`, `spec_lock.md`, `notes/`, the pptx and the PDF.
-- **House style and tags:** `check` also runs `verify.sh style [dir]` (every colour in the palette, every font size one the deck already uses, every subtitle pink, text colours, border colours, line widths, the background rect and text contrast by role) and `verify.sh tags` (each tag in the README table exists, is on master and marks that many slides). Run either alone when you only need that part.
+- **House style and tags:** `check` also runs `verify.sh style [dir]` (every colour in the palette, every font size one the deck already uses, every subtitle pink, text colours, border colours, line widths, the background rect, text contrast by role and English-only text) and `verify.sh tags` (each tag in the README table exists, is on master and marks that many slides). Run either alone when you only need that part.
 - **Look at slides:** `verify.sh render 22 23` writes PNGs with the real fonts. Open them with the Read tool. Do not judge layout from LibreOffice; it wraps `wrap="none"` boxes that PowerPoint does not.
 - **Published copy:** `verify.sh public` compares the size at drive.lamkin.me with the local PDF. It is read-only.
 

@@ -107,6 +107,9 @@ report('bg',{k:v for k,v in nobg.items() if v},'every slide starts with the #1F1
 low={f'{c} on {b}':round(contrast(c,b),1) for c in TEXT-{'#1F1D1B'} for b in ('#1F1D1B','#2B2926') if contrast(c,b)<4.5}
 low.update({f'#1F1D1B on #8FA3B8':round(contrast('#1F1D1B','#8FA3B8'),1)} if contrast('#1F1D1B','#8FA3B8')<4.5 else {})
 report('contrast',low,'text colours have contrast of at least 4.5 on the background, the panel and the blue step bar')
+CJK=re.compile('[\u3000-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uac00-\ud7af\uf900-\ufaff]')
+prose=files+[pathlib.Path(x) for x in ('notes/total.md','design_spec.md','spec_lock.md') if pathlib.Path(x).exists()]
+report('english',{f.name:''.join(CJK.findall(f.read_text())[:6]) for f in prose if CJK.search(f.read_text())},'deck text is English only (full-width test input like ＲＴＸ４０７０ is allowed)')
 sys.exit(1 if fails else 0)
 PY
 }

@@ -67,6 +67,7 @@ When the user corrects you, fix the mistake, then add or tighten a row here. A r
 | Slide count, numbering, footers, notes, pptx and PDF all agree | `verify.sh check` (counts) |
 | Only the palette colours and font sizes the deck already uses; every subtitle pink | `verify.sh style`, part of `check` |
 | Text uses only the five text colours, borders only the border colours and line widths 1 to 3, every slide has the #1F1D1B background, text contrast is at least 4.5 | `verify.sh style`, part of `check` |
+| Deck text is English only | `verify.sh style`, part of `check` |
 | A tag is on master and marks the slide count in the README table | `verify.sh tags`, part of `check` |
 | No stale notes or generated files after a rename or drop | `build.sh` clears them first |
 | The published PDF matches the local one | `verify.sh public`, read-only |
@@ -80,6 +81,7 @@ When the user corrects you, fix the mistake, then add or tighten a row here. A r
 
 - Commit regularly: after each finished change, make one-line conventional commits (`feat: …`, `fix: …`, `docs: …`, `chore: …`). Never push unless asked.
 - Do not mention who did what, or anyone's workload, on slides or in notes.
+- All deck text is English only: slides, speaker notes, `design_spec.md` and `spec_lock.md`. Full-width test input such as `ＲＴＸ４０７０` is data, not prose. Chat with the user may be in Chinese.
 - Plain English, no em dashes, no slogans. Don't claim anything you haven't verified in `../website`.
 - Ask before redesigning. Content and style changes go through the user.
 - References for talks and videos go in `sources/references.md`, not in speaker notes. Notes are read aloud.
