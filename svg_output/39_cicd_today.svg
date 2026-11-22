@@ -45,8 +45,8 @@
   </g>
   <g id="fact-line" data-pptx-bounds="64 476 1152 100">
     <path d="M 64 480 Q 631.2 478.7 1216 480" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
-    <text x="64" y="540" font-size="42" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">48</text>
-    <text x="140" y="540" font-size="20" fill="#E8E4DC">commits on main (30 Oct to 21 Nov). First release v0.1.0 on 20 Nov.</text>
+    <text x="64" y="540" font-size="42" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">49</text>
+    <text x="140" y="540" font-size="20" fill="#E8E4DC">commits on main (30 Oct to 22 Nov). First release v0.1.0 on 20 Nov.</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">39 / 47</text>

@@ -244,9 +244,9 @@
 
 ---
 
-# 42_proposed_ci
+# 42_ci_workflow
 
-[Speaker F · 8:30] Our next step is to make these checks automatic for every pull request, whether a person or an agent writes the change. Lauren Tan's main lesson is that each correction should become a deterministic check instead of another instruction that may be ignored. GitHub Actions will run the type check, tests and build. A failure blocks the merge, while the pull request carries the evidence for review. This is still proposed and is not yet in our repository.
+[Speaker F · 8:30] Lauren Tan's main lesson is that each correction should become a deterministic check instead of another instruction that may be ignored. We now do that in the website repository. GitHub Actions runs the type check, the tests and the build on every pull request and every push to main, for people and for agents. A failing check shows on the pull request. Deploys through Workers Builds are not gated on CI yet.
 
 ---
 
@@ -264,7 +264,7 @@
 
 # 45_issues_roadmap
 
-[Speaker F] We propose tracking work as GitHub issues. The CI gate comes first. The two-tab save finding gives us a concrete issue to investigate, alongside the Docker build and future store features.
+[Speaker F] We propose tracking work as GitHub issues. CI already runs on every pull request. The two-tab save finding gives us a concrete issue to investigate, alongside the Docker build and future store features.
 
 ---
 
@@ -276,4 +276,4 @@
 
 # 47_summary_qa
 
-[Speaker A · 9:30] We defined the requirements, compared designs and shipped a working storefront and builder. We verified the search and builder paths and documented a save limitation. Next we want a CI gate and a roadmap to track follow-up work. After that comes the logistics core, covering stock, orders and delivery tracking. Thank you.
+[Speaker A · 9:30] We defined the requirements, compared designs and shipped a working storefront and builder. We verified the search and builder paths and documented a save limitation. CI now runs on every pull request. Next we want a Docker image and a roadmap to track follow-up work. After that comes the logistics core, covering stock, orders and delivery tracking. Thank you.

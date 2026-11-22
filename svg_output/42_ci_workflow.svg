@@ -4,9 +4,7 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">06  Evolution · Agents</text>
-    <path d="M 980.2 49.0 L 1216.3 47.1 L 1216.3 75.1 L 979.1 72.8 Z" stroke-linejoin="round" fill="none" stroke="#B9B2A6" stroke-width="1.5"/>
-    <text x="1098" y="66" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14" fill="#B9B2A6" text-anchor="middle">Proposed · not yet in repo</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">next: CI checks every agent pull request</text>
+        <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">CI checks every pull request</text>
     <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">turn corrections into checks first</text>
   </g>
   <g id="p17-step-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="64 176 270 48" fill="#2B2926" stroke="none">
@@ -29,18 +27,18 @@
   </g>
   <g id="code-ci" data-pptx-bounds="60 244 724 392">
     <rect x="64" y="248" width="716" height="384" fill="#2B2926"/>
-    <text x="88" y="276" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="13" fill="#A39E96">.github/workflows/ci.yml</text>
-    <rect x="64" y="550" width="716" height="24" fill="#8FA3B8" fill-opacity="0.12"/>
-    <rect x="64" y="550" width="4" height="24" fill="#8FA3B8"/>
-    <text x="88" y="320" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC"><tspan x="88" dy="0"><tspan fill="#8FA3B8">name:</tspan> CI</tspan><tspan x="88" dy="22.5"><tspan fill="#8FA3B8">on:</tspan> [pull_request, push]</tspan><tspan x="88" dy="22.5"><tspan fill="#8FA3B8">jobs:</tspan></tspan><tspan x="88" dy="22.5">  check:</tspan><tspan x="88" dy="22.5">    <tspan fill="#8FA3B8">runs-on:</tspan> ubuntu-latest</tspan><tspan x="88" dy="22.5">    <tspan fill="#8FA3B8">steps:</tspan></tspan><tspan x="88" dy="22.5">      - <tspan fill="#8FA3B8">uses:</tspan> actions/checkout@v4</tspan><tspan x="88" dy="22.5">      - <tspan fill="#8FA3B8">uses:</tspan> oven-sh/setup-bun@v2</tspan><tspan x="88" dy="22.5">      - <tspan fill="#8FA3B8">run:</tspan> bun install --frozen-lockfile</tspan><tspan x="88" dy="22.5">      - <tspan fill="#8FA3B8">run:</tspan> bun run check</tspan><tspan x="88" dy="22.5">      - <tspan fill="#8FA3B8">run:</tspan> bun test</tspan><tspan x="88" dy="22.5" font-weight="bold">      - <tspan fill="#8FA3B8">run:</tspan> bun run build</tspan></text>
+    <text x="88" y="276" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="13" fill="#A39E96">.github/workflows/ci.yml · simplified</text>
+    <rect x="64" y="563" width="716" height="22" fill="#8FA3B8" fill-opacity="0.12"/>
+    <rect x="64" y="563" width="4" height="22" fill="#8FA3B8"/>
+    <text x="88" y="320" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC"><tspan x="88" dy="0"><tspan fill="#8FA3B8">name:</tspan> CI</tspan><tspan x="88" dy="20"><tspan fill="#8FA3B8">on:</tspan></tspan><tspan x="88" dy="20">  <tspan fill="#8FA3B8">push:</tspan></tspan><tspan x="88" dy="20">    <tspan fill="#8FA3B8">branches:</tspan> [main]</tspan><tspan x="88" dy="20">  <tspan fill="#8FA3B8">pull_request:</tspan></tspan><tspan x="88" dy="20"><tspan fill="#8FA3B8">jobs:</tspan></tspan><tspan x="88" dy="20">  <tspan fill="#8FA3B8">check:</tspan></tspan><tspan x="88" dy="20">    <tspan fill="#8FA3B8">runs-on:</tspan> ubuntu-latest</tspan><tspan x="88" dy="20">    <tspan fill="#8FA3B8">steps:</tspan></tspan><tspan x="88" dy="20">      - <tspan fill="#8FA3B8">uses:</tspan> actions/checkout@v4</tspan><tspan x="88" dy="20">      - <tspan fill="#8FA3B8">uses:</tspan> oven-sh/setup-bun@v2</tspan><tspan x="88" dy="20">      - <tspan fill="#8FA3B8">run:</tspan> bun install --frozen-lockfile</tspan><tspan x="88" dy="20">      - <tspan fill="#8FA3B8">run:</tspan> bun run check</tspan><tspan x="88" dy="20">      - <tspan fill="#8FA3B8">run:</tspan> bun test</tspan><tspan x="88" dy="20">      - <tspan fill="#8FA3B8">run:</tspan> bun run build</tspan></text>
   </g>
   <g id="why-ci" data-pptx-bounds="816 244 400 392">
     <text x="816" y="276" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">Why</text>
     <path d="M 816 290 Q 1014.4 288.7 1216 290" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="2"/>
-    <text x="816" y="332" font-size="20" fill="#E8E4DC">A failing test <tspan font-weight="bold">blocks the merge</tspan></text>
-    <text x="816" y="392" font-size="19" fill="#E8E4DC">People and agents get the same checks</text>
-    <text x="816" y="452" font-size="19" fill="#E8E4DC">The PR carries test and UI evidence</text>
-    <text x="816" y="512" font-size="19" fill="#E8E4DC">Workers Builds deploys only<tspan x="816" dy="30">passing code</tspan></text>
+    <text x="816" y="332" font-size="20" fill="#E8E4DC">A failing check <tspan font-weight="bold">shows on</tspan><tspan x="816" dy="30"><tspan font-weight="bold">the pull request</tspan></tspan></text>
+    <text x="816" y="418" font-size="19" fill="#E8E4DC">People and agents get the same checks</text>
+    <text x="816" y="474" font-size="19" fill="#E8E4DC">It runs on every push to main too</text>
+    <text x="816" y="530" font-size="19" fill="#E8E4DC">Deploys are not gated on CI yet</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">42 / 47</text>

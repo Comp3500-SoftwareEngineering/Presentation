@@ -35,10 +35,7 @@
   </g>
   <g id="lane-doing" data-pptx-bounds="452 268 376 364">
     <path d="M 452.1 270.8 L 828.9 272.8 L 827.2 627.8 L 452.9 627.0 Z" stroke-linejoin="round" fill="#8FA3B8" fill-opacity="0.06" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="468" y="302" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">Up next · 1</text>
-    <path d="M 463.6 318.5 L 816.4 319.0 L 817.1 389.5 L 464.0 389.3 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="480" y="349" font-size="20" font-weight="bold" fill="#E8E4DC">CI workflow</text>
-    <text x="480" y="375" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="13" fill="#B9B2A6">infra · picked first</text>
+    <text x="468" y="302" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">Up next · 0</text>
   </g>
   <g id="lane-done" data-pptx-bounds="840 268 376 364">
     <path d="M 840.3 271.9 L 1215.5 271.5 L 1214.8 627.0 L 840.1 629.0 Z" stroke-linejoin="round" fill="none" stroke="#4A4642" stroke-width="1"/>
@@ -53,7 +50,7 @@
       <path d="M 852.4 492.6 L 1203.5 492.1 L 1203.8 541.0 L 851.4 541.2 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#4A4642" stroke-width="1"/>
       <text x="868" y="523">Custom PC builder</text>
       <path d="M 851.6 550.3 L 1203.9 549.8 L 1204.2 597.4 L 851.3 598.6 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#4A4642" stroke-width="1"/>
-      <text x="868" y="581">38 tests, 6 files</text>
+      <text x="868" y="581">38 tests and CI</text>
     </g>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
