@@ -5,44 +5,43 @@
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">02  Design · Architecture</text>
     <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">how the static storefront runs</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">Cloudflare serves the site and the browser runs the builder</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">Astro generates it, Cloudflare serves it and the browser runs it</text>
     <path d="M 843.2 58.2 L 872.9 58.2 L 872.5 71.1 L 845.1 73.1 Z" stroke-linejoin="round" fill="none" stroke="#E8E4DC" stroke-width="1.5"/>
     <text x="880" y="70" font-size="14" fill="#A39E96">Built</text>
     <path d="M 950.9 57.4 L 978.2 58.6 L 977.1 71.1 L 951.0 72.1 Z" stroke-linejoin="round" fill="none" stroke="#B9B2A6" stroke-width="1.5" stroke-dasharray="4,4"/>
     <text x="986" y="70" font-size="14" fill="#A39E96">Planned</text>
   </g>
-  <g id="diagram" data-pptx-bounds="64 196 1152 440">
-
-    <rect x="74" y="221" width="310" height="130" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="229.0" y="251" font-size="24" fill="#E8E4DC" text-anchor="middle">Cloudflare Workers</text>
-    <text x="229.0" y="278" font-size="17" fill="#B9B2A6" text-anchor="middle">Serves the static Astro build</text>
-    <text x="229.0" y="302" font-size="17" fill="#B9B2A6" text-anchor="middle">HTML, scripts and assets</text>
-    <rect x="555" y="221" width="610" height="130" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="860.0" y="251" font-size="24" fill="#E8E4DC" text-anchor="middle">Browser · Astro pages</text>
-    <text x="860.0" y="278" font-size="17" fill="#B9B2A6" text-anchor="middle">Catalogue, product details and PC Builder</text>
-    <text x="860.0" y="302" font-size="17" fill="#B9B2A6" text-anchor="middle">Desktop and mobile</text>
-    <path d="M 384 286 L 555 286" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 546.0 281.0 L 555 286 L 546.0 291.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="470" y="268" font-size="17" fill="#E8E4DC" text-anchor="middle">static files</text>
-    <rect x="555" y="412" width="610" height="88" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="860.0" y="442" font-size="24" fill="#E8E4DC" text-anchor="middle">Browser logic</text>
-    <text x="860.0" y="469" font-size="17" fill="#B9B2A6" text-anchor="middle">Search, filters and compatibility checks</text>
-    <path d="M 860 351 L 860 412" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 865.0 403.0 L 860 412 L 855.0 403.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <rect x="555" y="558" width="270" height="76" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="690.0" y="603.0" font-size="24" fill="#E8E4DC" text-anchor="middle">Static product data</text>
-    <rect x="895" y="558" width="270" height="76" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="1030.0" y="603.0" font-size="24" fill="#E8E4DC" text-anchor="middle">Browser localStorage</text>
-    <path d="M 700 500 L 700 558" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 705.0 549.0 L 700 558 L 695.0 549.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 1020 500 L 1020 558" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 1025.0 549.0 L 1020 558 L 1015.0 549.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="688" y="539" font-size="17" fill="#B9B2A6" text-anchor="end">reads catalogue</text>
-    <text x="1034" y="539" font-size="17" fill="#B9B2A6" text-anchor="start">saves / restores builds</text>
-    <rect x="74" y="431" width="310" height="130" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6"/>
-    <text x="229.0" y="461" font-size="24" fill="#E8E4DC" text-anchor="middle">Planned services</text>
-    <text x="229.0" y="488" font-size="17" fill="#B9B2A6" text-anchor="middle">API and database</text>
-    <text x="229.0" y="512" font-size="17" fill="#B9B2A6" text-anchor="middle">Payments and delivery</text>
+  <g id="diagram" data-pptx-bounds="64 180 1152 475">
+    <rect x="72" y="226" width="252" height="114" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="198.0" y="256" font-size="24" fill="#E8E4DC" text-anchor="middle">Astro build</text>
+    <text x="198.0" y="283" font-size="17" fill="#B9B2A6" text-anchor="middle">Generates static files</text>
+    <text x="198.0" y="307" font-size="17" fill="#B9B2A6" text-anchor="middle">HTML, JS and assets</text>
+    <rect x="408" y="226" width="232" height="114" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="524.0" y="256" font-size="24" fill="#E8E4DC" text-anchor="middle">Cloudflare</text>
+    <text x="524.0" y="283" font-size="17" fill="#B9B2A6" text-anchor="middle">Serves static files</text>
+    <rect x="724" y="207" width="480" height="156" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="964.0" y="237" font-size="24" fill="#E8E4DC" text-anchor="middle">Browser</text>
+    <text x="964.0" y="264" font-size="17" fill="#B9B2A6" text-anchor="middle">Search, filters and compatibility checks</text>
+    <text x="964.0" y="288" font-size="17" fill="#B9B2A6" text-anchor="middle">Catalogue, detail pages and PC Builder</text>
+    <text x="964.0" y="312" font-size="17" fill="#B9B2A6" text-anchor="middle">Desktop and mobile</text>
+    <path d="M 324 283 L 408 283" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 399.0 278.0 L 408 283 L 399.0 288.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 640 283 L 724 283" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 715.0 278.0 L 724 283 L 715.0 288.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <rect x="724" y="441" width="228" height="97" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="838.0" y="471" font-size="24" fill="#E8E4DC" text-anchor="middle">Product catalogue</text>
+    <text x="838.0" y="498" font-size="17" fill="#B9B2A6" text-anchor="middle">Static product data</text>
+    <rect x="976" y="441" width="228" height="97" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="1090.0" y="471" font-size="24" fill="#E8E4DC" text-anchor="middle">Local storage</text>
+    <text x="1090.0" y="498" font-size="17" fill="#B9B2A6" text-anchor="middle">Save and restore builds</text>
+    <path d="M 838 363 L 838 441" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 843.0 432.0 L 838 441 L 833.0 432.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 1090 363 L 1090 441" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 1095.0 432.0 L 1090 441 L 1085.0 432.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <rect x="72" y="411" width="568" height="127" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <text x="356.0" y="441" font-size="24" fill="#E8E4DC" text-anchor="middle">Planned services</text>
+    <text x="356.0" y="468" font-size="17" fill="#B9B2A6" text-anchor="middle">Orders and stock</text>
+    <text x="356.0" y="492" font-size="17" fill="#B9B2A6" text-anchor="middle">Payments and delivery</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">11 / 47</text>

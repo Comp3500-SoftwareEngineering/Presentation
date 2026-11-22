@@ -1,1 +1,1 @@
-[Speaker D] Open website.ummit.workers.dev/build/. Choose a category, filter the options and select a part. The builder evaluates compatibility. If a warning appears, try another part and check again. Review the selected parts and total.
+[Speaker D] Open website.ummit.workers.dev/build/. Select parts and review any compatibility feedback. Continue editing to change parts, or open View summary to see the selected parts and total. The warning in our live example leaves both parts selected and the summary available.

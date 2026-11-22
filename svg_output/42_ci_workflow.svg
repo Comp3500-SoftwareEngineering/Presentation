@@ -5,7 +5,7 @@
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">06  Evolution · Agents</text>
         <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">CI checks every pull request</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">turn corrections into checks first</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">installs, checks types, tests and builds on PRs and main</text>
   </g>
   <g id="p17-step-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="64 176 270 48" fill="#2B2926" stroke="none">
 <path d="M 64 176 L 310 176 L 334 200 L 310 224 L 64 224 L 88 200 Z"/>
@@ -38,7 +38,7 @@
     <text x="816" y="332" font-size="20" fill="#E8E4DC">A failing check <tspan font-weight="bold">shows on</tspan><tspan x="816" dy="30"><tspan font-weight="bold">the pull request</tspan></tspan></text>
     <text x="816" y="418" font-size="19" fill="#E8E4DC">People and agents get the same checks</text>
     <text x="816" y="474" font-size="19" fill="#E8E4DC">It runs on every push to main too</text>
-    <text x="816" y="530" font-size="19" fill="#E8E4DC">Deploys are not gated on CI yet</text>
+    <text x="816" y="530" font-size="19" fill="#E8E4DC">Cloudflare builds and deploys main</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">42 / 47</text>

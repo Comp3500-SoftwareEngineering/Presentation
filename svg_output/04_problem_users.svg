@@ -24,7 +24,7 @@
   </g>
   <g id="logistics-link" data-pptx-bounds="64 560 1152 84">
     <path d="M 64 566 Q 640 564.6 1216 566" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
-    <text x="64" y="604" font-size="20" fill="#E8E4DC">The storefront is the customer-facing entry point of the logistics flow.<tspan x="64" dy="30">A shopper browses and orders, then stock, dispatch and delivery tracking follow.</tspan></text>
+    <text x="64" y="604" font-size="20" fill="#E8E4DC">Live scope: catalogue, product pages and PC Builder.<tspan x="64" dy="30">Planned: ordering, stock, payments and delivery.</tspan></text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">04 / 47</text>

@@ -1,1 +1,1 @@
-[Speaker D] These screenshots are the offline backup. The builder image shows the socket warning we reproduced in Chromium with the website snapshot.
+[Speaker D] The live Builder keeps both selected parts when the socket check flags an AM5 CPU and an LGA1700 board. The selected parts total HK$ 4,598 in both the picker and summary. The other screenshots show the live catalogue, product detail and mobile home.

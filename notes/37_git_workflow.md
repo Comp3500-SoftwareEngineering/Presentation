@@ -1,1 +1,1 @@
-[Speaker F] We branch, rebase and resolve conflicts on the branch, then open a pull request. We can attach the test result during review so reviewers can see what behaviour the change protects.
+[Speaker F] Website PR #4 is our example of a feature workflow. It shows the Builder branch, commit, rebase, push, review and merge into main.

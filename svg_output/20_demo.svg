@@ -5,37 +5,38 @@
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">03  Implementation · Live demo</text>
     <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">build a PC, step by step</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">follow the live demo in the PC Builder</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">choose parts, check feedback and decide what to do next</text>
   </g>
-  <g id="diagram" data-pptx-bounds="64 196 1152 440">
-
-    <rect x="90" y="257" width="200" height="70" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="190.0" y="299.0" font-size="20" fill="#E8E4DC" text-anchor="middle">Choose category</text>
-    <rect x="330" y="257" width="185" height="70" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="422.5" y="299.0" font-size="24" fill="#E8E4DC" text-anchor="middle">Filter parts</text>
-    <rect x="555" y="257" width="190" height="70" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="650.0" y="299.0" font-size="24" fill="#E8E4DC" text-anchor="middle">Select part</text>
-    <rect x="785" y="257" width="245" height="70" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="907.5" y="299.0" font-size="20" fill="#E8E4DC" text-anchor="middle">Check compatibility</text>
-    <path d="M 290 292 L 330 292" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 321.0 287.0 L 330 292 L 321.0 297.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 515 292 L 555 292" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 546.0 287.0 L 555 292 L 546.0 297.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 745 292 L 785 292" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 776.0 287.0 L 785 292 L 776.0 297.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 907 327 L 907 374" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 912.0 365.0 L 907 374 L 902.0 365.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 907 374 L 1004 423 L 907 472 L 810 423 L 907 374" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="907" y="430" font-size="20" fill="#E8E4DC" text-anchor="middle">Warnings?</text>
-    <path d="M 810 423 L 650 423 L 650 327" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 645.0 336.0 L 650 327 L 655.0 336.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="730" y="405" font-size="17" fill="#E8E4DC" text-anchor="middle">Yes · change a part</text>
-    <path d="M 907 472 L 907 510" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <path d="M 912.0 501.0 L 907 510 L 902.0 501.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="931" y="495" font-size="17" fill="#B9B2A6" text-anchor="start">No</text>
-    <rect x="780" y="510" width="255" height="72" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="907.5" y="553.0" font-size="20" fill="#E8E4DC" text-anchor="middle">Review build and total</text>
-    <text x="100" y="565" font-size="24" fill="#8FA3B8" text-anchor="start">website.ummit.workers.dev/build/</text>
+  <g id="diagram" data-pptx-bounds="64 180 1152 475">
+    <rect x="72" y="221" width="200" height="64" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="172.0" y="260.0" font-size="24" fill="#E8E4DC" text-anchor="middle">Choose category</text>
+    <rect x="300" y="221" width="190" height="64" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="395.0" y="260.0" font-size="24" fill="#E8E4DC" text-anchor="middle">Filter parts</text>
+    <rect x="518" y="221" width="190" height="64" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="613.0" y="260.0" font-size="24" fill="#E8E4DC" text-anchor="middle">Select part</text>
+    <rect x="736" y="221" width="345" height="64" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="908.5" y="260.0" font-size="24" fill="#E8E4DC" text-anchor="middle">Check compatibility</text>
+    <path d="M 272 253 L 300 253" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 291.0 248.0 L 300 253 L 291.0 258.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 490 253 L 518 253" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 509.0 248.0 L 518 253 L 509.0 258.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 708 253 L 736 253" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 727.0 248.0 L 736 253 L 727.0 258.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="72" y="345" font-size="17" fill="#D9A3A3" text-anchor="start">A socket warning keeps both parts selected.</text>
+    <path d="M 909 285 L 909 333" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 914.0 324.0 L 909 333 L 904.0 324.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 909 333 L 1081 387 L 909 441 L 737 387 L 909 333" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="909" y="381" font-size="17" fill="#E8E4DC" text-anchor="middle">What does the shopper</text>
+    <text x="909" y="402" font-size="17" fill="#E8E4DC" text-anchor="middle">do next?</text>
+    <path d="M 737 387 L 609 387 L 609 285" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 604.0 294.0 L 609 285 L 614.0 294.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="681" y="414" font-size="17" fill="#E8E4DC" text-anchor="middle">Continue editing</text>
+    <path d="M 909 441 L 909 491" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <path d="M 914.0 482.0 L 909 491 L 904.0 482.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="1000" y="474" font-size="17" fill="#E8E4DC" text-anchor="middle">View summary</text>
+    <rect x="745" y="491" width="328" height="67" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
+    <text x="909.0" y="531.5" font-size="24" fill="#E8E4DC" text-anchor="middle">Review parts and total</text>
+    <a href="https://website.ummit.workers.dev/build/"><text x="72" y="604" font-size="24" fill="#8FA3B8" text-anchor="start">https://website.ummit.workers.dev/build/</text></a>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">20 / 47</text>

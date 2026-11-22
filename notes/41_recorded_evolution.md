@@ -1,1 +1,1 @@
-[Speaker F] Git history records the first catalogue, interface and filter updates, and the custom PC Builder. Release v0.1.0 included share and save regression work. GitHub Actions was added afterwards.
+[Speaker F] The Git history records the catalogue, interface changes, PC Builder, v0.1.0 and the introduction of the GitHub Actions workflow. Deployment runs through Cloudflare Workers Builds.

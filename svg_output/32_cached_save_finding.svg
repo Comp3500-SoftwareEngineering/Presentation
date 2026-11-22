@@ -39,7 +39,7 @@
     <text x="670" y="464" font-size="20" fill="#E8E4DC" font-weight="bold">Tab B overwrites Tab A’s build.</text>
   </g>
   <g id="finding" data-pptx-bounds="64 536 1152 108">
-    <text x="64" y="573" font-size="20" fill="#B9B2A6" font-weight="bold">This test passes when it reproduces the bug. This is a known finding.</text>
+    <text x="64" y="573" font-size="20" fill="#B9B2A6" font-weight="bold">Simulated finding: the assertion expects the stale-write overwrite.</text>
     <text x="64" y="631" font-size="14" fill="#A39E96" font-family="Comic Shanns Mono, Consolas, Courier New, monospace">tests/build-session.interleavings.test.mjs</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">

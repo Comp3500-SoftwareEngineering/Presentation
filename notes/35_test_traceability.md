@@ -1,1 +1,1 @@
-[Speaker E] This V-model view links requirements to tests. Catalogue and browser navigation tests cover search and category filters. Builder and share-link tests cover compatibility and encoded builds. Browser tests cover mobile layout at multiple viewport widths.
+[Speaker E] Each row pairs a user story with evidence. The compatibility test checks the socket mismatch rule. The live example separately shows that both parts stay selected, the warning appears and View summary opens with the total.

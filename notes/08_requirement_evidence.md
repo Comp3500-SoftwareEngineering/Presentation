@@ -1,1 +1,1 @@
-[Speaker B] Each requirement has a test that checks it. Finding a product is checked by search tests for spelling, word order and Chinese terms. Product URLs are checked by a test for unique slugs. Using a phone is checked in the browser at four widths, for overflow and touch targets. Thirty-eight tests pass.
+[Speaker B] Bun tests exercise model variants, supported brand aliases and unique product slugs. The recorded Bun suite passed 38 tests. Separate browser checks exercise layout and touch targets at four widths.

@@ -13,7 +13,7 @@
     <text x="950" y="224" font-size="15" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">SCOPE</text>
     <path d="M 64 240 Q 640.4 240.4 1216 240" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="2"/>
     <text x="80" y="298" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">Find a product</text>
-    <text x="430" y="298" font-size="20" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Spelling, word order, Chinese terms</text>
+    <text x="430" y="298" font-size="20" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Model variants and supported aliases</text>
     <text x="950" y="298" font-size="20" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Search logic</text>
     <path d="M 64 340 Q 639.6 340.4 1216 340" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
     <text x="80" y="398" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">Product URLs</text>
@@ -23,7 +23,7 @@
     <text x="80" y="498" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">Use a phone</text>
     <text x="430" y="498" font-size="20" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Widths, overflow, touch targets</text>
     <text x="950" y="498" font-size="20" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Browser</text>
-    <text x="64" y="618" font-size="14" fill="#A39E96">bun test: 38 pass. Browser checks run at 320, 390, 768 and 1440 px.</text>
+    <text x="64" y="618" font-size="14" fill="#A39E96">Bun suite: 38 pass. Separate browser checks at 320, 390, 768 and 1440 px.</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">08 / 47</text>

@@ -1,1 +1,1 @@
-[Speaker C] When the shopper changes a picker filter, the browser calls filterParts with parts for the active category and the filter settings. With compatible-only enabled, filterOptions further narrows the results against the active build. The page then updates the visible list.
+[Speaker C] The picker calls filterParts and receives the filtered list. Compatible only calls filterOptions with the active slot, build and filtered list. Show all parts keeps that list and marks fitting options. The picker updates the visible rows and Parts count in either mode.

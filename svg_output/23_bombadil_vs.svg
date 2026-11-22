@@ -13,7 +13,7 @@
     <text x="92" y="248" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">Example-based, like Playwright</text>
     <text x="692" y="248" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">Property-based, like Bombadil</text>
     <text x="92" y="300" font-size="20" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Click Build, pick a CPU,<tspan x="92" dy="30">expect a total of HK$ 1,399.</tspan><tspan x="92" dy="30"> </tspan><tspan x="92" dy="30">One path, written by a person.</tspan><tspan x="92" dy="30">It finds only what they thought of.</tspan></text>
-    <text x="692" y="300" font-size="20" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Whatever the user does,<tspan x="692" dy="30">the total equals the sum of the lines.</tspan><tspan x="692" dy="30"> </tspan><tspan x="692" dy="30">Thousands of paths, no script.</tspan><tspan x="692" dy="30">It finds what nobody thought of.</tspan></text>
+    <text x="692" y="300" font-size="20" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Whatever the user does,<tspan x="692" dy="30">the total equals the sum of the lines.</tspan><tspan x="692" dy="30"> </tspan><tspan x="692" dy="30">Random actions and property checks.</tspan><tspan x="692" dy="30">It finds what nobody thought of.</tspan></text>
     <path d="M 112 478 Q 179.75 474.0 248 470" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1.5"/>
     <path d="M 248 470 Q 313.5 477.8 380 486" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1.5"/>
     <path d="M 380 486 Q 449.5 479.4 520 474" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1.5"/>
@@ -42,7 +42,7 @@
     <circle cx="700" cy="480" r="6" fill="#8FA3B8"/>
   </g>
   <g id="scale" data-pptx-bounds="64 540 1152 60">
-    <text x="64" y="566" font-size="20" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">Our site has 32 products and 390,625 possible builds, so nobody can write every path.</text>
+    <text x="64" y="566" font-size="20" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">390,625 quantity-one configurations (5⁸), including empty slots.</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">23 / 47</text>

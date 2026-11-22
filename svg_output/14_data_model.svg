@@ -17,14 +17,14 @@
     <text x="564.0" y="295" font-size="24" fill="#E8E4DC" text-anchor="middle">Build</text>
     <text x="564.0" y="322" font-size="17" fill="#B9B2A6" text-anchor="middle">id, name: string</text>
     <text x="564.0" y="346" font-size="17" fill="#B9B2A6" text-anchor="middle">parts: BuildParts</text>
-    <text x="564.0" y="370" font-size="17" fill="#B9B2A6" text-anchor="middle">0 or 1 part per category</text>
+    <text x="564.0" y="370" font-size="17" fill="#B9B2A6" text-anchor="middle">0..8 selected parts</text>
     <rect x="828" y="277" width="290" height="109" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
     <text x="973.0" y="307" font-size="24" fill="#E8E4DC" text-anchor="middle">BuildPart</text>
     <text x="973.0" y="334" font-size="17" fill="#B9B2A6" text-anchor="middle">slug: string</text>
     <text x="973.0" y="358" font-size="17" fill="#B9B2A6" text-anchor="middle">quantity: number</text>
     <path d="M 326 333 L 414 333" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
     <path d="M 405.0 328.0 L 414 333 L 405.0 338.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="370" y="318" font-size="17" fill="#E8E4DC" text-anchor="middle">holds</text>
+    <text x="370" y="318" font-size="17" fill="#E8E4DC" text-anchor="middle">1..*</text>
     <path d="M 714 333 L 828 333" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
     <path d="M 819.0 328.0 L 828 333 L 819.0 338.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
     <text x="771" y="318" font-size="17" fill="#E8E4DC" text-anchor="middle">contains</text>
@@ -39,7 +39,7 @@
     <text x="564.0" y="575" font-size="17" fill="#B9B2A6" text-anchor="middle">wattage?, formFactor?</text>
     <path d="M 973 386 L 973 481" fill="none" stroke="#8FA3B8" stroke-width="1.5" stroke-dasharray="6 6"/>
     <path d="M 978.0 472.0 L 973 481 L 968.0 472.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="991" y="441" font-size="17" fill="#B9B2A6" text-anchor="start">looks up by slug</text>
+    <text x="991" y="441" font-size="17" fill="#B9B2A6" text-anchor="start">lookup by slot and slug</text>
     <path d="M 828 549 L 714 549" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
     <path d="M 723.0 554.0 L 714 549 L 723.0 544.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
     <text x="771" y="533" font-size="17" fill="#E8E4DC" text-anchor="middle">0..1</text>

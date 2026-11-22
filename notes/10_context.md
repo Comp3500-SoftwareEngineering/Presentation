@@ -1,1 +1,1 @@
-[Speaker C] The shopper uses the PC parts storefront, which Cloudflare Workers hosts. The storefront includes browsing, search, filters and the PC Builder. Payments and delivery are planned integrations.
+[Speaker C] The shopper uses the storefront, which Cloudflare Workers hosts. Today they can browse, search, filter and build a PC. Ordering, stock, payments and delivery are planned.

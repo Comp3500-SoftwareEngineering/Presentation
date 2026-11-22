@@ -1,1 +1,1 @@
-[Speaker D · 3:30] BuildState stores the active build ID and a list of builds. Each build can hold one part per category. A BuildPart stores a quantity and a slug that the builder uses to find the Product. Products may include ProductMatch fields for compatibility checks.
+[Speaker D · 3:30] BuildState always has at least one build. A build has up to eight selected slots, one per category. A BuildPart stores its quantity and slug. Product lookup uses both the slot and slug, and ProductMatch supplies compatibility facts.
