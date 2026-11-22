@@ -22,6 +22,10 @@ printf '%s%s│  Group 56 deck build                         │%s\n' "$B" "$M" 
 printf '%s%s╰──────────────────────────────────────────────╯%s\n' "$B" "$M" "$Z"
 SLIDES=$(ls svg_output/*.svg | wc -l); NOTES=$(grep -c '^# ' notes/total.md)
 info "Source has ${B}$SLIDES${Z} slides in svg_output/ and ${B}$NOTES${Z} note sections in notes/total.md."
+LAST=$(find svg_output images notes/total.md design_spec.md spec_lock.md -type f -printf '%T@ %p\n' | sort -n | tail -1)
+LAST_T=${LAST%%.*}; LAST_F=${LAST#* }; AGE=$(( $(date +%s) - LAST_T ))
+if [ $AGE -lt 60 ]; then AGO="${AGE}s ago"; elif [ $AGE -lt 3600 ]; then AGO="$((AGE/60)) min ago"; elif [ $AGE -lt 86400 ]; then AGO="$((AGE/3600)) h ago"; else AGO="$((AGE/86400)) days ago"; fi
+info "Newest source file is ${B}$LAST_F${Z}, changed at ${B}$(date -d @"$LAST_T" '+%H:%M:%S on %d %b')${Z}, $AGO."
 P=~/tools/ppt-master/.venv/bin/python; S=~/.claude/skills/ppt-master/scripts
 [ -x "$P" ] || fail "The ppt-master venv is missing at $P"
 [ -d "$S" ] || fail "The ppt-master skill is missing at $S"
