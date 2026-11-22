@@ -4,26 +4,51 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Group 56's slides for the COMP 3500SEF (Software Engineering, HKMU, lecture group L03) progress review. It's a 10-minute talk with all members on stage. The deliverable is `Group56_Progress_Review.pptx`; the group leader uploads it to the SE03 form at least 24 h before the lecture.
+Group 56's slides for the COMP 3500SEF (Software Engineering, HKMU, lecture group L03) progress review on 23 Nov 2026, with all members on stage. The deliverable is `Group56_Progress_Review.pptx` (40 slides); the group leader uploads it to the SE03 form at least 24 h before the lecture. A PDF copy is public at https://drive.lamkin.me/Group56_Progress_Review.pdf.
 
-The repo root is a [ppt-master](~/tools/ppt-master) project. `svg_output/*.svg` (one file per slide) and `notes/total.md` are the source. Everything else is generated or reference material. The `README.md` describes the ppt-master directory layout.
+The repo root is a [ppt-master](~/tools/ppt-master) project. `svg_output/*.svg` (one file per slide) and `notes/total.md` are the source. Everything else is generated or reference material.
 
 The deck presents a separate repo, `../website` (Astro + UnoCSS + Bun storefront, live at https://website.ummit.workers.dev/). That repo changes quickly. Before you change any number on a slide (tests, commits, PRs, releases), re-check it there with `bun test`, `git log --oneline main | wc -l`, `gh pr list --state all` and `gh release list`. Mark anything not in that repo yet as "Proposed · not yet in repo".
 
 ## Commands
 
 ```bash
-./build.sh                                   # full rebuild: check → split notes → finalize → export → copy → embed fonts
-rsvg-convert -w 1280 svg_output/22_testing.svg -o /tmp/22.png   # preview one slide with the real fonts
+./build.sh                                   # full rebuild: clean → check → split notes → finalize → export → copy → embed fonts → PDF
+rsvg-convert -w 1280 svg_output/22_testing_map.svg -o /tmp/preview.png   # preview one slide with the real fonts
+cf r2 objects put Group56_Progress_Review.pdf --bucket-name drive --file Group56_Progress_Review.pdf --content-type application/pdf   # publish the PDF
 ```
 
-- `build.sh` runs the ppt-master scripts with `~/tools/ppt-master/.venv/bin/python` (not the system python).
+- `build.sh` runs the ppt-master scripts with `~/tools/ppt-master/.venv/bin/python` (not the system python). It deletes `exports/`, `svg_final/`, `validation/` and the old split notes first, so a renamed or dropped slide leaves nothing behind.
 - The quality checker must run with `--json`. Without it, `svg_to_pptx.py` treats the report as stale, refuses to export, and the old export gets copied instead. `build.sh` already passes `--json`.
 - `embed_font.py` post-processes the exported PPTX in two steps:
   1. It widens every `wrap="none"` text box by 25%. LibreOffice, Canva and Keynote wrap those boxes anyway; PowerPoint is unaffected.
   2. It embeds the TTFs from `fonts/`.
   Run it only on a fresh export, because running it twice widens the boxes twice.
 - **Preview with `rsvg-convert`, not LibreOffice.** Even after widening, LibreOffice renders differ from PowerPoint. Use LibreOffice (`soffice --headless --convert-to pdf`) only to confirm that the pptx opens and the images appear.
+- The per-slide files `notes/NN_name.md` are generated from `notes/total.md` by every build, but they stay tracked. Edit `total.md` only.
+- Inserting, dropping or reordering a slide renumbers everything. See `.claude/rules/deck-authoring.md` for the checklist.
+
+## Team contributions
+
+Four members each have a tag that marks the deck after their work was merged in:
+
+| Tag | Member | Deck after merge |
+|---|---|---|
+| `v1-ummit` | UmmIt | 26 slides, before any PR |
+| `v2-ryanchau` | Ryan Chau (PR #1) | 35 slides |
+| `v3-ericli0408` | Ericli0408 (PR #3) | 38 slides |
+| `v4-sideman759` | sideman759 (PR #4) | 40 slides |
+
+PR #2 was pushed by mistake; it is the same work as #3, so ignore it.
+
+Members send their work as a zip or pptx in a PR. Handle one PR at a time and never batch:
+
+1. Unzip into a separate folder under `/tmp`, never inside the repo. Show the user what changed and wait for their go-ahead. Draw before and after slides side by side, because a text diff is hard for them to read.
+2. Merge the content into the deck with a three-way merge against the `v1-ummit` slides: only the member's own changes go onto the current slides, with no extra rewriting. Footers are the only expected difference, so strip page numbers before comparing.
+3. Add, don't replace. Keep our slide and add theirs as a new page, unless the user says otherwise.
+4. Verify any new claim in `../website` first. Then rebuild, commit, and tag `vN-name` on that commit. Tag only after the content is in the deck, never before.
+5. Push only when the user asks. Moving a published tag means deleting it on the remote and pushing it again, without `--force`.
+6. Leave an approving review that says LGTM, with a short comment on what was merged, on the PR. An approve is a public statement of approval, so write it only after the user has agreed to the merge.
 
 ## Conventions
 
@@ -31,3 +56,4 @@ rsvg-convert -w 1280 svg_output/22_testing.svg -o /tmp/22.png   # preview one sl
 - Do not mention who did what, or anyone's workload, on slides or in notes.
 - Plain English, no em dashes, no slogans. Don't claim anything you haven't verified in `../website`.
 - Ask before redesigning. Content and style changes go through the user.
+- References for talks and videos go in `sources/references.md`, not in speaker notes. Notes are read aloud.
