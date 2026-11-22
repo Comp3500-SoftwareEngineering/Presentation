@@ -1,1 +1,0 @@
-[Speaker A · 9:30] To sum up, we have built the requirements, the design, a working store with thirty-two parts, a custom PC builder, and our first release. Thirty-eight tests, random UI testing and exhaustive checks back it up. Next come the CI gate, Docker, an issues board, and then the cart, API and payments. Thank you. We are happy to take your questions.

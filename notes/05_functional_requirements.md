@@ -1,1 +1,0 @@
-[Speaker B] We wrote our functional requirements as user stories, using the template you see at the top. There are five. Shoppers see new arrivals first. Builders can filter by category. Search accepts any spelling or Chinese. Every product has its own detail page. And the store fits a phone screen. Every feature we built comes from one of these stories.

@@ -1,1 +1,0 @@
-[Speaker D] Here is how a search works. The user types, maybe in full-width characters. We normalize the text: same character width, lowercase, symbols removed. Then every word in the query must match. The highlighted line is that rule. The grid then shows only the matches. The category filter on the right uses the same grid with a query parameter.

@@ -1,1 +1,0 @@
-[Speaker D] These four screens are live today: the home page, the catalogue with filter and search, the product detail page, and the mobile layout. Each one maps to a user story. If the Wi-Fi fails, we will present from these screenshots.

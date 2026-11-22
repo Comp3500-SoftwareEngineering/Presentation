@@ -1,4 +1,7 @@
 backup/
 live_preview/
 .~lock.*#
-final35/exports/
+exports/
+svg_final/
+validation/
+notes/[0-9]*.md

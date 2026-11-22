@@ -1,1 +1,0 @@
-[Speaker C] From the shopper's side, a search is two messages. The shopper enters search terms, and the storefront shows matching products. What happens inside was on the previous slide.
