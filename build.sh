@@ -21,9 +21,7 @@ printf '%s%s╭─────────────────────�
 printf '%s%s│  Group 56 deck build                         │%s\n' "$B" "$M" "$Z"
 printf '%s%s╰──────────────────────────────────────────────╯%s\n' "$B" "$M" "$Z"
 SLIDES=$(ls svg_output/*.svg | wc -l); NOTES=$(grep -c '^# ' notes/total.md)
-SUBJ=$(git log -1 --format='%s' 2>/dev/null); [ ${#SUBJ} -gt 56 ] && SUBJ="${SUBJ:0:55}..."
 info "Source has ${B}$SLIDES${Z} slides in svg_output/ and ${B}$NOTES${Z} note sections in notes/total.md."
-info "Commit $(git log -1 --format='%h' 2>/dev/null) $SUBJ, ${D}$(git status --short | wc -l) files uncommitted${Z}."
 P=~/tools/ppt-master/.venv/bin/python; S=~/.claude/skills/ppt-master/scripts
 [ -x "$P" ] || fail "The ppt-master venv is missing at $P"
 [ -d "$S" ] || fail "The ppt-master skill is missing at $S"
