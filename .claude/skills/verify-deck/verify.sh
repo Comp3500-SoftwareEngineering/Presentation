@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Verification helper for the Group 56 deck. Usage: verify.sh doctor|build|check|render N...|public|stop
+# Verification helper for the Group 56 deck. Usage: verify.sh doctor|build|check|style [dir]|tags|render N...|public|stop
 # Run from anywhere; it works on the repo that contains this skill. Evidence goes to $EVID (survives `stop`).
 set -uo pipefail
 ROOT="$(cd "$(dirname "$0")/../../.." && pwd)"; cd "$ROOT"
@@ -27,7 +27,7 @@ build() { # full rebuild from empty generated state. build.sh deletes exports/sv
   [ $rc -eq 0 ] && [ $FAILS -eq 0 ]
 }
 
-check() { # cross-checks that every count and number in the deck agrees
+check_counts() { # cross-checks that every count and number in the deck agrees
   mkdir -p "$EVID"
   python3 -I - "$PPTX" "$PDF" <<'PY' | tee "$EVID/check.txt"
 import re,sys,zipfile,pathlib,subprocess
@@ -66,6 +66,46 @@ print('RESULT','PASS' if not fails else f'{fails} FAILED'); sys.exit(1 if fails 
 PY
 }
 
+style() { # house style: palette, font sizes and the pink subtitle. Usage: verify.sh style [svg_dir]
+  python3 -I - "${1:-svg_output}" <<'PY' | tee -a "$EVID/check.txt"
+import re,sys,pathlib
+PALETTE={'#1F1D1B','#2B2926','#E8E4DC','#A39E96','#4A4642','#8FA3B8','#B9B2A6','#D9A3A3','#8A847B'}
+SIZES={'11','13','14','15','16','17','19','20','24','28','38','42','68','96','132'}
+fails=0; files=sorted(pathlib.Path(sys.argv[1]).glob('*.svg'))
+def report(name,bad,what):
+    global fails
+    if bad: fails+=1; print('FAIL ',what,'->',', '.join(f'{k}: {v}' for k,v in bad.items())[:220])
+    else: print('ok   ',what)
+colours={f.name:sorted({c.upper() for c in re.findall(r'(?:stroke|fill)="(#[0-9A-Fa-f]{6})"',f.read_text())}-PALETTE) for f in files}
+report('colour',{k:v for k,v in colours.items() if v},'every colour is in the palette')
+sizes={f.name:sorted(set(re.findall(r'font-size="([\d.]+)"',f.read_text()))-SIZES) for f in files}
+report('size',{k:v for k,v in sizes.items() if v},'every font size is one the deck already uses')
+sub={}
+for f in files:
+    m=re.search(r'<text x="64" y="156"[^>]*fill="(#\w+)"',f.read_text())
+    if m and m.group(1).upper()!='#D9A3A3': sub[f.name]=m.group(1)
+report('subtitle',sub,'every subtitle under a title is pink #D9A3A3')
+sys.exit(1 if fails else 0)
+PY
+}
+
+tags() { # each tag in the README table exists, is on master, and marks a deck with that many slides
+  python3 -I - <<'PY' | tee -a "$EVID/check.txt"
+import re,subprocess,pathlib,sys,os
+def git(*a): return subprocess.run(['git',*a],capture_output=True,text=True)
+fails=0; rows=re.findall(r'\| `(v\d-[\w-]+)` \|[^|]*\|[^|]*\| (\d+) \|',pathlib.Path(os.environ.get('README_FILE','README.md')).read_text())
+for tag,n in rows:
+    if git('rev-parse','-q','--verify',f'refs/tags/{tag}').returncode: print('FAIL ',f'{tag} does not exist'); fails+=1; continue
+    on=git('merge-base','--is-ancestor',f'{tag}^{{commit}}','HEAD').returncode==0
+    got=len([x for x in git('ls-tree','--name-only',f'{tag}^{{commit}}','svg_output/').stdout.split() if x.endswith('.svg')])
+    if on and got==int(n): print('ok   ',f'{tag} is on master and marks {got} slides')
+    else: fails+=1; print('FAIL ',f'{tag}: on master={on}, slides at the tag={got}, README says {n}')
+sys.exit(1 if fails else 0)
+PY
+}
+
+check() { check_counts; local a=$?; style; local b=$?; tags; local c=$?; [ $((a+b+c)) -eq 0 ]; }
+
 render() { # render slides by number with the real fonts: verify.sh render 22 23
   mkdir -p "$EVID"
   for n in "$@"; do f=$(ls svg_output/$(printf %02d "$n")_*.svg 2>/dev/null | head -1); [ -n "$f" ] || { bad "no slide $n"; continue; }
@@ -83,5 +123,5 @@ public() { # read-only: is the published PDF the same file as the local one?
 stop() { rmdir "$LOCK" 2>/dev/null && ok "released build lock" || ok "no lock to release"; ok "evidence kept in $EVID"; }
 
 cmd="${1:-}"; shift || true
-case "$cmd" in doctor) doctor;; build) build;; check) check;; render) render "$@";; public) public;; stop) stop;;
-  *) echo "usage: verify.sh doctor|build|check|render N...|public|stop"; exit 2;; esac
+case "$cmd" in doctor) doctor;; build) build;; check) check;; style) mkdir -p "$EVID"; style "$@";; tags) mkdir -p "$EVID"; tags;; render) render "$@";; public) public;; stop) stop;;
+  *) echo "usage: verify.sh doctor|build|check|style [dir]|tags|render N...|public|stop"; exit 2;; esac

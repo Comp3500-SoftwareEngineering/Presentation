@@ -55,6 +55,23 @@ Members send their work as a zip or pptx in a PR. Handle one PR at a time and ne
 5. Push only when the user asks. Moving a published tag means deleting it on the remote and pushing it again, without `--force`.
 6. Leave an approving review that says LGTM, with a short comment on what was merged, on the PR. An approve is a public statement of approval, so write it only after the user has agreed to the merge.
 
+## Rules and what enforces them
+
+When the user corrects you, fix the mistake, then add or tighten a row here. A rule with nothing enforcing it is a repeat waiting to happen, so move it up a level in the same change.
+
+| Rule | Enforced by |
+|---|---|
+| Slide count, numbering, footers, notes, pptx and PDF all agree | `verify.sh check` (counts) |
+| Only the palette colours and the font sizes the deck already uses; every subtitle pink | `verify.sh style`, part of `check` |
+| A tag is on master and marks the slide count in the README table | `verify.sh tags`, part of `check` |
+| No stale notes or generated files after a rename or drop | `build.sh` clears them first |
+| The published PDF matches the local one | `verify.sh public`, read-only |
+| Warning and slide counts in messages are computed, never typed | `build.sh` and `verify.sh` compute them |
+| One PR at a time, and ask before merging or tagging | Nothing. GitHub branch protection could enforce it |
+| Small cards use hand-drawn borders, flat panels only for code | Nothing. Code panels look the same to a linter |
+| Do not commit or push unless asked, and never publish to verify | The harness asks for permission on push. Nothing else |
+| Check numbers on slides against `../website` | Nothing |
+
 ## Conventions
 
 - Commit regularly: after each finished change, make one-line conventional commits (`feat: …`, `fix: …`, `docs: …`, `chore: …`). Never push unless asked.
