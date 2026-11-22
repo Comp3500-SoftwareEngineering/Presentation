@@ -28,7 +28,7 @@
     <text x="468" y="320" font-size="20" fill="#E8E4DC">38 tests pass<tspan x="468" dy="30">Random UI clicks (Bombadil)</tspan><tspan x="468" dy="30">Every share link, all parts</tspan><tspan x="468" dy="30">4 screen widths</tspan></text>
   </g>
   <g id="next-list" data-pptx-bounds="788 288 428 180">
-    <text x="824" y="320" font-size="20" fill="#E8E4DC">CI gate on every PR<tspan x="824" dy="30">Docker image</tspan><tspan x="824" dy="30">Issues board</tspan><tspan x="824" dy="30">Cart, API, payments</tspan></text>
+    <text x="824" y="320" font-size="20" fill="#E8E4DC">CI gate on every PR<tspan x="824" dy="30">Docker image</tspan><tspan x="824" dy="30">Issues board</tspan><tspan x="824" dy="30">Cart, API, payments</tspan><tspan x="824" dy="30">Stock, orders, delivery tracking</tspan></text>
   </g>
   <g id="closing" data-pptx-bounds="64 492 1152 140">
     <path d="M 64 496 Q 632.8 495.7 1216 496" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>

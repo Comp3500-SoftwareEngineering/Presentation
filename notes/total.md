@@ -1,6 +1,6 @@
 # 01_cover
 
-[Speaker A · 0:00] Good morning. We are Group 56. Here is how we designed, built and tested our PC parts storefront.
+[Speaker A · 0:00] Good morning. We are Group 56. Our group topic is the Logistics Management System, and we present its first part, a PC parts storefront. Here is how we designed, built and tested it.
 
 ---
 
@@ -18,7 +18,7 @@
 
 # 04_problem_users
 
-[Speaker B · 0:30] Our users are first-time PC builders, people upgrading a part, and Hong Kong shoppers. Product specs are scattered across shops, and model names vary in spacing and character width. We brought thirty-two parts in eight categories into one catalogue. Search also supports selected Traditional Chinese brand keywords.
+[Speaker B · 0:30] Our users are first-time PC builders, people upgrading a part, and Hong Kong shoppers. Product specs are scattered across shops, and model names vary in spacing and character width. We brought thirty-two parts in eight categories into one catalogue. Search also supports selected Traditional Chinese brand keywords. The storefront is the customer-facing entry point of the logistics flow. A shopper browses and orders, then stock, dispatch and delivery tracking follow.
 
 ---
 
@@ -60,7 +60,7 @@
 
 # 11_architecture
 
-[Speaker C · 2:00] We adapted the five-zone layout from Assignment 1. Browsers load the static storefront from Cloudflare. The API, database, payments and delivery integrations are planned. Tests are reviewed before merging. Cloudflare automatically builds and deploys from main.
+[Speaker C · 2:00] We adapted the five-zone layout from Assignment 1. Browsers load the static storefront from Cloudflare. The API, database, payments and delivery integrations are planned. They make up the logistics core of the next phase, covering stock, orders and delivery tracking. Tests are reviewed before merging. Cloudflare automatically builds and deploys from main.
 
 ---
 
@@ -234,4 +234,4 @@
 
 # 40_summary_qa
 
-[Speaker A · 9:30] We defined the requirements, compared designs and shipped a working storefront and builder. We verified the search and builder paths and documented a save limitation. Next we want a CI gate and a roadmap to track follow-up work. Thank you.
+[Speaker A · 9:30] We defined the requirements, compared designs and shipped a working storefront and builder. We verified the search and builder paths and documented a save limitation. Next we want a CI gate and a roadmap to track follow-up work. After that comes the logistics core, covering stock, orders and delivery tracking. Thank you.

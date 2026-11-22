@@ -31,7 +31,7 @@ P=~/tools/ppt-master/.venv/bin/python; S=~/.claude/skills/ppt-master/scripts
 [ -d "$S" ] || fail "The ppt-master skill is missing at $S"
 step "Clean the generated folders"
 rm -rf exports svg_final validation
-OLD=$(ls notes/[0-9]*.md 2>/dev/null | wc -l); rm -f notes/[0-9]*.md
+OLD=$(ls notes/[0-9]*.md 2>/dev/null | wc -l || true); rm -f notes/[0-9]*.md
 done_ "Removed exports/, svg_final/, validation/ and $OLD old split notes"
 step "Check every SVG with the ppt-master quality gate"
 if ! $P $S/svg_quality_checker.py . --canonical-authoring --stage final --json > "$LOG/qc.txt" 2>&1; then
