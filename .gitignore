@@ -7,4 +7,5 @@ validation/
 # Third-party skills stay local; skills-lock.json pins them. Restore with: npx skills experimental_install -y
 .claude/skills/*
 !.claude/skills/verify-*/
+!.claude/skills/edit-slide-image/
 .agents/
