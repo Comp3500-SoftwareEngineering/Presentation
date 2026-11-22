@@ -19,6 +19,7 @@ cf r2 objects put Group56_Progress_Review.pdf --bucket-name drive --file Group56
 ```
 
 - `build.sh` runs the ppt-master scripts with `~/tools/ppt-master/.venv/bin/python` (not the system python). It deletes `exports/`, `svg_final/`, `validation/` and the old split notes first, so a renamed or dropped slide leaves nothing behind.
+- Before calling a change done, run the committed verification skill: `.claude/skills/verify-deck/verify.sh doctor | build | check | render N | public | stop` (recipes in `.claude/skills/verify-deck/features/`). `check` cross-checks slide count, footers, specs, notes, pptx and PDF. Do not publish just to verify.
 - The quality checker must run with `--json`. Without it, `svg_to_pptx.py` treats the report as stale, refuses to export, and the old export gets copied instead. `build.sh` already passes `--json`.
 - `embed_font.py` post-processes the exported PPTX in two steps:
   1. It widens every `wrap="none"` text box by 25%. LibreOffice, Canva and Keynote wrap those boxes anyway; PowerPoint is unaffected.
