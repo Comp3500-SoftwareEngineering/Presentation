@@ -33,6 +33,6 @@
     <text x="860" y="530" font-size="14" fill="#A39E96">Small image with only the built site<tspan x="860" dy="21">Members do not need to install Bun</tspan><tspan x="860" dy="21">Can run next to the planned API container</tspan></text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
-    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">35 / 38</text>
+    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">36 / 39</text>
   </g>
 </svg>

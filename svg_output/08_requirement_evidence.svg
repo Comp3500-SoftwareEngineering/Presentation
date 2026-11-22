@@ -26,6 +26,6 @@
     <text x="64" y="618" font-size="14" fill="#A39E96">bun test: 38 pass. Browser checks run at 320, 390, 768 and 1440 px.</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
-    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">08 / 38</text>
+    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">08 / 39</text>
   </g>
 </svg>

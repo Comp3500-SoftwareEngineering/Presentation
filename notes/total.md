@@ -124,102 +124,108 @@
 
 ---
 
-# 22_testing
+# 22_testing_map
+
+[Speaker E · 7:00] This map shows where our tests run. Almost everything happens before a merge. astro check catches wrong data types. Thirty-eight unit tests cover search, product URLs and the builder. Two tests are exhaustive: one tries every share link over the whole catalogue, and one tries every order of actions across two browser tabs. Bombadil clicks around the site at random and checks the page after every step, and a browser test checks four screen widths. People review last, and they mostly read the proof. After the merge, Cloudflare builds and deploys, and we tagged our first release, v0.1.0. Monitoring after release is not done yet.
+
+---
+
+# 23_testing
 
 [Speaker E · 6:30] The website snapshot passed thirty-eight Bun tests. For US3, both model variants matched in the unit test and returned the RTX 4070 SUPER in Chromium. We also keep tests for bugs we have already found.
 
 ---
 
-# 23_regression_workflow
+# 24_regression_workflow
 
 [Speaker E] We start by reproducing a bug. Then we write a test for what should happen and check that it fails. After the fix, we rerun it and keep it in the suite.
 
 ---
 
-# 24_save_regression_cases
+# 25_save_regression_cases
 
 [Speaker E] Our save fix gives us two scenarios in one test. Without Web Locks, a fresh build must save. If another tab has saved a newer build, the test checks that the old draft is refused.
 
 ---
 
-# 25_cached_save_finding
+# 26_cached_save_finding
 
 [Speaker E] What if Tab B still sees an old copy? We simulated that delay, and Tab B overwrote Tab A’s save. The test passes by reproducing the bug, which is a known finding.
 
 ---
 
-# 26_test_search
+# 27_test_search
 
 [Speaker E] These are the search cases our tests cover: terms in a different order, English or Chinese brand terms, full-width characters, spacing and spelling variants, and script-like input, which must be rejected.
 
 ---
 
-# 27_test_browser
+# 28_test_browser
 
 [Speaker E] The browser test runs at four widths: 320, 390, 768 and 1440 pixels. At each width it checks the number of columns, that nothing scrolls sideways, and that mobile buttons are at least forty-four pixels tall.
 
 ---
 
-# 28_test_traceability
+# 29_test_traceability
 
 [Speaker E] Each requirement maps to a test. Search maps to the variant and Chinese brand tests. Product URLs map to unique slugs. Mobile browsing maps to the viewport, overflow and touch checks.
 
 ---
 
-# 29_section_process
+# 30_section_process
 
 [Speaker F · 7:45] Here is how we review changes and deploy them.
 
 ---
 
-# 30_git_workflow
+# 31_git_workflow
 
 [Speaker F] We branch, rebase and resolve conflicts on the branch, then open a pull request. We can attach the test result during review so reviewers can see what behaviour the change protects.
 
 ---
 
-# 31_cicd_today
+# 32_cicd_today
 
 [Speaker F] Cloudflare builds the static site when changes land on main. The first release documented in the repository is version zero point one point zero. Tests are still separate from deployment.
 
 ---
 
-# 32_section_evolution
+# 33_section_evolution
 
 [Speaker F · 8:40] Our first release also fixed a page navigation stall. Here is what we want to improve next.
 
 ---
 
-# 33_recorded_evolution
+# 34_recorded_evolution
 
 [Speaker F] Our git history shows how the site changed. On the thirtieth of October we added the static storefront and a dark theme. On the third of November we removed the dark theme. On the eighth we replaced daisyUI with plain utility classes. On the nineteenth the custom PC builder was merged, and on the twentieth we released version zero point one point zero.
 
 ---
 
-# 34_proposed_ci
+# 35_proposed_ci
 
 [Speaker F] A proposed GitHub Actions workflow would install dependencies, type-check, run tests and build. We would require that check on main to block merging when it fails.
 
 ---
 
-# 35_proposed_docker
+# 36_proposed_docker
 
 [Speaker F] The proposed Dockerfile builds with Bun and serves the static output with nginx. It gives the team a reproducible way to preview the site and could run alongside a future API container.
 
 ---
 
-# 36_issues_roadmap
+# 37_issues_roadmap
 
 [Speaker F] We propose tracking work as GitHub issues. The CI gate comes first. The two-tab save finding gives us a concrete issue to investigate, alongside the Docker build and future store features.
 
 ---
 
-# 37_change_impact
+# 38_change_impact
 
 [Speaker F] A change like the shopping cart touches more than one area. We would assess product selection, cart state and the mobile layout, and add tests for adding and removing items, quantities and totals, and controls at phone width. This is an example; we have not assessed it yet.
 
 ---
 
-# 38_summary_qa
+# 39_summary_qa
 
 [Speaker A · 9:30] We defined the requirements, compared designs and shipped a working storefront and builder. We verified the search and builder paths and documented a save limitation. Next we want a CI gate and a roadmap to track follow-up work. Thank you.
