@@ -6,7 +6,10 @@
   tool.py selftest
 BOX is x1,y1,x2,y2 in pixels of the image after --crop."""
 import argparse, random, subprocess, sys, tempfile, pathlib
-from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter
+try:
+    from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter
+except ImportError:
+    sys.exit('Pillow is missing. Install it with: sudo pacman -S python-pillow (Arch) or python3 -m pip install pillow')
 
 PINK, WARM = (0xD9, 0xA3, 0xA3), (0x1F, 0x1D, 0x1B)
 

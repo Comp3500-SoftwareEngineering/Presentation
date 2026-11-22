@@ -5,7 +5,7 @@ description: Prepare a screenshot or a video frame for a Group 56 slide. Extract
 
 # Edit a slide image
 
-One script does the pixels. Run it with `python3 .claude/skills/edit-slide-image/tool.py` (needs Pillow and ffmpeg).
+One script does the pixels. Run it with `python3 .claude/skills/edit-slide-image/tool.py`. It needs Pillow (`sudo pacman -S python-pillow` on Arch) and ffmpeg. If Pillow is missing, the script prints that command and stops.
 
 ```bash
 tool.py still VIDEO SECONDS OUT.png --crop x1,y1,x2,y2
