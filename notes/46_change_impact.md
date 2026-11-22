@@ -1,1 +1,1 @@
-[Speaker F] The proposed shopping cart would touch product selection, cart state and mobile controls. These are areas to assess and candidate tests.
+[Speaker F] A shopping cart would affect how we select products, store cart state and lay out controls on phones. Those are the areas we’d assess first, with the tests shown here as candidates.

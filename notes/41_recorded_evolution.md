@@ -1,1 +1,1 @@
-[Speaker F] The Git history records the catalogue, interface changes, PC Builder, v0.1.0 and the introduction of the GitHub Actions workflow. Deployment runs through Cloudflare Workers Builds.
+[Speaker F] We started with the catalogue, updated the interface and added the PC Builder. We released v0.1.0 and added GitHub Actions. Cloudflare Workers Builds handles deployment.

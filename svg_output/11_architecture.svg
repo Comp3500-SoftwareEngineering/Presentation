@@ -4,8 +4,8 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">02  Design · Architecture</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">how the static storefront runs</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">Astro generates it, Cloudflare serves it and the browser runs it</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">how the static site reaches the browser</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">Saving and restoring builds happens in the browser</text>
     <path d="M 843.2 58.2 L 872.9 58.2 L 872.5 71.1 L 845.1 73.1 Z" stroke-linejoin="round" fill="none" stroke="#E8E4DC" stroke-width="1.5"/>
     <text x="880" y="70" font-size="14" fill="#A39E96">Built</text>
     <path d="M 950.9 57.4 L 978.2 58.6 L 977.1 71.1 L 951.0 72.1 Z" stroke-linejoin="round" fill="none" stroke="#B9B2A6" stroke-width="1.5" stroke-dasharray="4,4"/>

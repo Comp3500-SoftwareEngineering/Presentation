@@ -4,8 +4,8 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">03  Implementation · Live demo</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">build a PC, step by step</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">choose parts, check feedback and decide what to do next</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">how we use the PC Builder</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">View summary stays available after a warning</text>
   </g>
   <g id="diagram" data-pptx-bounds="64 180 1152 475">
     <rect x="72" y="221" width="200" height="64" rx="8" fill="#2B2926" stroke="#8FA3B8" stroke-width="1.5"/>
@@ -22,7 +22,7 @@
     <path d="M 509.0 248.0 L 518 253 L 509.0 258.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
     <path d="M 708 253 L 736 253" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
     <path d="M 727.0 248.0 L 736 253 L 727.0 258.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="72" y="345" font-size="17" fill="#D9A3A3" text-anchor="start">A socket warning keeps both parts selected.</text>
+    <text x="72" y="345" font-size="17" fill="#D9A3A3" text-anchor="start">Both parts stay selected after a socket warning.</text>
     <path d="M 909 285 L 909 333" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
     <path d="M 914.0 324.0 L 909 333 L 904.0 324.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
     <path d="M 909 333 L 1081 387 L 909 441 L 737 387 L 909 333" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>

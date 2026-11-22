@@ -1,1 +1,1 @@
-[Speaker E] In the simulated two-tab test, Tab B reads an older copy and then overwrites Tab A’s newer save. The reproduction assertion documents a possible lost update in that model.
+[Speaker E] In our two-tab simulation, Tab B reads an old copy and overwrites Tab A’s newer save. The test reproduces that lost update under the simulated conditions.

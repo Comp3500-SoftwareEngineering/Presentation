@@ -1,1 +1,1 @@
-[Speaker D] Open website.ummit.workers.dev/build/. Select parts and review any compatibility feedback. Continue editing to change parts, or open View summary to see the selected parts and total. The warning in our live example leaves both parts selected and the summary available.
+[Speaker D] Open website.ummit.workers.dev/build/ and pick the two parts from the last slide. The socket warning appears, and both parts stay selected. We can keep editing them or click View summary to see the parts and the HK$4,598 total.

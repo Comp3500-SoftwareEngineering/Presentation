@@ -1,1 +1,1 @@
-[Speaker E] Scripted browser checks replay chosen examples, while Bombadil explores the UI and checks properties. The share and save sweep covers five possibilities per slot: four products and an empty slot. With eight slots and quantity one for selected parts, that is 390,625 configurations.
+[Speaker E] A scripted browser check follows steps we choose. Bombadil tries actions and checks rules along the way. For share and save testing, each of the eight slots has four products or an empty choice. That makes 390,625 configurations when every selected part has quantity one.

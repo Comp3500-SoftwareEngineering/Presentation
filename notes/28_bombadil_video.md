@@ -1,1 +1,1 @@
-[Speaker E] This seventeen-second Bombadil clip shows a separate browser exploration run. It visits the home page, the catalogue, the Builder and product pages.
+[Speaker E] This seventeen-second Bombadil clip visits the home page, catalogue, Builder and product pages in a separate browser run.

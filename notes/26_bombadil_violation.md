@@ -1,1 +1,1 @@
-[Speaker E] A Bombadil violation records the property and observed page state. The saved trace supports inspection and replay. Replay can differ if the page behaves differently.
+[Speaker E] When a property fails, Bombadil records the rule and the page state. We can inspect the trace or replay it. The result can differ if the page behaves differently.

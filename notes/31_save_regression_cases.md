@@ -1,1 +1,1 @@
-[Speaker E] The automated save test exercises two cases without Web Locks. A fresh build saves, while an old draft is refused when the test can observe a newer stored build.
+[Speaker E] The save test exercises two cases without Web Locks. A fresh build saves. If the test can see a newer stored build, it checks that the older draft can’t overwrite it.

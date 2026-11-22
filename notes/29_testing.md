@@ -1,1 +1,1 @@
-[Speaker E · 6:30] The historical CI snapshot passed 38 Bun tests. For the US3 example, the live catalogue returned one RTX 4070 SUPER result for the full-width model query. The stale-save finding comes from a simulated two-tab case.
+[Speaker E · 6:30] The recorded CI run passed 38 Bun tests. For US3, we also tried the full-width model query on the live site and got one RTX 4070 SUPER result. The save issue came from a simulated two-tab test.

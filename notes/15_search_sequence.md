@@ -1,1 +1,1 @@
-[Speaker D] The live catalogue returns one result for the full-width query ＲＴＸ４０７０. The catalogue normalizes character width, case and punctuation, then requires each search term to match. The screenshot shows the ASUS TUF Gaming GeForce RTX 4070 SUPER.
+[Speaker D] Here’s what happens when we type ＲＴＸ４０７０ in full-width characters. The catalogue normalizes character width, case and punctuation, then checks that every term matches. The ASUS TUF Gaming GeForce RTX 4070 SUPER is the one result.

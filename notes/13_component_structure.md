@@ -1,1 +1,1 @@
-[Speaker C] BaseLayout provides the shared header and footer. The home page content slot includes CategoryNav with All components plus eight categories, and two ProductGrid instances for new arrivals and motherboards and cooling.
+[Speaker C] BaseLayout provides the header and footer. The home page fills the content slot with CategoryNav and two ProductGrid sections. The navigation has All components and eight categories. The grids show new arrivals and motherboards and cooling.

@@ -4,8 +4,8 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">05  Process · CI/CD today</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">how CI and deployment run</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">GitHub Actions checks changes and Cloudflare deploys main</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">how we check and deploy website changes</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">A push to main can start both workflows</text>
   </g>
   <g id="diagram" data-pptx-bounds="64 180 1152 475">
     <text x="72" y="216" font-size="24" fill="#8FA3B8" text-anchor="start">GitHub Actions</text>
@@ -42,7 +42,6 @@
     <path d="M 547.0 484.0 L 556 489 L 547.0 494.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
     <path d="M 770 489 L 794 489" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
     <path d="M 785.0 484.0 L 794 489 L 785.0 494.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="72" y="583" font-size="19" fill="#B9B2A6" text-anchor="start">A successful Cloudflare build publishes the site.</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">39 / 47</text>

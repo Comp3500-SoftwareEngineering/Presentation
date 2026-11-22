@@ -4,14 +4,14 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">04  Testing · Bombadil</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">what it found on our site</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">one real bug and one false alarm</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">what Bombadil found</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">a navigation bug and a Chrome test limit</text>
   </g>
   <g id="found" data-pptx-bounds="64 200 1152 310">
     <path d="M 64.8 199.7 L 615.8 199.7 L 616.5 510.9 L 63.0 510.2 Z" stroke-linejoin="round" fill="#2B2926" stroke="#4A4642" stroke-width="1"/>
     <path d="M 664.8 200.5 L 1215.4 199.7 L 1216.9 509.3 L 665.1 509.7 Z" stroke-linejoin="round" fill="#2B2926" stroke="#4A4642" stroke-width="1"/>
     <text x="92" y="246" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">Real bug</text>
-    <text x="692" y="246" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">False alarm: our test, not the site</text>
+    <text x="692" y="246" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">Chrome test limit</text>
     <text x="92" y="296" font-size="20" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Chrome's native view transitions<tspan x="92" dy="30">froze the page while it captured it,</tspan><tspan x="92" dy="30">then aborted after 4 seconds.</tspan><tspan x="92" dy="30"> </tspan><tspan x="92" dy="30">Fix: turn native transitions off.</tspan></text>
     <text x="92" y="490" font-size="14" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" fill="#A39E96">commit 493d7cb</text>
     <text x="692" y="296" font-size="20" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Bombadil clicks so fast that Chrome<tspan x="692" dy="30">stops recording history updates after</tspan><tspan x="692" dy="30">about 200 in 10 seconds, so the URL</tspan><tspan x="692" dy="30">stopped following the page.</tspan><tspan x="692" dy="30">Fix: a Chrome flag in the test setup.</tspan></text>

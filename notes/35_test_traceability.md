@@ -1,1 +1,1 @@
-[Speaker E] Each row pairs a user story with evidence. The compatibility test checks the socket mismatch rule. The live example separately shows that both parts stay selected, the warning appears and View summary opens with the total.
+[Speaker E] For US6, the compatibility test checks whether the sockets match. In the live demo, we also check what the shopper sees. The warning appears, both parts stay selected and View summary opens with the total.

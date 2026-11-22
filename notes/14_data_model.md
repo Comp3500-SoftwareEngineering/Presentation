@@ -1,1 +1,1 @@
-[Speaker D · 3:30] BuildState always has at least one build. A build has up to eight selected slots, one per category. A BuildPart stores its quantity and slug. Product lookup uses both the slot and slug, and ProductMatch supplies compatibility facts.
+[Speaker D · 3:30] BuildState always has at least one build. Each build can have up to eight selected parts, one per category. BuildPart stores the slug and quantity. We use the slot and slug to find the product, and ProductMatch stores the facts used to check compatibility.

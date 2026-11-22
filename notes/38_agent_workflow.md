@@ -1,1 +1,1 @@
-[Speaker F] Website PR #4 illustrates how we review feature work. The PR reported 33 Bun tests, type checking and a successful build as evidence for that change.
+[Speaker F] PR #4 shows the evidence available to reviewers. The team reported 33 Bun tests, a type check and a successful build.

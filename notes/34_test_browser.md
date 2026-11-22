@@ -1,1 +1,1 @@
-[Speaker E] The separate scripted browser check runs at 320, 390, 768 and 1440 pixels. It checks columns, overflow and mobile control height.
+[Speaker E] We run a separate browser check at 320, 390, 768 and 1440 pixels. It checks the number of columns, sideways scrolling and the height of mobile controls.

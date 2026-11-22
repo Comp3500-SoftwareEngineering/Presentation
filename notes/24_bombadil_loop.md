@@ -1,1 +1,1 @@
-[Speaker E] Bombadil observes the page, chooses an on-screen action, executes it, checks properties and saves a trace. This is a separate browser exploration run.
+[Speaker E] In its browser run, Bombadil reads the page, picks an action and waits for the page to settle. Then it checks the properties and saves a trace.

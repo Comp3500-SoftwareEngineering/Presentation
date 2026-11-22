@@ -1,1 +1,1 @@
-[Speaker E] The regression workflow starts with reproduction and an expected outcome. After a fix, rerun the test and keep the case in the suite.
+[Speaker E] We reproduce the bug and write down what we expect to happen. Once we fix it, we rerun the test and keep it in the suite.

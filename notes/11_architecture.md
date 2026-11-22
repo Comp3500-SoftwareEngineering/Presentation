@@ -1,1 +1,1 @@
-[Speaker C · 2:00] Astro generates static HTML, scripts and assets. Cloudflare serves those files. In the browser, shoppers can search and filter, check compatibility, and save or restore builds from local storage. Ordering, stock, payments and delivery are planned.
+[Speaker C · 2:00] Astro builds the HTML, scripts and other assets, and Cloudflare serves them. The browser handles search, filters and compatibility checks. It also saves and restores builds locally. Ordering, stock, payments and delivery are planned.

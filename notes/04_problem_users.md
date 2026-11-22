@@ -1,1 +1,1 @@
-[Speaker B · 0:30] The live storefront is for shoppers who need comparable specs. It includes a catalogue, individual product pages and the PC Builder. Ordering, stock, payments and delivery are planned.
+[Speaker B · 0:30] PC shoppers need to compare specs across products. We built a catalogue, a page for each product and a PC Builder. Ordering, stock, payments and delivery are still planned.

@@ -4,8 +4,8 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">05  Process · Agent workflow</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">agents work inside our pull request loop</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">PR #4 illustrates the feature review workflow</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">how we review changes made by agents</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">PC Builder example from PR #4</text>
   </g>
   <g id="p15-step-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="64 176 200 56" fill="#2B2926" stroke="none">
 <path d="M 64 176 L 236 176 L 264 204 L 236 232 L 64 232 L 92 204 Z"/>
@@ -30,7 +30,7 @@
     <text x="282" y="210" fill="#E8E4DC"><tspan font-weight="bold">2 </tspan>Agent edit</text>
     <text x="458" y="210" fill="#1F1D1B"><tspan font-weight="bold">3 </tspan>Type check</text>
     <text x="638" y="210" fill="#E8E4DC"><tspan font-weight="bold">4 </tspan>Tests</text>
-    <text x="816" y="210" fill="#E8E4DC"><tspan font-weight="bold">5 </tspan>PR with proof</text>
+    <text x="816" y="210" fill="#E8E4DC"><tspan font-weight="bold">5 </tspan>PR with test results</text>
     <text x="992" y="210" fill="#E8E4DC"><tspan font-weight="bold">6 </tspan>Review, merge</text>
   </g>
   <g id="code-git" data-pptx-bounds="60 256 640 368">

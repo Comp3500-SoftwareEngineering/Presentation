@@ -1,1 +1,1 @@
-[Speaker E] The extractor reads the current UI state, and the properties check behaviours such as product counts, totals and image descriptions. These are Bombadil browser checks.
+[Speaker E] The extractor reads what’s on the page. Bombadil uses that information to check properties such as product counts, totals and image descriptions.

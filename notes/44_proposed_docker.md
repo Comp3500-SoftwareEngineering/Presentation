@@ -1,1 +1,1 @@
-[Speaker F] The proposed Dockerfile would build with Bun and serve the static output with nginx. It is a possible way to standardize local previews.
+[Speaker F] With the proposed Dockerfile, Bun would build the site and nginx would serve the static output. That would give the team the same setup for local previews.

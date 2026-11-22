@@ -1,1 +1,1 @@
-[Speaker E] The test covers model formatting, word order and supported English and Chinese brand aliases. The markup-shaped query returns no match.
+[Speaker E] We test model formatting, word order and the English and Chinese brand aliases we support. A query that looks like markup returns no results.

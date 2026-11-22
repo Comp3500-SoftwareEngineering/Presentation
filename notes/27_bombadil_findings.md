@@ -1,1 +1,1 @@
-[Speaker E] The recorded Bombadil work exposed a view-transition stall and a separate Chrome history-rate issue in the test environment. The trace prompted investigation in both cases.
+[Speaker E] Bombadil led us to two issues. A view transition stalled navigation on the site. In a separate case, the test ran into Chrome’s history-rate limit. We investigated each using the trace.

@@ -1,1 +1,1 @@
-[Speaker C] The shopper uses the storefront, which Cloudflare Workers hosts. Today they can browse, search, filter and build a PC. Ordering, stock, payments and delivery are planned.
+[Speaker C] Cloudflare Workers hosts the storefront. Shoppers can browse, search, filter and build a PC. We plan to add ordering, stock, payments and delivery.

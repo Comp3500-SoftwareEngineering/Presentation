@@ -145,7 +145,7 @@
 
 - **Audience move**: no map → knows the six stops of the talk
 - **Relationships**: order of six sections
-- **Title**: Six stops through our process
+- **Title**: presentation outline
 - **Core message**: The talk follows the software engineering lifecycle.
 - **Content**: 01 Requirements · 02 Design · 03 Implementation + demo · 04 Testing · 05 Process (Git, CI/CD) · 06 Evolution
 
@@ -163,7 +163,7 @@
 
 - **Audience move**: why a storefront → sees the user problem
 - **Relationships**: contrast between today's pain and our answer
-- **Title**: PC builders need specs they can compare fast
+- **Title**: shoppers need specs they can compare
 - **Core message**: The live storefront is for shoppers who need comparable specs. It includes a catalogue, individual product pages and the PC Builder. Ordering, stock, payments and delivery are planned.
 - **Content**: The live storefront is for shoppers who need comparable specs. It includes a catalogue, individual product pages and the PC Builder. Ordering, stock, payments and delivery are planned.
 
@@ -171,7 +171,7 @@
 
 - **Audience move**: vague idea → five concrete user stories
 - **Relationships**: membership of five stories in one requirement set
-- **Title**: Five user stories drive the build
+- **Title**: six user stories for the storefront
 - **Core message**: These six user stories cover browsing, finding parts, checking specs and using the Builder. Search supports model variations and selected brand aliases. The compatibility acceptance case keeps both parts selected and shows a warning. Ordering, stock, payments and delivery are planned.
 - **Content**: These six user stories cover browsing, finding parts, checking specs and using the Builder. Search supports model variations and selected brand aliases. The compatibility acceptance case keeps both parts selected and shows a warning. Ordering, stock, payments and delivery are planned.
 
@@ -197,7 +197,7 @@
 
 - **Audience move**: sees one more angle of the same topic
 - **Relationships**: none
-- **Title**: from requirement to test
+- **Title**: how we test the requirements
 - **Core message**: Bun tests exercise model variants, supported brand aliases and unique product slugs. The recorded Bun suite passed 38 tests. Separate browser checks exercise layout and touch targets at four widths.
 - **Content**: Bun tests exercise model variants, supported brand aliases and unique product slugs. The recorded Bun suite passed 38 tests. Separate browser checks exercise layout and touch targets at four widths.
 
@@ -213,7 +213,7 @@
 
 - **Audience move**: sees one more angle of the same topic
 - **Relationships**: Shopper uses storefront; Cloudflare Workers hosts storefront; payment and delivery connections are planned
-- **Title**: the storefront boundary
+- **Title**: what the storefront includes
 - **Core message**: The shopper uses the storefront, which Cloudflare Workers hosts. Today they can browse, search, filter and build a PC. Ordering, stock, payments and delivery are planned.
 - **Content**: The shopper uses the storefront, which Cloudflare Workers hosts. Today they can browse, search, filter and build a PC. Ordering, stock, payments and delivery are planned.
 
@@ -221,7 +221,7 @@
 
 - **Audience move**: no system picture → sees five zones and what is built vs planned
 - **Relationships**: Astro generates static files → Cloudflare serves them → browser runs the UI, search, compatibility and local storage
-- **Title**: how the static storefront runs
+- **Title**: how the static site reaches the browser
 - **Core message**: Astro generates static HTML, scripts and assets. Cloudflare serves those files. In the browser, shoppers can search and filter, check compatibility, and save or restore builds from local storage. Ordering, stock, payments and delivery are planned.
 - **Content**: Astro generates static HTML, scripts and assets. Cloudflare serves those files. In the browser, shoppers can search and filter, check compatibility, and save or restore builds from local storage. Ordering, stock, payments and delivery are planned.
 
@@ -238,7 +238,7 @@
 
 - **Audience move**: pages as a blur → sees reusable components
 - **Relationships**: BaseLayout contains SiteHeader, the home page content slot and SiteFooter; the slot holds CategoryNav and two ProductGrid instances
-- **Title**: Pages are built from six components
+- **Title**: how the home page is built
 - **Core message**: BaseLayout provides the shared header and footer. The home page content slot includes CategoryNav with All components plus eight categories, and two ProductGrid instances for new arrivals and motherboards and cooling.
 - **Content**: BaseLayout provides the shared header and footer. The home page content slot includes CategoryNav with All components plus eight categories, and two ProductGrid instances for new arrivals and motherboards and cooling.
 
@@ -266,8 +266,8 @@
 - **Audience move**: follows the verified builder interaction
 - **Relationships**: Filter parts → compatible-only or show-all branch → update visible rows and Parts count
 - **Title**: filtering parts in the builder
-- **Core message**: The picker calls filterParts and receives the filtered list. Compatible only calls filterOptions with the active slot, build and filtered list. Show all parts keeps that list and marks fitting options. The picker updates the visible rows and Parts count in either mode.
-- **Content**: The picker calls filterParts and receives the filtered list. Compatible only calls filterOptions with the active slot, build and filtered list. Show all parts keeps that list and marks fitting options. The picker updates the visible rows and Parts count in either mode.
+- **Core message**: The Builder offers two ways to show filtered parts.
+- **Content**: filterParts returns the filtered list. Compatible only calls filterOptions. Show all parts marks fitting parts. Both modes refresh the list and result count.
 
 #### Slide 17 - Section: Implementation
 
@@ -291,8 +291,8 @@
 - **Audience move**: sees the deployed Builder and its feedback for a real pair of parts
 - **Relationships**: selected CPU and motherboard show a socket warning and contribute to the total
 - **Title**: the live PC Builder
-- **Core message**: The live Builder keeps both selected parts when the socket check flags an AM5 CPU and an LGA1700 board. The selected parts total HK$ 4,598 in both the picker and summary. The other screenshots show the live catalogue, product detail and mobile home.
-- **Content**: The live Builder keeps both selected parts when the socket check flags an AM5 CPU and an LGA1700 board. The selected parts total HK$ 4,598 in both the picker and summary. The other screenshots show the live catalogue, product detail and mobile home.
+- **Core message**: A socket warning leaves View summary available.
+- **Content**: Both parts stay selected when an AM5 CPU and LGA1700 board trigger a warning. The picker and View summary show HK$4,598.
 - **Images**: site_builder.png, site_catalogue.png, site_product.png, site_mobile.png
 
 #### Slide 20 - Builder activity and demo
@@ -300,9 +300,9 @@
 - **Hyperlinks**: https://website.ummit.workers.dev/build/
 - **Audience move**: follows the verified builder interaction
 - **Relationships**: Select parts → review compatibility feedback → continue editing or open summary
-- **Title**: build a PC, step by step
-- **Core message**: Open website.ummit.workers.dev/build/. Select parts and review any compatibility feedback. Continue editing to change parts, or open View summary to see the selected parts and total. The warning in our live example leaves both parts selected and the summary available.
-- **Content**: Open website.ummit.workers.dev/build/. Select parts and review any compatibility feedback. Continue editing to change parts, or open View summary to see the selected parts and total. The warning in our live example leaves both parts selected and the summary available.
+- **Title**: how we use the PC Builder
+- **Core message**: The shopper can edit the build or open View summary after a warning.
+- **Content**: The AM5 CPU and LGA1700 board remain selected after the socket warning. View summary shows both selections and HK$4,598.
 
 ### Part 5: Validation and process
 
@@ -318,7 +318,7 @@
 
 - **Audience move**: sees where each kind of check runs, before and after a merge
 - **Relationships**: order from before merge to deploy, release and after release
-- **Title**: where our tests run
+- **Title**: where checks and deployment happen
 - **Core message**: The recorded Bun suite passed 38 tests, including catalogue, share-link and simulated two-tab tests. Scripted browser checks run at four widths, and Bombadil explores the UI using properties. These browser runs are separate from the Bun result. Cloudflare builds and deploys after changes reach main.
 - **Content**: The recorded Bun suite passed 38 tests, including catalogue, share-link and simulated two-tab tests. Scripted browser checks run at four widths, and Bombadil explores the UI using properties. These browser runs are separate from the Bun result. Cloudflare builds and deploys after changes reach main.
 
@@ -334,7 +334,7 @@
 
 - **Audience move**: understands how the random UI test works
 - **Relationships**: none
-- **Title**: the loop
+- **Title**: how Bombadil explores the site
 - **Core message**: Bombadil observes the page, chooses an on-screen action, executes it, checks properties and saves a trace. This is a separate browser exploration run.
 - **Content**: Bombadil observes the page, chooses an on-screen action, executes it, checks properties and saves a trace. This is a separate browser exploration run.
 
@@ -342,7 +342,7 @@
 
 - **Audience move**: understands how the random UI test works
 - **Relationships**: none
-- **Title**: two things we write
+- **Title**: what Bombadil reads and checks
 - **Core message**: The extractor reads the current UI state, and the properties check behaviours such as product counts, totals and image descriptions. These are Bombadil browser checks.
 - **Content**: The extractor reads the current UI state, and the properties check behaviours such as product counts, totals and image descriptions. These are Bombadil browser checks.
 
@@ -358,7 +358,7 @@
 
 - **Audience move**: understands how the random UI test works
 - **Relationships**: none
-- **Title**: what it found on our site
+- **Title**: what Bombadil found
 - **Core message**: The recorded Bombadil work exposed a view-transition stall and a separate Chrome history-rate issue in the test environment. The trace prompted investigation in both cases.
 - **Content**: The recorded Bombadil work exposed a view-transition stall and a separate Chrome history-rate issue in the test environment. The trace prompted investigation in both cases.
 
@@ -366,7 +366,7 @@
 
 - **Audience move**: sees the real thing running
 - **Relationships**: none
-- **Title**: let's see it run
+- **Title**: a Bombadil run on the live site
 - **Core message**: This seventeen-second Bombadil clip shows a separate browser exploration run. It visits the home page, the catalogue, the Builder and product pages.
 - **Content**: This seventeen-second Bombadil clip shows a separate browser exploration run. It visits the home page, the catalogue, the Builder and product pages.
 
@@ -374,7 +374,7 @@
 
 - **Audience move**: trust us → sees automated checks
 - **Relationships**: membership of unit tests and browser tests under testing
-- **Title**: Tests check search, routes and layout
+- **Title**: test results and a live search example
 - **Core message**: The historical CI snapshot passed 38 Bun tests. For the US3 example, the live catalogue returned one RTX 4070 SUPER result for the full-width model query. The stale-save finding comes from a simulated two-tab case.
 - **Content**: The historical CI snapshot passed 38 Bun tests. For the US3 example, the live catalogue returned one RTX 4070 SUPER result for the full-width model query. The stale-save finding comes from a simulated two-tab case.
 
@@ -382,7 +382,7 @@
 
 - **Audience move**: Trace a bug report through a repeatable test.
 - **Relationships**: order of reproduction, failing test, fix and repeat runs
-- **Title**: how we build our tests
+- **Title**: how a bug becomes a regression test
 - **Content**: The regression workflow starts with reproduction and an expected outcome. After a fix, rerun the test and keep the case in the suite.
 
 #### Slide 31 - Save regression cases
@@ -396,14 +396,14 @@
 
 - **Audience move**: Read a passing reproduction test as evidence of a known finding.
 - **Relationships**: action sequence, expected protection and observed simulation result
-- **Title**: what if Tab B reads an older copy?
+- **Title**: what happens when Tab B reads an old save?
 - **Content**: In the simulated two-tab test, Tab B reads an older copy and then overwrites Tab A’s newer save. The reproduction assertion documents a possible lost update in that model.
 
 #### Slide 33 - Search tests
 
 - **Audience move**: sees one more angle of the same topic
 - **Relationships**: none
-- **Title**: test search with varied input
+- **Title**: which search inputs we test
 - **Core message**: The test covers model formatting, word order and supported English and Chinese brand aliases. The markup-shaped query returns no match.
 - **Content**: The test covers model formatting, word order and supported English and Chinese brand aliases. The markup-shaped query returns no match.
 
@@ -420,8 +420,8 @@
 - **Audience move**: sees one more angle of the same topic
 - **Relationships**: User story → test evidence → expected behaviour
 - **Title**: requirements-to-test traceability
-- **Core message**: Each row pairs a user story with evidence. The compatibility test checks the socket mismatch rule. The live example separately shows that both parts stay selected, the warning appears and View summary opens with the total.
-- **Content**: Each row pairs a user story with evidence. The compatibility test checks the socket mismatch rule. The live example separately shows that both parts stay selected, the warning appears and View summary opens with the total.
+- **Core message**: Test evidence is tied to what each user story expects.
+- **Content**: The compatibility test covers socket matching. The live demo shows the warning, both selected parts and View summary.
 
 #### Slide 36 - Section: Process
 
@@ -443,7 +443,7 @@
 
 - **Audience move**: vague agent use → sees agents working inside the team's controls
 - **Relationships**: order define task → agent edit → type check → tests → PR with proof → human review and merge
-- **Title**: Agents work inside our pull request loop
+- **Title**: how we review changes made by agents
 - **Core message**: Website PR #4 illustrates how we review feature work. The PR reported 33 Bun tests, type checking and a successful build as evidence for that change.
 - **Content**: Website PR #4 illustrates how we review feature work. The PR reported 33 Bun tests, type checking and a successful build as evidence for that change.
 
@@ -451,9 +451,9 @@
 
 - **Audience move**: deploy unknown → sees push-to-live
 - **Relationships**: GitHub Actions checks PRs and main pushes; Cloudflare separately builds and deploys on main pushes
-- **Title**: how CI and deployment run
-- **Core message**: GitHub Actions installs dependencies, checks types, runs tests and builds on pull requests and pushes to main. Separately, Cloudflare Workers Builds starts on pushes to main. When its build succeeds, Cloudflare deploys the static site to website.ummit.workers.dev.
-- **Content**: GitHub Actions installs dependencies, checks types, runs tests and builds on pull requests and pushes to main. Separately, Cloudflare Workers Builds starts on pushes to main. When its build succeeds, Cloudflare deploys the static site to website.ummit.workers.dev.
+- **Title**: how we check and deploy website changes
+- **Core message**: A push to main can start both workflows.
+- **Content**: GitHub Actions installs, type-checks, tests and builds on PRs and pushes to main. Cloudflare Workers Builds builds and deploys on a successful main build.
 
 ### Part 6: Evolution
 
@@ -485,7 +485,7 @@
 
 - **Audience move**: sees the real thing running
 - **Relationships**: none
-- **Title**: CI now runs on the website
+- **Title**: results from a website CI run
 - **Core message**: This recorded run shows the website’s GitHub Actions results. The type check had zero errors and warnings, and 38 Bun tests passed. This is CI evidence.
 - **Content**: This recorded run shows the website’s GitHub Actions results. The type check had zero errors and warnings, and 38 Bun tests passed. This is CI evidence.
 
@@ -493,7 +493,7 @@
 
 - **Audience move**: works on my machine → same build everywhere
 - **Relationships**: order build stage → serve stage
-- **Title**: Next: one Docker image, same build everywhere
+- **Title**: proposed Docker setup for the site
 - **Core message**: The proposed Dockerfile would build with Bun and serve the static output with nginx. It is a possible way to standardize local previews.
 - **Content**: The proposed Dockerfile would build with Bun and serve the static output with nginx. It is a possible way to standardize local previews.
 
@@ -501,7 +501,7 @@
 
 - **Audience move**: vague future → tracked roadmap
 - **Relationships**: order roadmap items; membership of issues in board columns
-- **Title**: Next: track the roadmap as GitHub issues
+- **Title**: proposed GitHub issues for the roadmap
 - **Core message**: The proposed roadmap uses GitHub issues. For the shopping cart example, use the existing enhancement label. The simulated two-tab finding and Docker are other follow-up items.
 - **Content**: The proposed roadmap uses GitHub issues. For the shopping cart example, use the existing enhancement label. The simulated two-tab finding and Docker are other follow-up items.
 
@@ -511,7 +511,7 @@
 
 - **Audience move**: sees one more angle of the same topic
 - **Relationships**: none
-- **Title**: change impact and validation
+- **Title**: what a shopping cart would change
 - **Core message**: The proposed shopping cart would touch product selection, cart state and mobile controls. These are areas to assess and candidate tests.
 - **Content**: The proposed shopping cart would touch product selection, cart state and mobile controls. These are areas to assess and candidate tests.
 
@@ -519,7 +519,7 @@
 
 - **Audience move**: details → one memorable summary and open floor
 - **Relationships**: order of done, doing, next
-- **Title**: Built, in review, next
+- **Title**: what we built, tested and still plan to add
 - **Core message**: The live storefront includes the catalogue and the PC Builder. The recorded Bun suite passed 38 tests, with separate scripted browser checks and Bombadil exploration. GitHub Actions checks website changes, Cloudflare builds and deploys main, and ordering, stock, payments and delivery remain planned.
 - **Content**: The live storefront includes the catalogue and the PC Builder. The recorded Bun suite passed 38 tests, with separate scripted browser checks and Bombadil exploration. GitHub Actions checks website changes, Cloudflare builds and deploys main, and ordering, stock, payments and delivery remain planned.
 - **Closing impact**: three-column done/doing/next with a large Questions? line

@@ -5,7 +5,7 @@
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">06  Evolution</text>
     <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">how the storefront grew</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">increments recorded in website commits and release history</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">milestones from Git commits and release notes</text>
   </g>
   <g id="diagram" data-pptx-bounds="64 196 1152 440">
 
@@ -37,7 +37,6 @@
     <path d="M 764.0 353.0 L 773 358 L 764.0 363.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
     <path d="M 973 358 L 1006 358" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
     <path d="M 997.0 353.0 L 1006 358 L 997.0 363.0" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
-    <text x="640" y="534" font-size="20" fill="#B9B2A6" text-anchor="middle">Each milestone added working behaviour or checks to the previous version.</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">41 / 47</text>

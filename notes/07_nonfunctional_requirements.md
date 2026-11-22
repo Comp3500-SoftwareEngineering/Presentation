@@ -1,1 +1,1 @@
-[Speaker B] The production build emits static HTML. Scripted browser checks exercise specific layout, touch target and keyboard behaviours. The type check verifies the typed catalogue.
+[Speaker B] The build generates static HTML. Scripted browser checks cover layout, touch targets and keyboard use. A type check verifies the catalogue’s types.

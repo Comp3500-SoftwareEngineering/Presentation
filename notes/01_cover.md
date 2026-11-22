@@ -1,1 +1,1 @@
-[Speaker A · 0:00] Good morning. We are Group 56. Our group topic is the Logistics Management System, and we present its first part, a PC parts storefront. Here is how we designed, built and tested it.
+[Speaker A · 0:00] Good morning. We’re Group 56. For our Logistics Management System project, we started with the PC parts storefront. We’ll explain the design, show the site and share what we tested.

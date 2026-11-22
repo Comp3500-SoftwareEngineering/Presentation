@@ -5,7 +5,6 @@
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">04  Testing · Traceability</text>
     <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">requirements-to-test traceability</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">each row links a user story to the evidence and behaviour</text>
   </g>
   <g id="diagram" data-pptx-bounds="64 180 1152 475">
     <text x="86" y="218" font-size="20" fill="#8FA3B8" text-anchor="start">Requirement</text>
@@ -19,8 +18,8 @@
     <text x="86" y="396" font-size="19" fill="#E8E4DC" text-anchor="start">US6 · Check sockets</text>
     <text x="330" y="396" font-size="17" fill="#E8E4DC" text-anchor="start">build-match.test.mjs</text>
     <text x="330" y="421" font-size="17" fill="#E8E4DC" text-anchor="start">Live Builder check on slides 19–20</text>
-    <text x="730" y="396" font-size="16" fill="#E8E4DC" text-anchor="start">A CPU and board with different sockets stay selected.</text>
-    <text x="730" y="421" font-size="16" fill="#E8E4DC" text-anchor="start">A warning appears. The summary still opens.</text>
+    <text x="730" y="396" font-size="16" fill="#E8E4DC" text-anchor="start">Both parts stay selected after a socket mismatch.</text>
+    <text x="730" y="421" font-size="16" fill="#E8E4DC" text-anchor="start">A warning appears and View summary still opens.</text>
     <rect x="72" y="477" width="1136" height="104" rx="8" fill="none" stroke="#8FA3B8" stroke-width="1.5"/>
     <text x="86" y="514" font-size="19" fill="#E8E4DC" text-anchor="start">US5 · Use a phone</text>
     <text x="330" y="514" font-size="17" fill="#E8E4DC" text-anchor="start">navigation.browser.mjs</text>

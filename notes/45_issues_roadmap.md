@@ -1,1 +1,1 @@
-[Speaker F] The proposed roadmap uses GitHub issues. For the shopping cart example, use the existing enhancement label. The simulated two-tab finding and Docker are other follow-up items.
+[Speaker F] We propose using GitHub issues for follow-up work. The shopping cart issue would use the existing enhancement label. Docker and the simulated two-tab save issue are also on the list.

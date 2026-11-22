@@ -4,7 +4,7 @@
   <g id="header" data-pptx-bounds="64 44 1152 120">
     <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">01  Requirements · Evidence</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">from requirement to test</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">how we test the requirements</text>
     <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">each requirement has a test that checks it</text>
   </g>
   <g id="evidence" data-pptx-bounds="64 196 1152 440">
@@ -23,7 +23,7 @@
     <text x="80" y="498" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">Use a phone</text>
     <text x="430" y="498" font-size="20" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Widths, overflow, touch targets</text>
     <text x="950" y="498" font-size="20" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Browser</text>
-    <text x="64" y="618" font-size="14" fill="#A39E96">Bun suite: 38 pass. Separate browser checks at 320, 390, 768 and 1440 px.</text>
+    <text x="64" y="618" font-size="14" fill="#A39E96">38 Bun tests passed. Separate browser checks used 320, 390, 768 and 1440 px.</text>
   </g>
   <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
     <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">08 / 47</text>

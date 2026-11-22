@@ -6,8 +6,7 @@
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">06  Evolution · Roadmap</text>
     <path d="M 980.7 49.2 L 1214.9 47.5 L 1216.6 73.4 L 980.0 74.7 Z" stroke-linejoin="round" fill="none" stroke="#B9B2A6" stroke-width="1.5"/>
     <text x="1098" y="66" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14" fill="#B9B2A6" text-anchor="middle">Proposed · not yet in repo</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">next: track the roadmap as GitHub issues</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">one issue per feature</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">proposed GitHub issues for the roadmap</text>
   </g>
   <g id="code-issue" data-pptx-bounds="60 164 1160 84">
     <rect x="64" y="168" width="1152" height="76" fill="#2B2926"/>

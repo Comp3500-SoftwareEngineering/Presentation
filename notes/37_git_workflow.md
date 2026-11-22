@@ -1,1 +1,1 @@
-[Speaker F] Website PR #4 is our example of a feature workflow. It shows the Builder branch, commit, rebase, push, review and merge into main.
+[Speaker F] We shipped the Builder through website PR #4. It shows the path from a feature branch and commit through rebase, push, review and merge into main.

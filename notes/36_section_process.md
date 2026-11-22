@@ -1,1 +1,1 @@
-[Speaker F · 7:45] We will show the Builder feature pull request and the two automated paths for checks and deployment.
+[Speaker F · 7:45] We’ll use the Builder pull request to show how we review changes. Then we’ll trace the checks and the deployment.

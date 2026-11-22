@@ -1,1 +1,1 @@
-[Speaker F · 8:30] The website’s GitHub Actions workflow installs with a frozen lockfile, checks types, runs Bun tests and builds on pull requests and pushes to main. Cloudflare Workers Builds handles the deployment path shown on slide 39.
+[Speaker F · 8:30] For a pull request or a push to main, GitHub Actions installs dependencies from the frozen lockfile. Then it checks types, runs Bun tests and builds the site. Cloudflare Workers Builds handles deployment, as shown on slide 39.

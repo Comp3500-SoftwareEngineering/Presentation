@@ -1,1 +1,1 @@
-[Speaker B] Bun tests exercise model variants, supported brand aliases and unique product slugs. The recorded Bun suite passed 38 tests. Separate browser checks exercise layout and touch targets at four widths.
+[Speaker B] Bun tests cover model variants, supported brand aliases and unique product slugs. In the recorded run, 38 tests passed. We checked layout and touch targets separately in a browser at four widths.

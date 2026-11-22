@@ -6,8 +6,8 @@
     <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">06  Evolution · Docker</text>
     <path d="M 979.4 47.4 L 1214.9 47.7 L 1215.4 73.1 L 980.5 73.7 Z" stroke-linejoin="round" fill="none" stroke="#B9B2A6" stroke-width="1.5"/>
     <text x="1098" y="66" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14" fill="#B9B2A6" text-anchor="middle">Proposed · not yet in repo</text>
-    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">next: build the site in Docker</text>
-    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">same build everywhere</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">proposed Docker setup for the site</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">Bun builds the site and nginx serves the files</text>
   </g>
   <g id="code-docker" data-pptx-bounds="60 168 724 456">
     <rect x="64" y="176" width="716" height="440" fill="#2B2926"/>

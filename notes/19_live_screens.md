@@ -1,1 +1,1 @@
-[Speaker D] The live Builder keeps both selected parts when the socket check flags an AM5 CPU and an LGA1700 board. The selected parts total HK$ 4,598 in both the picker and summary. The other screenshots show the live catalogue, product detail and mobile home.
+[Speaker D] We picked an AM5 CPU and an LGA1700 board. The Builder warns us that the sockets don’t match, and both parts stay selected. The picker and View summary show the same total, HK$4,598. The smaller screenshots show the catalogue, a product page and the mobile home page.

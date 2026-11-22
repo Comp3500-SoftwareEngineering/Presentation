@@ -1,1 +1,1 @@
-[Speaker F] This recorded run shows the website’s GitHub Actions results. The type check had zero errors and warnings, and 38 Bun tests passed. This is CI evidence.
+[Speaker F] In this GitHub Actions run, the type check reported zero errors and zero warnings. All 38 Bun tests passed.
