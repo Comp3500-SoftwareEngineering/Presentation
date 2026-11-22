@@ -1,0 +1,1 @@
+[Speaker F] Second, a Dockerfile with two stages. Stage one uses Bun to build the site. Stage two copies only the built files into a small nginx image. Every member gets the same environment without installing anything, and it can run next to the planned API container.

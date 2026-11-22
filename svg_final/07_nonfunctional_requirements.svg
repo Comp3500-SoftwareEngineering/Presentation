@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1F1D1B" />
+  <g id="paper-grain" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" fill="#8A847B" fill-opacity="0.35"><circle cx="1166" cy="31" r="1" /><circle cx="1091" cy="328" r="1.2" /><circle cx="881" cy="256" r="0.8" /><circle cx="787" cy="653" r="0.8" /><circle cx="710" cy="678" r="1" /><circle cx="1195" cy="232" r="0.8" /><circle cx="1192" cy="235" r="0.8" /><circle cx="1211" cy="590" r="0.8" /><circle cx="807" cy="51" r="0.8" /><circle cx="809" cy="272" r="0.8" /><circle cx="212" cy="649" r="0.8" /><circle cx="1164" cy="243" r="1" /><circle cx="398" cy="414" r="0.8" /><circle cx="149" cy="239" r="1.2" /><circle cx="389" cy="214" r="0.8" /><circle cx="296" cy="582" r="1" /><circle cx="759" cy="25" r="1.2" /><circle cx="91" cy="617" r="1" /><circle cx="21" cy="601" r="1.2" /><circle cx="21" cy="558" r="1.2" /><circle cx="221" cy="644" r="1" /><circle cx="808" cy="388" r="1" /><circle cx="781" cy="218" r="1.2" /><circle cx="971" cy="583" r="1" /><circle cx="110" cy="236" r="0.8" /><circle cx="723" cy="498" r="0.8" /><circle cx="39" cy="215" r="1" /><circle cx="309" cy="616" r="1" /><path d="M 0 182 C 214 172 394 190 604 178 C 854 166 1032 186 1280 172" fill="none" stroke="#8A847B" stroke-opacity="0.18" stroke-width="1" /><path d="M 0 534 C 238 520 438 544 686 526 C 898 510 1068 530 1280 516" fill="none" stroke="#8A847B" stroke-opacity="0.14" stroke-width="1" /></g>
+  <g id="header" data-pptx-bounds="64 44 1152 120">
+    <rect x="64" y="52" width="4" height="16" fill="#8FA3B8" />
+    <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">01  Requirements · Non-functional</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">quality goals we can measure</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">every goal has a check</text>
+  </g>
+  <g id="grid-rules" data-pptx-role="decoration" data-pptx-bounds="64 168 1152 470">
+    <path d="M 64 172 Q 643.2 172.0 1216 172" fill="none" stroke-linecap="round" stroke="#E8E4DC" stroke-width="1" />
+    <path d="M 64 404 Q 632.8 402.6 1216 404" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1" />
+    <path d="M 640 188 Q 639.0 408.0 640 620" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1" />
+  </g>
+  <g id="nfr-performance" data-pptx-bounds="64 184 560 208">
+    <text x="64" y="216" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">NFR1 · Performance</text>
+    <text x="64" y="262" font-size="24" font-weight="bold" fill="#E8E4DC">Pages load fast anywhere</text>
+    <text font-size="20" fill="#E8E4DC" x="64" y="300">Pre-built static HTML served from a CDN</text><text font-size="20" fill="#E8E4DC" x="64" y="330">No server work per request</text><text x="64" y="372" font-size="14" fill="#B9B2A6">Check: astro build output is plain HTML</text>
+  </g>
+  <g id="nfr-usability" data-pptx-bounds="664 184 552 208">
+    <text x="664" y="216" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">NFR2 · Usability</text>
+    <text x="664" y="262" font-size="24" font-weight="bold" fill="#E8E4DC">Fits every screen</text>
+    <text font-size="20" fill="#E8E4DC" x="664" y="300">1, 2 or 4 grid columns by width</text><text font-size="20" fill="#E8E4DC" x="664" y="330">Touch targets at least 44 px</text><text x="664" y="372" font-size="14" fill="#B9B2A6">Check: browser test at 320, 390, 768, 1440 px</text>
+  </g>
+  <g id="nfr-accessibility" data-pptx-bounds="64 416 560 208">
+    <text x="64" y="448" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">NFR3 · Accessibility</text>
+    <text x="64" y="494" font-size="24" font-weight="bold" fill="#E8E4DC">Usable without a mouse</text>
+    <text font-size="20" fill="#E8E4DC" x="64" y="532">Skip link, alt text on product images</text><text font-size="20" fill="#E8E4DC" x="64" y="562">Keyboard navigation everywhere</text><text x="64" y="604" font-size="14" fill="#B9B2A6">Check: manual keyboard walkthrough</text>
+  </g>
+  <g id="nfr-maintainability" data-pptx-bounds="664 416 552 208">
+    <text x="664" y="448" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">NFR4 · Maintainability</text>
+    <text x="664" y="494" font-size="24" font-weight="bold" fill="#E8E4DC">One place to change data</text>
+    <text font-size="20" fill="#E8E4DC" x="664" y="532">All products in one typed file</text><text font-size="20" fill="#E8E4DC" x="664" y="562">Small reusable components</text><text x="664" y="604" font-size="14" fill="#B9B2A6">Check: astro check (TypeScript) passes</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
+    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">07 / 35</text>
+  </g>
+</svg>

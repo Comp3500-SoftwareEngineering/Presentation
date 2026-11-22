@@ -14,7 +14,7 @@ The deck presents a separate repo, `../website` (Astro + UnoCSS + Bun storefront
 
 ```bash
 ./build.sh                                   # full rebuild: check → split notes → finalize → export → copy → embed fonts
-rsvg-convert -w 1280 svg_output/14_testing.svg -o /tmp/14.png   # preview one slide with the real fonts
+rsvg-convert -w 1280 svg_output/22_testing.svg -o /tmp/22.png   # preview one slide with the real fonts
 ```
 
 - `build.sh` runs the ppt-master scripts with `~/tools/ppt-master/.venv/bin/python` (not the system python).

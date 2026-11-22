@@ -1,0 +1,1 @@
+[Speaker C] The site is built from six components. BaseLayout wraps every page and holds the header, the category navigation, the product grid and the footer. PartIcon sits inside the grid and shows an icon when a product has no photo. On the right is our home page code: the same ProductGrid component, given the latest products. The catalogue page reuses it with different data.
