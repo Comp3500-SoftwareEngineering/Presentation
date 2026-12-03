@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1F1D1B"/>
+  <g id="paper-grain" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" fill="#8A847B" fill-opacity="0.35"><circle cx="1166" cy="31" r="1"/><circle cx="1091" cy="328" r="1.2"/><circle cx="881" cy="256" r="0.8"/><circle cx="787" cy="653" r="0.8"/><circle cx="710" cy="678" r="1"/><circle cx="1195" cy="232" r="0.8"/><circle cx="1192" cy="235" r="0.8"/><circle cx="1211" cy="590" r="0.8"/><circle cx="807" cy="51" r="0.8"/><circle cx="809" cy="272" r="0.8"/><circle cx="212" cy="649" r="0.8"/><circle cx="1164" cy="243" r="1"/><circle cx="398" cy="414" r="0.8"/><circle cx="149" cy="239" r="1.2"/><circle cx="389" cy="214" r="0.8"/><circle cx="296" cy="582" r="1"/><circle cx="759" cy="25" r="1.2"/><circle cx="91" cy="617" r="1"/><circle cx="21" cy="601" r="1.2"/><circle cx="21" cy="558" r="1.2"/><circle cx="221" cy="644" r="1"/><circle cx="808" cy="388" r="1"/><circle cx="781" cy="218" r="1.2"/><circle cx="971" cy="583" r="1"/><circle cx="110" cy="236" r="0.8"/><circle cx="723" cy="498" r="0.8"/><circle cx="39" cy="215" r="1"/><circle cx="309" cy="616" r="1"/><path d="M 0 182 C 214 172 394 190 604 178 C 854 166 1032 186 1280 172" fill="none" stroke="#8A847B" stroke-opacity="0.18" stroke-width="1"/><path d="M 0 534 C 238 520 438 544 686 526 C 898 510 1068 530 1280 516" fill="none" stroke="#8A847B" stroke-opacity="0.14" stroke-width="1"/></g>
+  <g id="header" data-pptx-bounds="64 44 1152 120">
+    <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
+    <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">05  Process · Agent workflow</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">agents work inside our pull request loop</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">agent changes pass checks before people merge</text>
+  </g>
+  <g id="p15-step-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="64 176 200 56" fill="#2B2926" stroke="none">
+<path d="M 64 176 L 236 176 L 264 204 L 236 232 L 64 232 L 92 204 Z"/>
+</g>
+  <g id="p15-step-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="242 176 200 56" fill="#2B2926" stroke="none">
+<path d="M 242 176 L 414 176 L 442 204 L 414 232 L 242 232 L 270 204 Z"/>
+</g>
+  <g id="p15-step-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="420 176 200 56" fill="#8FA3B8" stroke="none">
+<path d="M 420 176 L 592 176 L 620 204 L 592 232 L 420 232 L 448 204 Z"/>
+</g>
+  <g id="p15-step-4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="598 176 200 56" fill="#2B2926" stroke="none">
+<path d="M 598 176 L 770 176 L 798 204 L 770 232 L 598 232 L 626 204 Z"/>
+</g>
+  <g id="p15-step-5" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="776 176 200 56" fill="#2B2926" stroke="none">
+<path d="M 776 176 L 948 176 L 976 204 L 948 232 L 776 232 L 804 204 Z"/>
+</g>
+  <g id="p15-step-6" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="954 176 200 56" fill="#2B2926" stroke="none">
+<path d="M 954 176 L 1126 176 L 1154 204 L 1126 232 L 954 232 L 982 204 Z"/>
+</g>
+  <g id="step-labels" data-pptx-bounds="96 184 1040 40" font-size="15">
+    <text x="104" y="210" fill="#E8E4DC"><tspan font-weight="bold">1 </tspan>Define task</text>
+    <text x="282" y="210" fill="#E8E4DC"><tspan font-weight="bold">2 </tspan>Agent edit</text>
+    <text x="458" y="210" fill="#1F1D1B"><tspan font-weight="bold">3 </tspan>Type check</text>
+    <text x="638" y="210" fill="#E8E4DC"><tspan font-weight="bold">4 </tspan>Tests</text>
+    <text x="816" y="210" fill="#E8E4DC"><tspan font-weight="bold">5 </tspan>PR with proof</text>
+    <text x="992" y="210" fill="#E8E4DC"><tspan font-weight="bold">6 </tspan>Review, merge</text>
+  </g>
+  <g id="code-git" data-pptx-bounds="60 256 640 368">
+    <rect x="64" y="264" width="632" height="352" fill="#2B2926"/>
+    <text x="88" y="294" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">Terminal</text>
+    <rect x="64" y="368" width="632" height="28" fill="#8FA3B8" fill-opacity="0.12"/>
+    <rect x="64" y="368" width="4" height="28" fill="#8FA3B8"/>
+    <text x="88" y="330" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" fill="#E8E4DC"><tspan x="88" dy="0">$ git pull --rebase origin main</tspan><tspan x="88" dy="28">$ astro check</tspan><tspan x="88" dy="28">$ bun test</tspan><tspan x="88" dy="28" font-weight="bold">$ bun run build</tspan><tspan x="88" dy="28">$ gh pr create --base main</tspan></text>
+    <text x="88" y="500" font-size="20" fill="#E8E4DC"><tspan font-weight="bold" fill="#8FA3B8">Team rule: </tspan>agents use branches and rebase before push.<tspan x="88" dy="30">A person merges only after reading the proof.</tspan></text>
+  </g>
+  <g id="pr-example" data-pptx-bounds="732 256 484 368">
+    <text x="736" y="290" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">Example</text>
+    <path d="M 736 304 Q 970.4 303.5 1216 304" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="2"/>
+    <text x="736" y="360" font-size="42" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">PR #4</text>
+    <text x="736" y="400" font-size="20" font-weight="bold" fill="#E8E4DC">Custom PC builder</text>
+    <text x="736" y="432" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#B9B2A6">feature/custom-build → main</text>
+    <text x="736" y="478" font-size="20" fill="#E8E4DC">16 files · <tspan fill="#8FA3B8" font-weight="bold">+1,640</tspan> / −35 lines</text>
+    <path d="M 737.1 508.2 L 840.1 507.4 L 840.3 534.6 L 735.8 534.8 Z" stroke-linejoin="round" fill="none" stroke="#B9B2A6" stroke-width="1.5"/>
+    <text x="788" y="526" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14" fill="#B9B2A6" text-anchor="middle">Merged</text>
+    <text x="736" y="590" font-size="14" fill="#A39E96">Its PR lists the proof: 33 tests, type check, build</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
+    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">48 / 57</text>
+  </g>
+</svg>

@@ -1,6 +1,7 @@
 backup/
 live_preview/
 .~lock.*#
+.~*.pptx
 exports/
 svg_final/
 validation/
