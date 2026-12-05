@@ -72,6 +72,7 @@ When the user corrects you, fix the mistake, then add or tighten a row here. A r
 | No stale notes or generated files after a rename or drop | `build.sh` clears them first |
 | The published PDF matches the local one | `verify.sh public`, read-only |
 | Warning and slide counts in messages are computed, never typed | `build.sh` and `verify.sh` compute them |
+| A deck changes only through its SVG sources, notes, specs and build script, never by editing a PPTX, and this includes `submission/` | Nothing. A check that rebuilds `submission/` and compares it with the committed PPTX could enforce it |
 | One PR at a time, and ask before merging or tagging | Nothing. GitHub branch protection could enforce it |
 | Small cards use hand-drawn borders, flat panels only for code | Nothing. Code panels look the same to a linter |
 | Do not commit or push unless asked, and never publish to verify | The harness asks for permission on push. Nothing else |
