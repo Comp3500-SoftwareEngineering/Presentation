@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="marrow1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3B8"/></marker><marker id="marrow2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3B8"/></marker><marker id="marrow3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3B8"/></marker></defs><rect x="0" y="0" width="1280" height="720" fill="#1F1D1B"/>
+<g id="shape-6" data-name="header">
+<g id="shape-2" data-name="Rectangle 2">
+<g>
+<rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
+</g>
+</g>
+<g id="shape-3" data-name="TextBox 3">
+<g>
+<path d="M 75.36 48 L 389.1 48 L 389.1 72.64 L 75.36 72.64 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="75.36" y="64" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="16" fill="#A39E96" font-weight="bold"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="16" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">06 Evolution · Quality gate</tspan></text>
+</g>
+<g id="shape-4" data-name="TextBox 4">
+<g>
+<path d="M 62.48 88 L 834.36 88 L 834.36 146.52 L 62.48 146.52 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="62.48" y="124" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="38" fill="#E8E4DC" font-weight="bold"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="38" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">GitHub Actions checks pull requests</tspan></text>
+</g>
+<g id="shape-5" data-name="TextBox 5">
+<g>
+<path d="M 63.32 140 L 615.7 140 L 615.7 166.28 L 63.32 166.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="63.32" y="156" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill="#D9A3A3" font-weight="bold"><tspan fill="#D9A3A3" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">the workflow calls the repository check script</tspan></text>
+</g>
+</g>
+<g id="shape-30" data-name="main-content">
+<g id="shape-7" data-name="Rectangle 7">
+<g>
+<path d="M 64 254 L 322 254 L 322 504 L 64 504 Z" fill="#2B2926" stroke-width="1" stroke="#4A4642"/>
+</g>
+</g>
+<g id="shape-8" data-name="TextBox 8">
+<g>
+<path d="M 85.04 272.33 L 211.79 272.33 L 211.79 309.29 L 85.04 309.29 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="85.04" y="295" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill="#8FA3B8" font-weight="bold"><tspan fill="#8FA3B8" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Install</tspan></text>
+</g>
+<g id="shape-9" data-name="TextBox 9">
+<g>
+<path d="M 85.24 335.33 L 347.05 335.33 L 347.05 364.59 L 85.24 364.59 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="85.24" y="354" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="18.93" fill="#E8E4DC"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="18.93" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Use the Bun lockfile</tspan></text>
+</g>
+<g id="shape-10" data-name="TextBox 10">
+<g>
+<path d="M 85.32 408 L 263.79 408 L 263.79 434.28 L 85.32 434.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="85.32" y="424" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Reproduce the</tspan></text>
+</g>
+<g id="shape-11" data-name="TextBox 11">
+<g>
+<path d="M 85.32 429 L 250.61 429 L 250.61 455.28 L 85.32 455.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="85.32" y="445" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">dependencies</tspan></text>
+</g>
+<g id="shape-12" data-name="Freeform 12">
+<path d="M 327 360 L 357 360" fill="none" stroke-width="2" stroke="#8FA3B8" marker-end="url(#marrow1)"/>
+</g>
+<g id="shape-13" data-name="Rectangle 13">
+<g>
+<path d="M 362 254 L 620 254 L 620 504 L 362 504 Z" fill="#2B2926" stroke-width="1" stroke="#4A4642"/>
+</g>
+</g>
+<g id="shape-14" data-name="TextBox 14">
+<g>
+<path d="M 383.04 272.33 L 581.84 272.33 L 581.84 309.29 L 383.04 309.29 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="383.04" y="295" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill="#8FA3B8" font-weight="bold"><tspan fill="#8FA3B8" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Type check</tspan></text>
+</g>
+<g id="shape-15" data-name="TextBox 15">
+<g>
+<path d="M 383.24 335.33 L 571.97 335.33 L 571.97 364.59 L 383.24 364.59 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="383.24" y="354" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="18.93" fill="#E8E4DC"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="18.93" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">bun run check</tspan></text>
+</g>
+<g id="shape-16" data-name="TextBox 16">
+<g>
+<path d="M 383.32 408 L 581.8 408 L 581.8 434.28 L 383.32 434.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="383.32" y="424" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Check the Astro</tspan></text>
+</g>
+<g id="shape-17" data-name="TextBox 17">
+<g>
+<path d="M 383.32 429 L 486.43 429 L 486.43 455.28 L 383.32 455.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="383.32" y="445" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">project</tspan></text>
+</g>
+<g id="shape-18" data-name="Freeform 18">
+<path d="M 625 360 L 655 360" fill="none" stroke-width="2" stroke="#8FA3B8" marker-end="url(#marrow2)"/>
+</g>
+<g id="shape-19" data-name="Rectangle 19">
+<g>
+<path d="M 660 254 L 918 254 L 918 504 L 660 504 Z" fill="#2B2926" stroke-width="1" stroke="#4A4642"/>
+</g>
+</g>
+<g id="shape-20" data-name="TextBox 20">
+<g>
+<path d="M 681.04 272.33 L 777.94 272.33 L 777.94 309.29 L 681.04 309.29 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="681.04" y="295" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill="#8FA3B8" font-weight="bold"><tspan fill="#8FA3B8" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Test</tspan></text>
+</g>
+<g id="shape-21" data-name="TextBox 21">
+<g>
+<path d="M 681.24 335.33 L 807.25 335.33 L 807.25 364.59 L 681.24 364.59 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="681.24" y="354" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="18.93" fill="#E8E4DC"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="18.93" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">bun test</tspan></text>
+</g>
+<g id="shape-22" data-name="TextBox 22">
+<g>
+<path d="M 681.32 408 L 941.21 408 L 941.21 434.28 L 681.32 434.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="681.32" y="424" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Run the website suite</tspan></text>
+</g>
+<g id="shape-23" data-name="Freeform 23">
+<path d="M 923 360 L 953 360" fill="none" stroke-width="2" stroke="#8FA3B8" marker-end="url(#marrow3)"/>
+</g>
+<g id="shape-24" data-name="Rectangle 24">
+<g>
+<path d="M 958 254 L 1216 254 L 1216 504 L 958 504 Z" fill="#2B2926" stroke-width="1" stroke="#4A4642"/>
+</g>
+</g>
+<g id="shape-25" data-name="TextBox 25">
+<g>
+<path d="M 979.04 272.33 L 1077.42 272.33 L 1077.42 309.29 L 979.04 309.29 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="979.04" y="295" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill="#8FA3B8" font-weight="bold"><tspan fill="#8FA3B8" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Build</tspan></text>
+</g>
+<g id="shape-26" data-name="TextBox 26">
+<g>
+<path d="M 979.24 335.33 L 1155.42 335.33 L 1155.42 364.59 L 979.24 364.59 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="979.24" y="354" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="18.93" fill="#E8E4DC"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="18.93" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">bun run build</tspan></text>
+</g>
+<g id="shape-27" data-name="TextBox 27">
+<g>
+<path d="M 979.32 408 L 1183.79 408 L 1183.79 434.28 L 979.32 434.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="979.32" y="424" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Check the static</tspan></text>
+</g>
+<g id="shape-28" data-name="TextBox 28">
+<g>
+<path d="M 979.32 429 L 1075.64 429 L 1075.64 455.28 L 979.32 455.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="979.32" y="445" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">export</tspan></text>
+</g>
+<g id="shape-29" data-name="TextBox 29">
+<g>
+<path d="M 63.2 551.33 L 1054.67 551.33 L 1054.67 582.13 L 63.2 582.13 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="63.2" y="570" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill="#E8E4DC"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">CI runs the frontend checks, Go checks and Docker builds.</tspan></text>
+</g>
+</g>
+<g id="shape-31" data-name="TextBox 31">
+<g>
+<path d="M 1137.22 672 L 1216.52 672 L 1216.52 692.12 L 1137.22 692.12 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="1216.52" y="684" text-anchor="end" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="13.07" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="13.07" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">62 / 68</tspan></text>
+</g></svg>

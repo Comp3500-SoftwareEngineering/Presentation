@@ -10,7 +10,7 @@ A clean rebuild turns `svg_output/` and `notes/total.md` into `Group56_Progress_
 
 ## How to get to it (user POV)
 
-- A teammate edits a slide and runs `./build.sh`.
+- A teammate edits a slide and runs `./build.sh review`.
 - Someone restores the ppt-master skill and rebuilds.
 
 ## Driving it with verify.sh

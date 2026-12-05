@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720"><rect x="0" y="0" width="1280" height="720" fill="#1F1D1B"/>
+<g id="shape-6" data-name="header">
+<g id="shape-2" data-name="Rectangle 2">
+<g>
+<rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
+</g>
+</g>
+<g id="shape-3" data-name="TextBox 3">
+<g>
+<path d="M 75.36 48 L 309.15 48 L 309.15 72.64 L 75.36 72.64 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="75.36" y="64" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="16" fill="#A39E96" font-weight="bold"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="16" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">02 Design · Context</tspan></text>
+</g>
+<g id="shape-4" data-name="TextBox 4">
+<g>
+<path d="M 62.48 88 L 622.89 88 L 622.89 146.52 L 62.48 146.52 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="62.48" y="124" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="38" fill="#E8E4DC" font-weight="bold"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="38" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">the system boundary</tspan></text>
+</g>
+<g id="shape-5" data-name="TextBox 5">
+<g>
+<path d="M 63.32 140 L 628 140 L 628 166.28 L 63.32 166.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="63.32" y="156" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill="#D9A3A3" font-weight="bold"><tspan fill="#D9A3A3" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">4RC serves public shoppers and signed-in staff</tspan></text>
+</g>
+</g>
+<g id="shape-25" data-name="main-content">
+<g id="shape-7" data-name="Rectangle 7">
+<g>
+<path d="M 64 208 L 616 208 L 616 606 L 64 606 Z" fill="#2B2926" stroke-width="1" stroke="#4A4642"/>
+</g>
+</g>
+<g id="shape-8" data-name="TextBox 8">
+<g>
+<path d="M 87.04 222.33 L 384.34 222.33 L 384.34 259.29 L 87.04 259.29 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="87.04" y="245" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill="#8FA3B8" font-weight="bold"><tspan fill="#8FA3B8" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Customer-facing</tspan></text>
+</g>
+<g id="shape-9" data-name="Freeform 9">
+<path d="M 88 261 L 592 261" fill="none" stroke-width="1" stroke="#4A4642"/>
+</g>
+<g id="shape-10" data-name="TextBox 10">
+<g>
+<path d="M 87.2 280.33 L 349.34 280.33 L 349.34 311.13 L 87.2 311.13 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="87.2" y="299" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill="#E8E4DC" font-weight="bold"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Public storefront</tspan></text>
+</g>
+<g id="shape-11" data-name="TextBox 11">
+<g>
+<path d="M 87.32 308 L 602.81 308 L 602.81 334.28 L 87.32 334.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="87.32" y="324" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Home, catalogue, search and product pages.</tspan></text>
+</g>
+<g id="shape-12" data-name="TextBox 12">
+<g>
+<path d="M 87.2 348.33 L 279.27 348.33 L 279.27 379.13 L 87.2 379.13 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="87.2" y="367" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill="#E8E4DC" font-weight="bold"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Custom Build</tspan></text>
+</g>
+<g id="shape-13" data-name="TextBox 13">
+<g>
+<path d="M 87.32 376 L 703.38 376 L 703.38 402.28 L 87.32 402.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="87.32" y="392" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">One configurable part per category, with quantities.</tspan></text>
+</g>
+<g id="shape-14" data-name="TextBox 14">
+<g>
+<path d="M 87.2 416.33 L 325.72 416.33 L 325.72 447.13 L 87.2 447.13 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="87.2" y="435" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill="#E8E4DC" font-weight="bold"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Account service</tspan></text>
+</g>
+<g id="shape-15" data-name="TextBox 15">
+<g>
+<path d="M 87.32 444 L 647.98 444 L 647.98 470.28 L 87.32 470.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="87.32" y="460" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Optional sign-in and build sync across browsers.</tspan></text>
+</g>
+<g id="shape-16" data-name="Rectangle 16">
+<g>
+<path d="M 664 208 L 1216 208 L 1216 606 L 664 606 Z" fill="#2B2926" stroke-width="1" stroke="#4A4642"/>
+</g>
+</g>
+<g id="shape-17" data-name="TextBox 17">
+<g>
+<path d="M 687.04 222.33 L 1006.06 222.33 L 1006.06 259.29 L 687.04 259.29 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="687.04" y="245" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill="#8FA3B8" font-weight="bold"><tspan fill="#8FA3B8" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Staff and support</tspan></text>
+</g>
+<g id="shape-18" data-name="Freeform 18">
+<path d="M 688 261 L 1192 261" fill="none" stroke-width="1" stroke="#4A4642"/>
+</g>
+<g id="shape-19" data-name="TextBox 19">
+<g>
+<path d="M 687.2 280.33 L 880.68 280.33 L 880.68 311.13 L 687.2 311.13 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="687.2" y="299" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill="#E8E4DC" font-weight="bold"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Staff Portal</tspan></text>
+</g>
+<g id="shape-20" data-name="TextBox 20">
+<g>
+<path d="M 687.32 308 L 1225.39 308 L 1225.39 334.28 L 687.32 334.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="687.32" y="324" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Role-gated sample order and stock workflows.</tspan></text>
+</g>
+<g id="shape-21" data-name="TextBox 21">
+<g>
+<path d="M 687.2 348.33 L 864.5 348.33 L 864.5 379.13 L 687.2 379.13 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="687.2" y="367" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill="#E8E4DC" font-weight="bold"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Setup guide</tspan></text>
+</g>
+<g id="shape-22" data-name="TextBox 22">
+<g>
+<path d="M 687.32 376 L 1258.12 376 L 1258.12 402.28 L 687.32 402.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="687.32" y="392" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">An unlisted page explains configuration and tools.</tspan></text>
+</g>
+<g id="shape-23" data-name="TextBox 23">
+<g>
+<path d="M 687.2 416.33 L 1050.9 416.33 L 1050.9 447.13 L 687.2 447.13 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="687.2" y="435" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill="#E8E4DC" font-weight="bold"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Future logistics services</tspan></text>
+</g>
+<g id="shape-24" data-name="TextBox 24">
+<g>
+<path d="M 687.32 444 L 1305.63 444 L 1305.63 470.28 L 687.32 470.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="687.32" y="460" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17.07" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Persistent orders, checkout and courier integration.</tspan></text>
+</g>
+</g>
+<g id="shape-26" data-name="TextBox 26">
+<g>
+<path d="M 1137.22 672 L 1216.52 672 L 1216.52 692.12 L 1137.22 692.12 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="1216.52" y="684" text-anchor="end" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="13.07" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="13.07" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">12 / 68</tspan></text>
+</g></svg>

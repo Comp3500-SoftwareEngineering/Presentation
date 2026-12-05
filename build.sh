@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
+# ./build.sh          builds Group56_Final_Video.pptx from final_video/
+# ./build.sh review   builds the 49-slide progress review from the repo root
+case "${1:-final}" in final|review) MODE=${1:-final};; *) echo "usage: $0 [final|review]" >&2; exit 2;; esac
 if { [ -t 1 ] || [ -n "${FORCE_COLOR:-}" ]; } && [ -z "${NO_COLOR:-}" ]; then
   B=$'\e[1m'; D=$'\e[2m'; R=$'\e[31m'; G=$'\e[32m'; Y=$'\e[33m'; C=$'\e[36m'; M=$'\e[35m'; Z=$'\e[0m'
 else B=; D=; R=; G=; Y=; C=; M=; Z=; fi
@@ -20,6 +23,31 @@ size()  { du -h "$1" | cut -f1; }
 printf '%s%s╭──────────────────────────────────────────────╮%s\n' "$B" "$M" "$Z"
 printf '%s%s│  Group 56 deck build                         │%s\n' "$B" "$M" "$Z"
 printf '%s%s╰──────────────────────────────────────────────╯%s\n' "$B" "$M" "$Z"
+if [ "$MODE" = final ]; then
+  ROOT=$PWD; SRC=final_video; OUT=$ROOT/Group56_Final_Video.pptx
+  P=~/tools/ppt-master/.venv/bin/python; S=~/.claude/skills/ppt-master/scripts
+  run() { "$@" > "$LOG/step.txt" 2>&1 || fail "$2" "$LOG/step.txt"; }
+  TOTAL_STEPS=3
+  rm -rf $SRC/exports $SRC/svg_final $SRC/validation $SRC/notes/slide_*.md
+  step "Check every SVG with the ppt-master quality gate"
+  run $P $S/svg_quality_checker.py $SRC --quick-generate --stage final --json
+  done_ "The quality gate passed"
+  step "Export the PPTX with speaker notes"
+  run $P $S/total_md_split.py $SRC
+  run $P $S/finalize_svg.py $SRC
+  run $P $S/svg_to_pptx.py $SRC --quick-generate --with-notes -o "$LOG/deck.pptx"
+  done_ "Exported"
+  step "Widen the text boxes and embed the fonts"
+  run python3 embed_font.py "$LOG/deck.pptx"
+  SLIDES=$(ls $SRC/svg_output/*.svg | wc -l)
+  PS=$(unzip -l "$LOG/deck.pptx" | grep -cE 'slides/slide[0-9]+\.xml$' || true)
+  PN=$(unzip -l "$LOG/deck.pptx" | grep -cE 'notesSlides/notesSlide[0-9]+\.xml$' || true)
+  [ "$PS" = "$SLIDES" ] && [ "$PN" = "$SLIDES" ] || fail "Expected $SLIDES slides and notes, got $PS and $PN"
+  cp "$LOG/deck.pptx" "$OUT"
+  rm -rf $SRC/exports $SRC/svg_final $SRC/validation $SRC/notes/slide_*.md "$LOG"
+  done_ "Group56_Final_Video.pptx, $PS slides with notes, $(size "$OUT")"
+  exit 0
+fi
 SLIDES=$(ls svg_output/*.svg | wc -l); NOTES=$(grep -c '^# ' notes/total.md)
 info "Source has ${B}$SLIDES${Z} slides in svg_output/ and ${B}$NOTES${Z} note sections in notes/total.md."
 LAST=$(find svg_output images notes/total.md design_spec.md spec_lock.md -type f -printf '%T@ %p\n' | sort -n | tail -1)

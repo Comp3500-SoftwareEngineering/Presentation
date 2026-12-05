@@ -11,10 +11,10 @@ The "app" is a deck, not a server. What a user touches is `Group56_Progress_Revi
 
 ```bash
 .claude/skills/verify-deck/verify.sh doctor    # first, and whenever anything looks off
-.claude/skills/verify-deck/verify.sh build     # runs ./build.sh from an empty generated state, takes about a minute
+.claude/skills/verify-deck/verify.sh build     # runs ./build.sh review from an empty generated state, takes about a minute
 ```
 
-Ready means `build` printed `ok    quality gate: 0 errors` and exited 0. `build.sh` deletes `exports/`, `svg_final/`, `validation/` and the old `notes/NN_*.md` before it starts, so a renamed or dropped slide cannot leave a stale file behind. Never run `./build.sh` yourself while `build` holds the lock.
+Ready means `build` printed `ok    quality gate: 0 errors` and exited 0. `build.sh` deletes `exports/`, `svg_final/`, `validation/` and the old `notes/NN_*.md` before it starts, so a renamed or dropped slide cannot leave a stale file behind. Never run `./build.sh review` yourself while `build` holds the lock.
 
 The build rewrites `Group56_Progress_Review.pptx` and `.pdf` byte for byte differently each time (timestamps). If you only verified and changed no source, restore them with `git checkout -- Group56_Progress_Review.pptx Group56_Progress_Review.pdf` instead of committing noise.
 

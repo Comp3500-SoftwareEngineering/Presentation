@@ -22,7 +22,7 @@ doctor() { # read-only: is this checkout worth building/driving?
 
 build() { # full rebuild from empty generated state. build.sh deletes exports/svg_final/validation itself.
   mkdir "$LOCK" 2>/dev/null || { echo "another build holds $LOCK"; return 2; }
-  mkdir -p "$EVID"; ./build.sh 2>&1 | tee "$EVID/build.log"; local rc=${PIPESTATUS[0]}
+  mkdir -p "$EVID"; ./build.sh review 2>&1 | tee "$EVID/build.log"; local rc=${PIPESTATUS[0]}
   grep -q "With errors: 0" "$EVID/build.log" && ok "quality gate: 0 errors" || bad "quality gate did not report 0 errors"
   [ $rc -eq 0 ] && [ $FAILS -eq 0 ]
 }

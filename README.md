@@ -1,12 +1,12 @@
 # Group 56 · Progress review slides
 
-**Submission deck** [Group56_Submission.pptx](Group56_Submission.pptx) has 57 slides with speaker notes. It follows the 49-page progress-review PDF and inserts eight slides into the relevant sections. The editable source and build instructions are in [`submission/`](submission/README.md).
+**Final video deck** [Group56_Final_Video.pptx](Group56_Final_Video.pptx) has 68 slides with speaker notes. It is based on the 49-page progress-review PDF. Its sources are in `final_video/`; `./build.sh` rebuilds it.
 
 ## November progress review
 
 This section documents the original COMP 3500SEF progress review (23 Nov 2026, L03). [`Group56_Progress_Review.pdf`](Group56_Progress_Review.pdf) is the 49-page reference used for the submission deck. [`Group56_Progress_Review.pptx`](Group56_Progress_Review.pptx) is the archived progress-review PowerPoint. The submission deck uses the [4RC storefront](https://website.ummit.workers.dev/) for its demo link.
 
-`./build.sh` also writes a PDF copy (no speaker notes). Both files are published on R2, in the `drive` and `resource` buckets:
+`./build.sh review` also writes a PDF copy (no speaker notes). Both files are published on R2, in the `drive` and `resource` buckets:
 
 - https://drive.lamkin.me/Group56_Progress_Review.pptx
 - https://drive.lamkin.me/Group56_Progress_Review.pdf
@@ -31,7 +31,7 @@ cf r2 objects put Group56_Progress_Review.pptx --bucket-name drive --file Group5
 3. Rebuild the deck:
 
    ```bash
-   ./build.sh
+   ./build.sh review
    ```
 
    This checks the SVGs, exports the PPTX, embeds the fonts and writes the PDF.

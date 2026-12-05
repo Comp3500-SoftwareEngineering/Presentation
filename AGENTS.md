@@ -13,7 +13,8 @@ The deck presents a separate repo, `../website` (Astro + UnoCSS + Bun storefront
 ## Commands
 
 ```bash
-./build.sh                                   # full rebuild: clean → check → split notes → finalize → export → copy → embed fonts → PDF
+./build.sh                                   # Group56_Final_Video.pptx (68 slides) from final_video/
+./build.sh review                            # progress review, full rebuild: clean → check → split notes → finalize → export → copy → embed fonts → PDF
 rsvg-convert -w 1280 svg_output/22_testing_map.svg -o /tmp/preview.png   # preview one slide with the real fonts
 cf r2 objects put Group56_Progress_Review.pdf --bucket-name drive --file Group56_Progress_Review.pdf --content-type application/pdf   # publish the PDF (the PPTX goes the same way); repeat with --bucket-name resource
 ```
@@ -72,7 +73,7 @@ When the user corrects you, fix the mistake, then add or tighten a row here. A r
 | No stale notes or generated files after a rename or drop | `build.sh` clears them first |
 | The published PDF matches the local one | `verify.sh public`, read-only |
 | Warning and slide counts in messages are computed, never typed | `build.sh` and `verify.sh` compute them |
-| A deck changes only through its SVG sources, notes, specs and build script, never by editing a PPTX, and this includes `submission/` | Nothing. A check that rebuilds `submission/` and compares it with the committed PPTX could enforce it |
+| A deck changes only through its SVG sources, notes and build script, never by editing a PPTX, and this includes `final_video/` | Nothing. A check that rebuilds `final_video/` and compares it with the committed PPTX could enforce it |
 | One PR at a time, and ask before merging or tagging | Nothing. GitHub branch protection could enforce it |
 | Small cards use hand-drawn borders, flat panels only for code | Nothing. Code panels look the same to a linter |
 | Do not commit or push unless asked, and never publish to verify | The harness asks for permission on push. Nothing else |
