@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Group 56's final video deck for COMP 3500SEF (Software Engineering, HKMU, lecture group L03): a recorded presentation that follows `../report/script.md` (the course limit is 15 to 25 minutes). The deliverable is `Group56_Final_Video.pptx` (the recorded slides, then an appendix). The November progress review deck is retired and lives only in git history.
+Group 56's final video deck for COMP 3500SEF (Software Engineering, HKMU, lecture group L03): a recorded presentation that follows `../report/script.md` (the course limit is 15 to 25 minutes). The deliverable is `Group56_Final_Video.pptx` (the recorded slides, then an appendix), with `Group56_Final_Video.pdf` beside it. The November progress review deck is retired and lives only in git history.
 
 The repo root is a [ppt-master](~/tools/ppt-master) project. `svg_output/*.svg` (one file per slide) and `notes/total.md` are the source. Everything else is generated or reference material.
 

@@ -4,12 +4,12 @@
 set -uo pipefail
 ROOT="$(cd "$(dirname "$0")/../../.." && pwd)"; cd "$ROOT"
 EVID="${EVID:-/tmp/verify-deck-evidence}"; LOCK=/tmp/verify-deck.lock
-PPTX=Group56_Final_Video.pptx
+PPTX=Group56_Final_Video.pptx; PDF=Group56_Final_Video.pdf
 ok(){ printf 'ok    %s\n' "$*"; }; bad(){ printf 'FAIL  %s\n' "$*"; FAILS=$((FAILS+1)); }
 FAILS=0
 
 doctor() { # read-only: is this checkout worth building/driving?
-  for t in rsvg-convert unzip python3; do command -v $t >/dev/null && ok "tool $t" || bad "missing tool $t"; done
+  for t in rsvg-convert pdfinfo unzip python3; do command -v $t >/dev/null && ok "tool $t" || bad "missing tool $t"; done
   [ -x ~/tools/ppt-master/.venv/bin/python ] && ok "ppt-master venv" || bad "no ~/tools/ppt-master/.venv (clone ppt-master and build its venv)"
   [ -f ~/.claude/skills/ppt-master/scripts/svg_quality_checker.py ] && ok "ppt-master skill at ~/.claude/skills/ppt-master" || bad "ppt-master skill missing"
   for f in "Shantell Sans" "Comic Shanns Mono"; do fc-list | grep -i "$f" >/dev/null && ok "font $f installed" || bad "font $f not installed (copy fonts/*.ttf to ~/.local/share/fonts, run fc-cache -f)"; done
@@ -28,9 +28,9 @@ build() { # full rebuild from empty generated state. build.sh deletes exports/sv
 
 check_counts() { # cross-checks that every count and number in the deck agrees
   mkdir -p "$EVID"
-  python3 -I - "$PPTX" <<'PY' | tee "$EVID/check.txt"
-import re,sys,zipfile,pathlib
-pptx=sys.argv[1]; fails=0
+  python3 -I - "$PPTX" "$PDF" <<'PY' | tee "$EVID/check.txt"
+import re,sys,zipfile,pathlib,subprocess
+pptx,pdf=sys.argv[1:3]; fails=0
 def ok(m): print('ok   ',m)
 def bad(m):
     global fails; fails+=1; print('FAIL ',m)
@@ -59,6 +59,9 @@ pres=z.read('ppt/presentation.xml').decode()
 (ok if pres.count('<p:embeddedFont>')==2 and len([x for x in names if x.startswith('ppt/fonts/')])==3 else bad)('pptx embeds Shantell Sans (regular, bold) and Comic Shanns Mono')
 theme=z.read('ppt/theme/theme1.xml').decode()
 (ok if 'typeface="Shantell Sans"' in theme else bad)('theme font is Shantell Sans')
+pages=re.search(r'Pages:\s+(\d+)',subprocess.run(['pdfinfo',pdf],capture_output=True,text=True).stdout)
+pages=int(pages.group(1)) if pages else 0
+(ok if pages==n else bad)(f'pdf has {pages} pages == {n}')
 print('RESULT','PASS' if not fails else f'{fails} FAILED'); sys.exit(1 if fails else 0)
 PY
 }

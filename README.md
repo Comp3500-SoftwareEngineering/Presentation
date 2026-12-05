@@ -1,6 +1,6 @@
 # Group 56 · Final video slides
 
-[Group56_Final_Video.pptx](Group56_Final_Video.pptx) has speaker notes on every slide. The slides before the appendix follow the running order in the report repo's `script.md`; the rest are in the appendix. The sources are in this repo root.
+[Group56_Final_Video.pptx](Group56_Final_Video.pptx) has speaker notes on every slide. [Group56_Final_Video.pdf](Group56_Final_Video.pdf) is the same slides without notes. The slides before the appendix follow the running order in the report repo's `script.md`; the rest are in the appendix. The sources are in this repo root.
 
 ## Edit and rebuild
 

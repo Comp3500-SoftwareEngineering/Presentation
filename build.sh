@@ -4,7 +4,7 @@ cd "$(dirname "$0")"
 if { [ -t 1 ] || [ -n "${FORCE_COLOR:-}" ]; } && [ -z "${NO_COLOR:-}" ]; then
   B=$'\e[1m'; D=$'\e[2m'; R=$'\e[31m'; G=$'\e[32m'; Y=$'\e[33m'; C=$'\e[36m'; M=$'\e[35m'; Z=$'\e[0m'
 else B=; D=; R=; G=; Y=; C=; M=; Z=; fi
-TOTAL_STEPS=6; STEP=0; T0=$(date +%s%N); LOG=$(mktemp -d /tmp/build-deck.XXXXXX); QC_JSON=/tmp/qc.json
+TOTAL_STEPS=7; STEP=0; T0=$(date +%s%N); LOG=$(mktemp -d /tmp/build-deck.XXXXXX); QC_JSON=/tmp/qc.json
 now() { date +%s%N; }
 secs() { awk -v a="$1" -v b="$2" 'BEGIN{printf "%.1fs",(b-a)/1e9}'; }
 head_() { printf '\n%s%s▸ [%d/%d] %s%s\n' "$B" "$C" "$STEP" "$TOTAL_STEPS" "$1" "$Z"; }
@@ -42,7 +42,7 @@ FONTW=$(grep -c 'non-PPT-safe' "$LOG/qc.txt" || true)
 OTHERW=$(grep '\[WARN\]' "$LOG/qc.txt" | grep -vc 'non-PPT-safe\|With warnings\|Passed (with warnings)' || true)
 ERRLINE=$(grep "With errors" "$LOG/qc.txt" | sed 's/^ *\[ERROR\] *//; s/^ *//')
 good "$ERRLINE"
-[ "$FONTW" -gt 0 ] && info "$FONTW font warnings. Shantell Sans and Comic Shanns Mono are not standard PowerPoint fonts, so step 6 embeds them."
+[ "$FONTW" -gt 0 ] && info "$FONTW font warnings. Shantell Sans and Comic Shanns Mono are not standard PowerPoint fonts, so step 7 embeds them."
 [ "$OTHERW" -gt 0 ] && warn "$OTHERW layout and authoring warnings, which are not errors. Details are in $QC_JSON."
 done_ "The quality gate passed"
 step "Split the speaker notes"
@@ -51,6 +51,9 @@ done_ "Wrote $(ls notes/[0-9]*.md | wc -l) note files"
 step "Embed the images into the SVGs"
 $P $S/finalize_svg.py . > "$LOG/final.txt" 2>&1 || fail "finalize_svg failed" "$LOG/final.txt"
 done_ "Wrote $(ls svg_final/*.svg | wc -l) final SVGs, $(du -sh svg_final | cut -f1) in total"
+step "Export the PDF"
+rsvg-convert -f pdf -o Group56_Final_Video.pdf svg_final/*.svg 2> "$LOG/pdf.txt" || fail "rsvg-convert failed" "$LOG/pdf.txt"
+done_ "Exported Group56_Final_Video.pdf, $(size Group56_Final_Video.pdf). It has no speaker notes"
 step "Export the PPTX"
 $P $S/svg_to_pptx.py . > "$LOG/pptx.txt" 2>&1 || fail "svg_to_pptx failed" "$LOG/pptx.txt"
 EXPORT=$(ls -t exports/*.pptx | head -1)
@@ -64,13 +67,15 @@ done_ "The PPTX is now $(size Group56_Final_Video.pptx)"
 rm -rf exports svg_final validation
 PS=$(unzip -l Group56_Final_Video.pptx | grep -cE 'slides/slide[0-9]+\.xml$' || true)
 PN=$(unzip -l Group56_Final_Video.pptx | grep -cE 'notesSlides/notesSlide[0-9]+\.xml$' || true)
+PP=$(pdfinfo Group56_Final_Video.pdf | awk '/Pages/{print $2}')
 mark() { [ "$1" = "$2" ] && printf '%s✓%s' "$G" "$Z" || printf '%s✗ expected %s%s' "$R" "$2" "$Z"; }
 printf '\n%s%sSummary%s\n' "$B" "$M" "$Z"
 printf '  %-18s %s%3s%s  %s\n' "Slides in PPTX" "$B" "$PS" "$Z" "$(mark "$PS" "$SLIDES")"
 printf '  %-18s %s%3s%s  %s\n' "Notes in PPTX"  "$B" "$PN" "$Z" "$(mark "$PN" "$SLIDES")"
+printf '  %-18s %s%3s%s  %s\n' "Pages in PDF"   "$B" "$PP" "$Z" "$(mark "$PP" "$SLIDES")"
 printf '  %-18s %s\n' "PPTX" "Group56_Final_Video.pptx, $(size Group56_Final_Video.pptx)"
 printf '  %-18s %s\n' "Time" "$(secs "$T0" "$(now)")"
-if [ "$PS" != "$SLIDES" ] || [ "$PN" != "$SLIDES" ]; then
+if [ "$PS" != "$SLIDES" ] || [ "$PN" != "$SLIDES" ] || [ "$PP" != "$SLIDES" ]; then
   printf '\n%s%s✗ The counts disagree. Run .claude/skills/verify-deck/verify.sh check.%s\n' "$B" "$R" "$Z"; exit 1
 fi
 printf '\n%s%s✓ Build finished.%s %sNext, run .claude/skills/verify-deck/verify.sh check.%s\n' "$B" "$G" "$Z" "$D" "$Z"
