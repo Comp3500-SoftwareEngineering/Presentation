@@ -13,3 +13,5 @@ PPT_MASTER_HOME=/path/to/ppt-master ./submission/build.sh /tmp/Group56_Submissio
 ```
 
 The script validates the sources, exports editable shapes, and embeds the fonts. The default output is `submission/exports/Group56_Submission.pptx`.
+
+`added_slides/` holds the SVG sources of slides 2, 13, 21, 29 to 32 and 66, named by their position in the PowerPoint. `build.sh` does not read that folder.
