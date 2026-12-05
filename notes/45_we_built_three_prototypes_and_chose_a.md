@@ -1,0 +1,1 @@
+[Appendix] We tried three prototypes before building the site. A grouped parts by role in a catalogue. B showed one build sheet at a time, which made it harder to browse. C mapped out how parts connect, which was too much for the first version. We picked A because it matched the browsing stories. The homepage later mixed ideas from A and C.

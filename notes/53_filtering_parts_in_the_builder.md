@@ -1,1 +1,0 @@
-[Appendix] The picker gets its first list from filterParts. In Compatible only mode, it passes the active slot, the current build and that list to filterOptions. Show all parts keeps the filtered list and marks the parts that fit. Both modes refresh the rows and the Parts count.

@@ -1,1 +1,0 @@
-[Appendix] With that design in place, we can look at how the site runs.

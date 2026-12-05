@@ -1,1 +1,0 @@
-[Appendix] A scripted test runs through a scenario we write. Bombadil tries a wider range of actions and checks a rule after each step. One of our rules is that the build total must equal the sum of the line prices.

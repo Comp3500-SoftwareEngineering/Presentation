@@ -1,1 +1,0 @@
-[Appendix] This clip is from an earlier run on the storefront. You can see how Bombadil explores the site at random.

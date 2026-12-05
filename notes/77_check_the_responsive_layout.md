@@ -1,1 +1,0 @@
-[Appendix] We run the browser test at 320, 390, 768 and 1440 pixels. At each width, we check the column count and look for sideways scrolling. We also check that the mobile buttons are at least forty-four pixels tall.

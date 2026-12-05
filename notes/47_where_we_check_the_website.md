@@ -1,0 +1,1 @@
+[Appendix] We ran the Bun suite locally at commit b e six d c seven four. All two hundred and thirty-six tests passed. We also use browser journeys and Bombadil. Cloudflare deployment runs separately.

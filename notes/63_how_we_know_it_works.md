@@ -1,1 +1,0 @@
-[Appendix] We tested the site at several levels, from individual rules to browser behaviour.

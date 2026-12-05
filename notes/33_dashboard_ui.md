@@ -1,0 +1,1 @@
+[Jack] We contributed the dashboard UI on top of Ryan Chau’s Staff Portal. We brought order totals and customer names into the overview so staff can scan it before opening a record. This view uses earlier demo data.

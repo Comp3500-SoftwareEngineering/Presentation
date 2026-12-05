@@ -1,1 +1,0 @@
-[Appendix] Shoppers need one place to compare parts and see which ones fit together. Staff need to practise handling orders and stock, so we gave them a demo with sample records.

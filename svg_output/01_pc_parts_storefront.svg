@@ -154,7 +154,7 @@
 </g>
 </g>
 <g id="shape-34" data-name="Image 34">
-<svg x="688" y="124" width="592" height="472" viewBox="0 0 0.7839 1" preserveAspectRatio="none" overflow="hidden"><image href="../images/image_76da3e3b17d4be05.png" x="0" y="0" width="1" height="1" preserveAspectRatio="none"/></svg>
+<image href="../images/home_cover.png" x="688" y="124" width="592" height="472" preserveAspectRatio="none"/>
 </g>
 <g id="shape-35" data-name="Freeform 35">
 <path d="M 688 124 C 884.8 125.07 1082.13 125.07 1280 124" fill="none" stroke-width="1" stroke-linecap="round" stroke="#4A4642"/>

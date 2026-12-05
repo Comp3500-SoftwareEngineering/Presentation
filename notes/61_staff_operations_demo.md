@@ -1,1 +1,0 @@
-[Appendix] This example uses sample staff records. Eligible staff can find a sample order, reserve stock, pick the items and mark it shipped. When the API uses MongoDB, sample staff changes survive a reload. Customer orders are stored separately and have their own administrator view. Customer-order reservation applies only to items with a stock record.

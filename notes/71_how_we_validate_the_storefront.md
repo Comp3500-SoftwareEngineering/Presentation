@@ -1,1 +1,0 @@
-[Appendix] For the next two builder cases, we'll show what we entered, what we expected and what actually happened in the browser.

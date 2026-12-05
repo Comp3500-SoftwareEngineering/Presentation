@@ -1,1 +1,0 @@
-[Ryan Chau] The Overview used to show only sample orders. We added Recent customer orders so administrators can open them right from this page. The sample orders are in their own section below. Here's the order we just saw in My Orders. We’ll hand over to Ryan Chan to show what an administrator does with a pending order.

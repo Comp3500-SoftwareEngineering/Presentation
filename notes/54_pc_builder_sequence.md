@@ -1,1 +1,0 @@
-[Appendix] In Show all parts mode, a shopper picks an AM5 processor and an LGA1700 motherboard. The builder checks the pair, shows the socket warning and leaves both parts selected. The browser can then save the updated build.

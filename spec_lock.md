@@ -54,26 +54,19 @@
 
 ## images
 - dashboard: images/dashboard.png | source=user | crop=adaptive
+- tony_heading_catalogue: images/tony_heading_catalogue.png | source=user | crop=adaptive
+- tony_heading_builder: images/tony_heading_builder.png | source=user | crop=adaptive
+- tony_heading_account: images/tony_heading_account.png | source=user | crop=adaptive
+- tony_view_specs: images/tony_view_specs.png | source=user | crop=adaptive
 - image1: images/image1.png | source=user | crop=adaptive
 - image2: images/image2.png | source=user | crop=adaptive
 - image3: images/image3.png | source=user | crop=adaptive
 - image4: images/image4.png | source=user | crop=adaptive
 - image5: images/image5.png | source=user | crop=adaptive
-- image_030edf356499edbd: images/image_030edf356499edbd.png | source=user | crop=adaptive
-- image_0cb0fbb4a7efaa1a: images/image_0cb0fbb4a7efaa1a.png | source=user | crop=adaptive
-- image_1857248d37cc02a0: images/image_1857248d37cc02a0.png | source=user | crop=adaptive
 - image_194d1359dea5a1d4: images/image_194d1359dea5a1d4.png | source=user | crop=adaptive
 - image_1b564c4e30bc4a65: images/image_1b564c4e30bc4a65.png | source=user | crop=adaptive
-- image_1f779e4fd43135f4: images/image_1f779e4fd43135f4.png | source=user | crop=adaptive
-- image_29f72df80c2ed46e: images/image_29f72df80c2ed46e.png | source=user | crop=adaptive
-- image_32a3c9165309074e: images/image_32a3c9165309074e.png | source=user | crop=adaptive
-- image_76da3e3b17d4be05: images/image_76da3e3b17d4be05.png | source=user | crop=adaptive
-- image_8ad1aac2fd699427: images/image_8ad1aac2fd699427.png | source=user | crop=adaptive
-- image_90aa5c4e5e7e8461: images/image_90aa5c4e5e7e8461.png | source=user | crop=adaptive
-- image_ac6407bf7be89cda: images/image_ac6407bf7be89cda.png | source=user | crop=adaptive
-- image_c4901028ab175351: images/image_c4901028ab175351.png | source=user | crop=adaptive
+- home_cover: images/home_cover.png | source=user | crop=adaptive
 - image_d6b736dbc826a44f: images/image_d6b736dbc826a44f.png | source=user | crop=adaptive
-- image_faf3ca441c329151: images/image_faf3ca441c329151.png | source=user | crop=adaptive
 
 ## page_rhythm
 - P01: anchor
@@ -127,45 +120,6 @@
 - P49: dense
 - P50: dense
 - P51: dense
-- P52: dense
-- P53: dense
-- P54: dense
-- P55: dense
-- P56: dense
-- P57: dense
-- P58: dense
-- P59: dense
-- P60: dense
-- P61: dense
-- P62: dense
-- P63: dense
-- P64: dense
-- P65: dense
-- P66: dense
-- P67: dense
-- P68: dense
-- P69: dense
-- P70: dense
-- P71: dense
-- P72: dense
-- P73: dense
-- P74: dense
-- P75: dense
-- P76: dense
-- P77: dense
-- P78: dense
-- P79: dense
-- P80: dense
-- P81: dense
-- P82: dense
-- P83: dense
-- P84: dense
-- P85: dense
-- P86: dense
-- P87: dense
-- P88: dense
-- P89: dense
-- P90: dense
 
 ## pptx_structure
 - mode: flat

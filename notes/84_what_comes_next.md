@@ -1,1 +1,0 @@
-[Appendix] Next we look at how the site got here, how we check it and what is still left to build.

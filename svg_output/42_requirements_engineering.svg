@@ -83,14 +83,14 @@
 <path d="M 87.32 444 L 598.22 444 L 598.22 470.28 L 87.32 470.28 Z" fill="none" stroke="none"/>
 </g>
 
-<text x="87.32" y="460" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Sync saved builds when account services are</tspan></text>
+<text x="87.32" y="460" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Sync saved builds if accounts are set up.</tspan></text>
 </g>
 <g id="shape-16" data-name="TextBox 16">
 <g>
 <path d="M 87.32 463 L 240.18 463 L 240.18 489.28 L 87.32 489.28 Z" fill="none" stroke="none"/>
 </g>
 
-<text x="87.32" y="479" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">configured.</tspan></text>
+<text x="87.32" y="479" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#A39E96"></text>
 </g>
 <g id="shape-17" data-name="TextBox 17">
 <g>
@@ -183,5 +183,5 @@
 <path d="M 1137.22 672 L 1216.52 672 L 1216.52 692.12 L 1137.22 692.12 Z" fill="none" stroke="none"/>
 </g>
 
-<text x="1216.52" y="684" text-anchor="end" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="13" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="13" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">42 / 90</tspan></text>
+<text x="1216.52" y="684" text-anchor="end" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="13" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="13" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">42 / 51</tspan></text>
 </g></svg>

@@ -1,1 +1,0 @@
-[Appendix] Anyone can browse the catalogue or use the builder without signing in. The Staff Portal requires an eligible account and lets staff practise handling orders and inventory.

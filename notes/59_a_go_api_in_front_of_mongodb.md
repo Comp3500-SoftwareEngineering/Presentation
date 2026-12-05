@@ -1,1 +1,0 @@
-[Appendix] A small Go service sits behind the signed-in features, with MongoDB for the catalogue, saved builds, staff data and orders. The catalogue, product images and health checks are public. Other routes need a bearer token, which the service checks against the project's signing keys. Saved builds use a version check, and customers can only read their own orders.

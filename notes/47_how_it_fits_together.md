@@ -1,1 +1,0 @@
-[Appendix] We used those requirements to decide what the storefront, builder and staff demo each needed.

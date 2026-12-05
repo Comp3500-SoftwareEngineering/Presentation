@@ -1,1 +1,0 @@
-[Appendix] The extractor reads what a shopper can see. The rules then check things like the headings, result count, build total and whether the controls are accessible. We've shortened the code on the slide.

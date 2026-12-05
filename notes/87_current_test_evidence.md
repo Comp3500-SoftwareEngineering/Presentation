@@ -1,1 +1,0 @@
-[Appendix] We ran the Bun suite on the latest main commit and two hundred and thirty-six tests passed. The production build succeeded and generated all thirty-two product pages. GitHub Actions runs the repository check script on every pull request. We did not re-run the browser, Go or Docker checks for this slide.
