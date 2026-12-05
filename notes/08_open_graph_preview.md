@@ -1,0 +1,1 @@
+[Jack] A storefront link can carry its own preview when someone shares it. We prepared this 4RC Brand Card and added it to the Open Graph metadata in a branch preview. The preview uses the clean page address even when the shared link has filters.

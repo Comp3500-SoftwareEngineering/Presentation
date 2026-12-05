@@ -1,1 +1,0 @@
-[Speaker F] The proposed Dockerfile builds with Bun and serves the static output with nginx. It gives the team a reproducible way to preview the site and could run alongside a future API container.

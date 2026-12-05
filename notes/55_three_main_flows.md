@@ -1,0 +1,1 @@
+[Appendix] This sequence shows three flows. Email sign-in uses a link and then an authenticator code. Guest builds stay in the browser, while signed-in builds sync through the API with a version check. Staff work reads and updates separate sample records.

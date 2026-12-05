@@ -1,0 +1,1 @@
+[Appendix] We test what people actually type, including words in a different order, English and Chinese brand names, full-width characters and spelling or spacing variants. We also check that the search rejects script-like input.

@@ -1,0 +1,1 @@
+[Appendix] Shoppers, staff and admins use the same system. Supabase signs people in, and MongoDB stores the account data.

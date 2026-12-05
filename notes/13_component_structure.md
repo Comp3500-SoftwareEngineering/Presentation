@@ -1,1 +1,0 @@
-[Speaker C] The shared layout provides the header and footer. The home page supplies the category navigation and product grid, and the catalogue reuses the grid. The builder uses the same layout, separate compatibility rules and local browser storage.

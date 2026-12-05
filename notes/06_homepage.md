@@ -1,0 +1,1 @@
+[Jack] We brought the A+C design into the 4RC homepage. From here, shoppers can browse by component, find featured parts, or go straight to the PC Builder. We kept the 4RC mark consistent as those entry points moved into the storefront.

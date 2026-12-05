@@ -1,0 +1,1 @@
+[Jack] We checked the Google administrator path in regular Chrome. On an isolated local setup, a separate customer placed a disposable order. The Google admin reached Customer orders without the storefront’s six-digit code, cancelled that pending order, and refreshed the page. The same order still showed Cancelled.

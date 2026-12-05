@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="marrow1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3B8"/></marker><marker id="marrow2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3B8"/></marker><marker id="marrow3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3B8"/></marker><marker id="marrow4" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3B8"/></marker></defs><rect id="bg" x="0" y="0" width="1280" height="720" fill="#1F1D1B"/>
+<g id="shape-6" data-name="header">
+<g id="shape-2" data-name="Rectangle 2">
+<g>
+<rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
+</g>
+</g>
+<g id="shape-3" data-name="TextBox 3">
+<g>
+<path d="M 75.36 48 L 426.6 48 L 426.6 72.64 L 75.36 72.64 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="75.36" y="64" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="16" fill="#A39E96" font-weight="bold"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="16" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">04 Testing · System Validation</tspan></text>
+</g>
+<g id="shape-4" data-name="TextBox 4">
+<g>
+<path d="M 62.48 88 L 1545.9 88 L 1545.9 146.52 L 62.48 146.52 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="62.48" y="124" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="38" fill="#E8E4DC" font-weight="bold"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="38" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Invalid Use Case — CPU and Motherboard Socket Mismatch</tspan></text>
+</g>
+<g id="shape-5" data-name="TextBox 5">
+<g>
+<path d="M 63.32 140 L 787.45 140 L 787.45 166.28 L 63.32 166.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="63.32" y="156" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#D9A3A3" font-weight="bold"><tspan fill="#D9A3A3" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">expected behavior and browser result in Show all parts mode</tspan></text>
+</g>
+</g>
+<g id="shape-31" data-name="mismatch-comparison">
+<g id="shape-7" data-name="Rectangle 7">
+<g>
+<path d="M 64 320 L 616 320 L 616 655 L 64 655 Z" fill="#1F1D1B" stroke-width="1" stroke="#4A4642"/>
+</g>
+</g>
+<g id="shape-8" data-name="Rectangle 8">
+<g>
+<path d="M 664 320 L 1216 320 L 1216 655 L 664 655 Z" fill="#1F1D1B" stroke-width="1" stroke="#4A4642"/>
+</g>
+</g>
+<g id="shape-9" data-name="Freeform 9">
+<path d="M 640 267 L 640 290 L 340 290 L 340 320" fill="none" stroke-width="2" stroke="#8FA3B8" marker-end="url(#marrow1)"/>
+</g>
+<g id="shape-10" data-name="Freeform 10">
+<path d="M 640 267 L 640 290 L 940 290 L 940 320" fill="none" stroke-width="2" stroke="#8FA3B8" marker-end="url(#marrow2)"/>
+</g>
+<g id="shape-11" data-name="Rectangle 11">
+<g>
+<path d="M 368 192 L 912 192 L 912 267 L 368 267 Z" fill="#2B2926" stroke-width="1" stroke="#8FA3B8"/>
+</g>
+</g>
+<g id="shape-12" data-name="TextBox 12">
+<g>
+<path d="M 467.88 202.33 L 812.12 202.33 L 812.12 233.13 L 467.88 233.13 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="640" y="221" text-anchor="middle" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill="#E8E4DC" font-weight="bold"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Same incompatible input</tspan></text>
+</g>
+<g id="shape-13" data-name="TextBox 13">
+<g>
+<path d="M 395.11 229.33 L 884.89 229.33 L 884.89 252.43 L 395.11 252.43 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="640" y="244" text-anchor="middle" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="15" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="15" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Ryzen 7 7800X3D (AM5) and MAG B760 (LGA1700)</tspan></text>
+</g>
+<g id="shape-14" data-name="TextBox 14">
+<g>
+<path d="M 86.2 332.33 L 299.7 332.33 L 299.7 363.13 L 86.2 363.13 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="86.2" y="351" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill="#8FA3B8" font-weight="bold"><tspan fill="#8FA3B8" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Expected flow</tspan></text>
+</g>
+<g id="shape-15" data-name="TextBox 15">
+<g>
+<path d="M 686.2 332.33 L 1044.44 332.33 L 1044.44 363.13 L 686.2 363.13 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="686.2" y="351" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill="#8FA3B8" font-weight="bold"><tspan fill="#8FA3B8" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Observed in the browser</tspan></text>
+</g>
+<g id="shape-16" data-name="Freeform 16">
+<path d="M 340 433 L 340 456" fill="none" stroke-width="2" stroke="#8FA3B8" marker-end="url(#marrow3)"/>
+</g>
+<g id="shape-17" data-name="Freeform 17">
+<path d="M 940 433 L 940 456" fill="none" stroke-width="2" stroke="#8FA3B8" marker-end="url(#marrow4)"/>
+</g>
+<g id="shape-18" data-name="Rectangle 18">
+<g>
+<path d="M 104 370 L 576 370 L 576 433 L 104 433 Z" fill="#2B2926" stroke-width="1" stroke="#8FA3B8"/>
+</g>
+</g>
+<g id="shape-19" data-name="TextBox 19">
+<g>
+<path d="M 85.73 389.83 L 594.27 389.83 L 594.27 420.63 L 85.73 420.63 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="340" y="408.49994751" text-anchor="middle" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill="#E8E4DC" font-weight="bold"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Check CPU and motherboard sockets</tspan></text>
+</g>
+<g id="shape-20" data-name="Rectangle 20">
+<g>
+<path d="M 104 458 L 576 458 L 576 521 L 104 521 Z" fill="#2B2926" stroke-width="1" stroke="#8FA3B8"/>
+</g>
+</g>
+<g id="shape-21" data-name="TextBox 21">
+<g>
+<path d="M 124.72 477.83 L 555.28 477.83 L 555.28 508.63 L 124.72 508.63 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="340" y="496.49994751" text-anchor="middle" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill="#E8E4DC" font-weight="bold"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Warn and keep both selections</tspan></text>
+</g>
+<g id="shape-22" data-name="Rectangle 22">
+<g>
+<path d="M 704 370 L 1176 370 L 1176 433 L 704 433 Z" fill="#2B2926" stroke-width="1" stroke="#8FA3B8"/>
+</g>
+</g>
+<g id="shape-23" data-name="TextBox 23">
+<g>
+<path d="M 708.92 389.83 L 1171.08 389.83 L 1171.08 420.63 L 708.92 420.63 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="940" y="408.49994751" text-anchor="middle" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill="#E8E4DC" font-weight="bold"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Builder shows “Needs attention”</tspan></text>
+</g>
+<g id="shape-24" data-name="Rectangle 24">
+<g>
+<path d="M 704 458 L 1176 458 L 1176 521 L 704 521 Z" fill="#2B2926" stroke-width="1" stroke="#8FA3B8"/>
+</g>
+</g>
+<g id="shape-25" data-name="TextBox 25">
+<g>
+<path d="M 680.21 477.83 L 1199.79 477.83 L 1199.79 508.63 L 680.21 508.63 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="940" y="496.49994751" text-anchor="middle" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill="#E8E4DC" font-weight="bold"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Both selected parts stay in the build</tspan></text>
+</g>
+<g id="shape-26" data-name="TextBox 26">
+<g>
+<path d="M 103.32 545 L 290.76 545 L 290.76 571.28 L 103.32 571.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="103.32" y="561" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#8FA3B8" font-weight="bold"><tspan fill="#8FA3B8" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Pass condition</tspan></text>
+</g>
+<g id="shape-27" data-name="TextBox 27">
+<g>
+<path d="M 103.32 577 L 662.89 577 L 662.89 603.28 L 103.32 603.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="103.32" y="593" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#E8E4DC"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">The warning must name the mismatched sockets.</tspan></text>
+</g>
+<g id="shape-28" data-name="TextBox 28">
+<g>
+<path d="M 103.32 605 L 475.19 605 L 475.19 631.28 L 103.32 631.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="103.32" y="621" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#E8E4DC"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Both parts must stay selected.</tspan></text>
+</g>
+<g id="shape-29" data-name="Image 29">
+<image href="../images/image_c4901028ab175351.png" x="704" y="540" width="472" height="30.13" preserveAspectRatio="none"/>
+</g>
+<g id="shape-30" data-name="Image 30">
+<image href="../images/image_ac6407bf7be89cda.png" x="704" y="576" width="318" height="75.28" preserveAspectRatio="none"/>
+</g>
+</g>
+<g id="shape-32" data-name="TextBox 32">
+<g>
+<path d="M 1137.22 672 L 1216.52 672 L 1216.52 692.12 L 1137.22 692.12 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="1216.52" y="684" text-anchor="end" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="13" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="13" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">73 / 90</tspan></text>
+</g></svg>

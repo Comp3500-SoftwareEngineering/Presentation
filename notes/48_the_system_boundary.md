@@ -1,0 +1,1 @@
+[Appendix] Shoppers browse parts and plan builds. Staff sign in to practise handling orders and stock. Checkout and live courier integration are planned for later.

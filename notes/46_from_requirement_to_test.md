@@ -1,0 +1,1 @@
+[Appendix] Our tests cover catalogue search and part compatibility. They also check what happens when two tabs save at once, who can enter the Staff Portal and how stock moves through an order.

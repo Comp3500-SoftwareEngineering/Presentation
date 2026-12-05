@@ -1,1 +1,0 @@
-[Speaker C] The picker starts with the list from filterParts. With Compatible only, it passes the active slot, build and filtered list to filterOptions. With Show all parts, it keeps the filtered list and marks the parts that fit. The picker refreshes the rows and the Parts count in both modes.

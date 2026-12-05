@@ -1,0 +1,1 @@
+[Appendix] When we can reproduce a bug, we write a test for what should happen and run it while the bug is still there. Once the fix passes, we keep that test in the suite.

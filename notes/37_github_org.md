@@ -1,1 +1,0 @@
-[Speaker F] We use GitHub to maintain the software together. Our organization has four private repositories, and one keeps the slides while another keeps the storefront. Seven members work in it.

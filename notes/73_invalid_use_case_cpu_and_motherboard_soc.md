@@ -1,0 +1,1 @@
+[Appendix] We kept the same Ryzen seven processor. In Show all parts mode, we switched to an LGA seventeen hundred motherboard. The local browser test showed 'Needs attention' and named both sockets. Both parts stayed selected.

@@ -1,17 +1,17 @@
 # Slide numbering
 
-Every place that counts or numbers slides agrees: the SVG file names, the footers, `design_spec.md`, `spec_lock.md`, the notes, the pptx and the PDF.
+Every place that counts or numbers slides agrees: the SVG file names, the footers, `design_spec.md`, `spec_lock.md`, the notes, the pptx.
 
 ## Sub-features
 
 - `num-files` svg files are numbered 01 to N with no gap.
 - `num-footers` each footer except the cover's reads `NN / N` for its own file number.
 - `num-specs` Page Count, the outline blocks and the page_rhythm rows all equal N.
-- `num-outputs` the pptx slides and the PDF pages equal N.
+- `num-outputs` the pptx slides equal N.
 
 ## How to get to it (user POV)
 
-- A viewer pages through the deck in PowerPoint or the PDF and sees the page number.
+- A viewer pages through the deck in PowerPoint and sees the page number.
 - A teammate inserts, drops or reorders a slide.
 
 ## Driving it with verify.sh

@@ -30,20 +30,20 @@ paths:
   - lowercase title at y=124, 38 px (keep acronyms and proper nouns: PC, CI, PR, GitHub, Docker)
   - one short pink subtitle at y=156, 17 px
   - content starts at about y≥172
-- **Footer.** Only the page number `NN / 49` at x=1216, y=684, anchor end. No running brand footer.
+- **Footer.** Only the page number `NN / 90` at x=1216, y=684, anchor end. No running brand footer.
 - **Hand-drawn look.** Lines and frames are slightly uneven `path`s, e.g. `Q` curves with ±1 px jitter, rounded caps. Planned or unbuilt items use dashed frames.
 - **Code text.** Indentation and spaces at `<tspan>` boundaries must be NBSP (U+00A0), or they collapse in export.
 - **Wrapping.** Every text box exports as `wrap="none"`, so wrap long lines yourself with `<tspan x=… dy=…>`.
 - **Slide count.** If you add, drop or reorder a slide, renumber:
   - the files
-  - every footer `NN / 49`
-  - the agenda on slide 02
+  - every footer `NN / 90`
+  - the agenda on slide 03
   - the `# NN_name` headings in `notes/total.md`
   - `Page Count` in `design_spec.md`
 
 ## Speaker notes (`notes/total.md`)
 
 - Write one `# NN_name` section per slide, separated by `---`. Sections must match the SVG file names.
-- Start each section with `[Speaker A]`…`[Speaker F]`. Some sections also carry a time mark such as `[Speaker E · 7:00]`. The talk must total 10 minutes, so keep the marks consistent when a section grows.
-- Spell out numbers and URLs as they are spoken ("store dot hkmu dash computer dot win").
+- Start each section with the speaker name from the running order in `../report/script.md`, such as `[Eli]` or `[TBC]`, or `[Appendix]`. Spoken text is copied from that script; change it there first. Keep sources and stage directions out of the notes.
+- Spell out numbers and URLs as they are spoken ("store dot four real computer dot com").
 - When a slide's wording or facts change, update its notes in the same commit.

@@ -1,0 +1,1 @@
+[Leon] The system is split by responsibility. The Astro frontend is a static site that shows pages and collects input. Supabase Auth owns identity. The Go API makes every decision about data, and MongoDB stores it.

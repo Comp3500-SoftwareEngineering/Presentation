@@ -1,0 +1,1 @@
+[Appendix] Open store dot four real computer dot com. Start with catalogue search and Custom Build. For the sign-in handoff, show the available choices without exposing an account or authenticator code. Use an eligible account for Staff Portal, or show the existing staff evidence. Keep the sample staff workflow and the customer-order walkthrough separate.

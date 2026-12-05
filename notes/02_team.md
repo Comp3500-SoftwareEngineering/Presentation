@@ -1,0 +1,1 @@
+[Eli] Our project is 4RC, a PC‑hardware online storefront built together with an Order Management System.

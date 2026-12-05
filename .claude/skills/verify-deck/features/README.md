@@ -24,11 +24,10 @@ This directory is the maintained source for verifying the Group 56 deck. Read th
 
 | File | What it proves |
 |---|---|
-| `build-pipeline.md` | A clean rebuild passes the quality gate and produces the pptx and PDF |
+| `build-pipeline.md` | A clean rebuild passes the quality gate and produces the pptx |
 | `slide-numbering.md` | Files, footers, specs, notes and outputs all agree on the slide count and order |
 | `speaker-notes.md` | Every slide has notes, in the pptx and in `notes/` |
 | `fonts-and-render.md` | Fonts are embedded and slides render without overflow |
-| `publishing.md` | The public PDF is the current one (read-only check) |
 
 ## Feature entry contract
 

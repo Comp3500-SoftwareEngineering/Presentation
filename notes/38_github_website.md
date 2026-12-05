@@ -1,1 +1,0 @@
-[Speaker F] In the website repository, changes reach the main branch through pull requests. There are four pull requests so far, and one is merged. The CI workflow runs on pull requests and on pushes to main, and release version zero point one point zero is published on GitHub.

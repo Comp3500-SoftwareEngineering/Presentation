@@ -1,0 +1,1 @@
+[Appendix] The public pages share a layout and reuse the same catalogue components. The builder adds compatibility checks and IndexedDB for saves. The Staff Portal uses that same layout for its demo.

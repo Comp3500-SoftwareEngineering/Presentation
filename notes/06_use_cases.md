@@ -1,1 +1,0 @@
-[Speaker B] This diagram shows what a shopper can do on the site: browse the catalogue, filter by category, search for parts, open a product page, and build a PC and check that the parts fit. The dashed box is the system boundary.

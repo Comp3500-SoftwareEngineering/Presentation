@@ -1,0 +1,1 @@
+[Appendix] When a rule fails, Bombadil prints its name and the page state. It saves a trace for each run. The inspect command walks through the trace with screenshots, and the reproduce option tries the same actions again to confirm the bug. The result can change if the page behaves differently. If there's time, open the inspect view.

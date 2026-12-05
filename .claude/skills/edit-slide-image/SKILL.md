@@ -1,6 +1,6 @@
 ---
 name: edit-slide-image
-description: Put a real screenshot, a video frame or a short screen recording on a Group 56 slide. Find the highlight coordinates with a grid, crop, dim the context and draw pink hand-drawn boxes, redact secrets, cut and publish a clip, place the image in the SVG, register it for ppt-master and verify it in the PDF. Use whenever a real picture or video goes on a slide.
+description: Put a real screenshot, a video frame or a short screen recording on a Group 56 slide. Find the highlight coordinates with a grid, crop, dim the context and draw pink hand-drawn boxes, redact secrets, cut and publish a clip, place the image in the SVG, register it for ppt-master and verify it in the built deck. Use whenever a real picture or video goes on a slide.
 ---
 
 # Put a real image or video on a slide
@@ -106,7 +106,7 @@ A new slide renumbers every file after it, every footer, the notes headings, the
 ## Verify
 
 1. `.claude/skills/verify-deck/verify.sh build`, then `check`.
-2. Look at the slide in the built PDF, for example `pdftoppm -r 80 -f N -l N -png Group56_Progress_Review.pdf /tmp/p`. An `rsvg-convert` preview of a single SVG never shows embedded images, so an empty frame there is normal.
+2. Look at the slide in the built pptx (convert a copy with `soffice --headless --convert-to pdf`). An `rsvg-convert` preview of a single SVG never shows embedded images, so an empty frame there is normal.
 3. Fix what the gate reports and rebuild. Then commit.
 
 ## Gotchas

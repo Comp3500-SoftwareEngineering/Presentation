@@ -1,0 +1,1 @@
+[Leon] The same idea applies to deployment. The API runs from a minimal image as a non-root user, in a read-only container with its Linux capabilities removed. It never holds the Supabase service key.

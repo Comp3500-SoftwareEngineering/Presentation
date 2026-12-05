@@ -1,0 +1,1 @@
+[Ryan Chan] We also implemented a custom 404 page. When users visit an invalid route or a non-existent product page, they will land on this friendly 404 screen instead of the default browser error page. It clearly informs the user that the page cannot be found, and provides a link to return to the homepage, so users can easily get back to the main site.

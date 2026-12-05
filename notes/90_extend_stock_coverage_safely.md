@@ -1,0 +1,1 @@
+[Appendix] If we extend stock coverage, we need to check customer-order reservation and release alongside stock updates, permissions and the order history. Current reservation applies only to products with stock records. Payment and courier work are separate future changes.

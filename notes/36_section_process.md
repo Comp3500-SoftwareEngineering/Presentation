@@ -1,1 +1,0 @@
-[Speaker F · 7:45] Here is how we review changes and deploy them.

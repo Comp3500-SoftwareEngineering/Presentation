@@ -53,33 +53,38 @@
 - inventory: none
 
 ## images
-- site_home: images/site_home.png | source=user | crop=adaptive
-- site_catalogue: images/site_catalogue.png | source=user | crop=adaptive
-- site_product: images/site_product.png | source=user | crop=adaptive
-- site_filter: images/site_filter.png | source=user | crop=adaptive
-- site_mobile: images/site_mobile.png | source=user | crop=adaptive
-- site_builder_warning: images/site_builder_warning.png | source=web | crop=no-crop
-- bombadil_run_1: images/bombadil_run_1.png | source=user | crop=adaptive
-- bombadil_run_2: images/bombadil_run_2.png | source=user | crop=adaptive
-- bombadil_run_3: images/bombadil_run_3.png | source=user | crop=adaptive
-- ci_run: images/ci_run.png | source=user | crop=no-crop
-- gh_repos: images/gh_repos.png | source=user | crop=no-crop
-- gh_people: images/gh_people.png | source=user | crop=no-crop
-- gh_website: images/gh_website.png | source=user | crop=no-crop
-- proto_a: images/proto_A.png | source=user | crop=adaptive
-- proto_b: images/proto_B.png | source=user | crop=adaptive
-- proto_c: images/proto_C.png | source=user | crop=adaptive
+- dashboard: images/dashboard.png | source=user | crop=adaptive
+- image1: images/image1.png | source=user | crop=adaptive
+- image2: images/image2.png | source=user | crop=adaptive
+- image3: images/image3.png | source=user | crop=adaptive
+- image4: images/image4.png | source=user | crop=adaptive
+- image5: images/image5.png | source=user | crop=adaptive
+- image_030edf356499edbd: images/image_030edf356499edbd.png | source=user | crop=adaptive
+- image_0cb0fbb4a7efaa1a: images/image_0cb0fbb4a7efaa1a.png | source=user | crop=adaptive
+- image_1857248d37cc02a0: images/image_1857248d37cc02a0.png | source=user | crop=adaptive
+- image_194d1359dea5a1d4: images/image_194d1359dea5a1d4.png | source=user | crop=adaptive
+- image_1b564c4e30bc4a65: images/image_1b564c4e30bc4a65.png | source=user | crop=adaptive
+- image_1f779e4fd43135f4: images/image_1f779e4fd43135f4.png | source=user | crop=adaptive
+- image_29f72df80c2ed46e: images/image_29f72df80c2ed46e.png | source=user | crop=adaptive
+- image_32a3c9165309074e: images/image_32a3c9165309074e.png | source=user | crop=adaptive
+- image_76da3e3b17d4be05: images/image_76da3e3b17d4be05.png | source=user | crop=adaptive
+- image_8ad1aac2fd699427: images/image_8ad1aac2fd699427.png | source=user | crop=adaptive
+- image_90aa5c4e5e7e8461: images/image_90aa5c4e5e7e8461.png | source=user | crop=adaptive
+- image_ac6407bf7be89cda: images/image_ac6407bf7be89cda.png | source=user | crop=adaptive
+- image_c4901028ab175351: images/image_c4901028ab175351.png | source=user | crop=adaptive
+- image_d6b736dbc826a44f: images/image_d6b736dbc826a44f.png | source=user | crop=adaptive
+- image_faf3ca441c329151: images/image_faf3ca441c329151.png | source=user | crop=adaptive
 
 ## page_rhythm
 - P01: anchor
-- P02: anchor
-- P03: anchor
-- P04: breathing
+- P02: dense
+- P03: dense
+- P04: dense
 - P05: dense
 - P06: dense
 - P07: dense
 - P08: dense
-- P09: anchor
+- P09: dense
 - P10: dense
 - P11: dense
 - P12: dense
@@ -87,11 +92,11 @@
 - P14: dense
 - P15: dense
 - P16: dense
-- P17: anchor
+- P17: dense
 - P18: dense
 - P19: dense
-- P20: breathing
-- P21: anchor
+- P20: dense
+- P21: dense
 - P22: dense
 - P23: dense
 - P24: dense
@@ -106,20 +111,61 @@
 - P33: dense
 - P34: dense
 - P35: dense
-- P36: anchor
+- P36: dense
 - P37: dense
 - P38: dense
 - P39: dense
 - P40: dense
-- P41: breathing
-- P42: anchor
+- P41: dense
+- P42: dense
 - P43: dense
 - P44: dense
 - P45: dense
 - P46: dense
 - P47: dense
 - P48: dense
-- P49: anchor
+- P49: dense
+- P50: dense
+- P51: dense
+- P52: dense
+- P53: dense
+- P54: dense
+- P55: dense
+- P56: dense
+- P57: dense
+- P58: dense
+- P59: dense
+- P60: dense
+- P61: dense
+- P62: dense
+- P63: dense
+- P64: dense
+- P65: dense
+- P66: dense
+- P67: dense
+- P68: dense
+- P69: dense
+- P70: dense
+- P71: dense
+- P72: dense
+- P73: dense
+- P74: dense
+- P75: dense
+- P76: dense
+- P77: dense
+- P78: dense
+- P79: dense
+- P80: dense
+- P81: dense
+- P82: dense
+- P83: dense
+- P84: dense
+- P85: dense
+- P86: dense
+- P87: dense
+- P88: dense
+- P89: dense
+- P90: dense
 
 ## pptx_structure
 - mode: flat

@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="marrow1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3B8"/></marker><marker id="marrow2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3B8"/></marker><marker id="marrow3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.5" markerHeight="3.5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3B8"/></marker></defs><rect id="bg" x="0" y="0" width="1280" height="720" fill="#1F1D1B"/>
+<g id="shape-6" data-name="header">
+<g id="shape-2" data-name="Rectangle 2">
+<g>
+<rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
+</g>
+</g>
+<g id="shape-3" data-name="TextBox 3">
+<g>
+<path d="M 75.36 48 L 455.54 48 L 455.54 72.64 L 75.36 72.64 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="75.36" y="64" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="16" fill="#A39E96" font-weight="bold"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="16" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">03 Implementation · Staff Portal</tspan></text>
+</g>
+<g id="shape-4" data-name="TextBox 4">
+<g>
+<path d="M 62.48 88 L 667.82 88 L 667.82 146.52 L 62.48 146.52 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="62.48" y="124" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="38" fill="#E8E4DC" font-weight="bold"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="38" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">staff operations demo</tspan></text>
+</g>
+<g id="shape-5" data-name="TextBox 5">
+<g>
+<path d="M 63.32 140 L 727.3 140 L 727.3 166.28 L 63.32 166.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="63.32" y="156" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#D9A3A3" font-weight="bold"><tspan fill="#D9A3A3" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">persisted sample staff records, separate from customer orders</tspan></text>
+</g>
+</g>
+<g id="shape-33" data-name="main-content">
+<g id="shape-7" data-name="Rectangle 7">
+<g>
+<path d="M 64 254 L 322 254 L 322 504 L 64 504 Z" fill="#2B2926" stroke-width="1" stroke="#4A4642"/>
+</g>
+</g>
+<g id="shape-8" data-name="TextBox 8">
+<g>
+<path d="M 85.04 272.33 L 216.98 272.33 L 216.98 309.29 L 85.04 309.29 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="85.04" y="295" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill="#8FA3B8" font-weight="bold"><tspan fill="#8FA3B8" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Review</tspan></text>
+</g>
+<g id="shape-9" data-name="TextBox 9">
+<g>
+<path d="M 85.24 335.33 L 343.79 335.33 L 343.79 364.59 L 85.24 364.59 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="85.24" y="354" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="19" fill="#E8E4DC"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="19" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Find a sample order</tspan></text>
+</g>
+<g id="shape-10" data-name="TextBox 10">
+<g>
+<path d="M 85.32 408 L 326.01 408 L 326.01 434.28 L 85.32 434.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="85.32" y="424" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Filter by customer,</tspan></text>
+</g>
+<g id="shape-11" data-name="TextBox 11">
+<g>
+<path d="M 85.32 429 L 269.84 429 L 269.84 455.28 L 85.32 455.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="85.32" y="445" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">status or date</tspan></text>
+</g>
+<g id="shape-12" data-name="Freeform 12">
+<path d="M 327 360 L 357 360" fill="none" stroke-width="2" stroke="#8FA3B8" marker-end="url(#marrow1)"/>
+</g>
+<g id="shape-13" data-name="Rectangle 13">
+<g>
+<path d="M 362 254 L 620 254 L 620 504 L 362 504 Z" fill="#2B2926" stroke-width="1" stroke="#4A4642"/>
+</g>
+</g>
+<g id="shape-14" data-name="TextBox 14">
+<g>
+<path d="M 383.04 272.33 L 535.03 272.33 L 535.03 309.29 L 383.04 309.29 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="383.04" y="295" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill="#8FA3B8" font-weight="bold"><tspan fill="#8FA3B8" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Reserve</tspan></text>
+</g>
+<g id="shape-15" data-name="TextBox 15">
+<g>
+<path d="M 383.24 335.33 L 630.46 335.33 L 630.46 364.59 L 383.24 364.59 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="383.24" y="354" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="19" fill="#E8E4DC"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="19" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Hold units in stock</tspan></text>
+</g>
+<g id="shape-16" data-name="TextBox 16">
+<g>
+<path d="M 383.32 408 L 569.63 408 L 569.63 434.28 L 383.32 434.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="383.32" y="424" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Check available</tspan></text>
+</g>
+<g id="shape-17" data-name="TextBox 17">
+<g>
+<path d="M 383.32 429 L 518.09 429 L 518.09 455.28 L 383.32 455.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="383.32" y="445" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">quantities</tspan></text>
+</g>
+<g id="shape-18" data-name="Freeform 18">
+<path d="M 625 360 L 655 360" fill="none" stroke-width="2" stroke="#8FA3B8" marker-end="url(#marrow2)"/>
+</g>
+<g id="shape-19" data-name="Rectangle 19">
+<g>
+<path d="M 660 254 L 918 254 L 918 504 L 660 504 Z" fill="#2B2926" stroke-width="1" stroke="#4A4642"/>
+</g>
+</g>
+<g id="shape-20" data-name="TextBox 20">
+<g>
+<path d="M 681.04 272.33 L 769.47 272.33 L 769.47 309.29 L 681.04 309.29 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="681.04" y="295" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill="#8FA3B8" font-weight="bold"><tspan fill="#8FA3B8" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Pick</tspan></text>
+</g>
+<g id="shape-21" data-name="TextBox 21">
+<g>
+<path d="M 681.24 335.33 L 919.7 335.33 L 919.7 364.59 L 681.24 364.59 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="681.24" y="354" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="19" fill="#E8E4DC"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="19" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Record the picked</tspan></text>
+</g>
+<g id="shape-22" data-name="TextBox 22">
+<g>
+<path d="M 681.24 359.33 L 770.87 359.33 L 770.87 388.59 L 681.24 388.59 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="681.24" y="378" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="19" fill="#E8E4DC"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="19" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">items</tspan></text>
+</g>
+<g id="shape-23" data-name="TextBox 23">
+<g>
+<path d="M 681.32 408 L 892.51 408 L 892.51 434.28 L 681.32 434.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="681.32" y="424" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Complete all lines</tspan></text>
+</g>
+<g id="shape-24" data-name="TextBox 24">
+<g>
+<path d="M 681.32 429 L 872.62 429 L 872.62 455.28 L 681.32 455.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="681.32" y="445" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">before shipping</tspan></text>
+</g>
+<g id="shape-25" data-name="Freeform 25">
+<path d="M 923 360 L 953 360" fill="none" stroke-width="2" stroke="#8FA3B8" marker-end="url(#marrow3)"/>
+</g>
+<g id="shape-26" data-name="Rectangle 26">
+<g>
+<path d="M 958 254 L 1216 254 L 1216 504 L 958 504 Z" fill="#2B2926" stroke-width="1" stroke="#4A4642"/>
+</g>
+</g>
+<g id="shape-27" data-name="TextBox 27">
+<g>
+<path d="M 979.04 272.33 L 1067.47 272.33 L 1067.47 309.29 L 979.04 309.29 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="979.04" y="295" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill="#8FA3B8" font-weight="bold"><tspan fill="#8FA3B8" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Ship</tspan></text>
+</g>
+<g id="shape-28" data-name="TextBox 28">
+<g>
+<path d="M 979.24 335.33 L 1245.29 335.33 L 1245.29 364.59 L 979.24 364.59 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="979.24" y="354" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="19" fill="#E8E4DC"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="19" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Record the dispatch</tspan></text>
+</g>
+<g id="shape-29" data-name="TextBox 29">
+<g>
+<path d="M 979.32 408 L 1267.52 408 L 1267.52 434.28 L 979.32 434.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="979.32" y="424" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">See the stock movement</tspan></text>
+</g>
+<g id="shape-30" data-name="TextBox 30">
+<g>
+<path d="M 63.2 546.33 L 965.53 546.33 L 965.53 577.13 L 63.2 577.13 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="63.2" y="565" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill="#E8E4DC"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">The portal also includes Overview, Inventory and Stock Movements.</tspan></text>
+</g>
+<g id="shape-31" data-name="TextBox 31">
+<g>
+<path d="M 63.32 586 L 906.33 586 L 906.33 612.28 L 63.32 612.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="63.32" y="602" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#E8E4DC"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Privacy decision · Use fictional records for the staff workflow demo.</tspan></text>
+</g>
+<g id="shape-32" data-name="TextBox 32">
+<g>
+<path d="M 63.32 610 L 807.96 610 L 807.96 636.28 L 63.32 636.28 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="63.32" y="626" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Sample staff changes persist when backed by MongoDB.</tspan></text>
+</g>
+</g>
+<g id="shape-34" data-name="TextBox 34">
+<g>
+<path d="M 1137.22 672 L 1216.52 672 L 1216.52 692.12 L 1137.22 692.12 Z" fill="none" stroke="none"/>
+</g>
+
+<text x="1216.52" y="684" text-anchor="end" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="13" fill="#A39E96"><tspan fill="#A39E96" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="13" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">61 / 90</tspan></text>
+</g></svg>

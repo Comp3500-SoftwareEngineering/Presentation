@@ -1,1 +1,0 @@
-[Speaker D] These screenshots are the offline backup. The builder image shows the socket warning we reproduced in Chromium with the website snapshot.

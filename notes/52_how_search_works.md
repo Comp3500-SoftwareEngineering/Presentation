@@ -1,0 +1,1 @@
+[Appendix] A shopper might type the model name in full-width characters. We normalise character width, switch to lowercase and remove symbols. Each word in the query has to match before a product appears in the grid. That's the highlighted line. The category filter uses the same grid and reads the category from a query parameter.

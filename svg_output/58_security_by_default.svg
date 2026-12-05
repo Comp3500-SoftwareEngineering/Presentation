@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="marrow1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3B8"/></marker><marker id="marrow2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3B8"/></marker><marker id="marrow3" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3B8"/></marker><marker id="marrow4" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3B8"/></marker></defs><rect id="bg" x="0" y="0" width="1280" height="720" fill="#1F1D1B"/>
+<g id="shape-2" data-name="Rectangle 1">
+<g>
+<rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
+</g>
+
+</g>
+<g id="shape-3" data-name="TextBox 2">
+<g>
+<path d="M 76 49 L 756 49 L 756 72.68 L 76 72.68 Z" fill="none"/>
+</g>
+
+<text x="76" y="65" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="16" fill="#B9B2A6" font-weight="bold"><tspan fill="#B9B2A6" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="16" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">03 Implementation · Accounts</tspan></text>
+</g>
+<g id="shape-4" data-name="TextBox 3">
+<g>
+<path d="M 64 91 L 1216 91 L 1216 147.24 L 64 147.24 Z" fill="none"/>
+</g>
+
+<text x="64" y="127" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="38" fill="#E8E4DC" font-weight="bold"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="38" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Security by Default</tspan></text>
+</g>
+<g id="shape-5" data-name="TextBox 4">
+<g>
+<path d="M 64 139 L 1216 139 L 1216 164.16 L 64 164.16 Z" fill="none"/>
+</g>
+
+<text x="64" y="155" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#D9A3A3" font-weight="bold"><tspan fill="#D9A3A3" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">passwordless storefront sign-in · higher assurance for product changes</tspan></text>
+</g>
+<g id="shape-6" data-name="Rectangle 5">
+<g>
+<path d="M 64 199 L 616 199 L 616 329 L 64 329 Z" fill="#2B2926" stroke-width="1" stroke="#4A4642"/>
+</g>
+
+</g>
+<g id="shape-7" data-name="Rectangle 6">
+<g>
+<path d="M 64 199 L 68 199 L 68 329 L 64 329 Z" fill="#8FA3B8" stroke="none"/>
+</g>
+
+</g>
+<g id="shape-8" data-name="TextBox 7">
+<g>
+<path d="M 88 215 L 593 215 L 593 250.52 L 88 250.52 Z" fill="none"/>
+</g>
+
+<text x="88" y="237.66666667" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill="#8FA3B8" font-weight="bold"><tspan fill="#8FA3B8" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Google OAuth</tspan></text>
+</g>
+<g id="shape-9" data-name="TextBox 8">
+<g>
+<path d="M 88 258 L 593 258 L 593 287.6 L 88 287.6 Z" fill="none"/>
+</g>
+
+<text x="88" y="276.66666667" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill="#E8E4DC"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Google sign-in → Supabase session</tspan></text>
+</g>
+<g id="shape-10" data-name="TextBox 9">
+<g>
+<path d="M 88 291 L 593 291 L 593 314.68 L 88 314.68 Z" fill="none"/>
+</g>
+
+<text x="88" y="307" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="16" fill="#B9B2A6"><tspan fill="#B9B2A6" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="16" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">An OAuth-only session may pass the general gate at AAL1.</tspan></text>
+</g>
+<g id="shape-11" data-name="Rectangle 10">
+<g>
+<path d="M 664 199 L 1216 199 L 1216 329 L 664 329 Z" fill="#2B2926" stroke-width="1" stroke="#4A4642"/>
+</g>
+
+</g>
+<g id="shape-12" data-name="Rectangle 11">
+<g>
+<path d="M 664 199 L 668 199 L 668 329 L 664 329 Z" fill="#8FA3B8" stroke="none"/>
+</g>
+
+</g>
+<g id="shape-13" data-name="TextBox 12">
+<g>
+<path d="M 688 215 L 1193 215 L 1193 250.52 L 688 250.52 Z" fill="none"/>
+</g>
+
+<text x="688" y="237.66666667" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill="#8FA3B8" font-weight="bold"><tspan fill="#8FA3B8" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Email magic link</tspan></text>
+</g>
+<g id="shape-14" data-name="TextBox 13">
+<g>
+<path d="M 688 258 L 1193 258 L 1193 287.6 L 688 287.6 Z" fill="none"/>
+</g>
+
+<text x="688" y="276.66666667" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill="#E8E4DC"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="20" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Magic link → Authenticator code → Supabase session</tspan></text>
+</g>
+<g id="shape-15" data-name="TextBox 14">
+<g>
+<path d="M 688 291 L 1193 291 L 1193 314.68 L 688 314.68 Z" fill="none"/>
+</g>
+
+<text x="688" y="307" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="16" fill="#B9B2A6"><tspan fill="#B9B2A6" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="16" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">The email path requires the storefront authenticator step.</tspan></text>
+</g>
+<g id="shape-16" data-name="Connector 15">
+<g>
+<path d="M 340 329 L 340 348" stroke-width="1.4" stroke-linecap="butt" stroke="#8FA3B8" fill="none"/>
+</g>
+</g>
+<g id="shape-17" data-name="Connector 16">
+<g>
+<path d="M 940 329 L 940 348" stroke-width="1.4" stroke-linecap="butt" stroke="#8FA3B8" fill="none"/>
+</g>
+</g>
+<g id="shape-18" data-name="Connector 17">
+<g>
+<path d="M 340 348 L 940 348" stroke-width="1.4" stroke-linecap="butt" stroke="#8FA3B8" fill="none"/>
+</g>
+</g>
+<g id="shape-19" data-name="Connector 18">
+<g>
+<path d="M 640 348 L 640 369" stroke-width="1.4" stroke-linecap="butt" stroke="#8FA3B8" marker-end="url(#marrow1)" fill="none"/>
+</g>
+</g>
+<g id="shape-20" data-name="Rectangle 19">
+<g>
+<path d="M 212 369 L 1068 369 L 1068 462 L 212 462 Z" fill="#2B2926" stroke-width="1" stroke="#4A4642"/>
+</g>
+
+</g>
+<g id="shape-21" data-name="TextBox 20">
+<g>
+<path d="M 236 382 L 1044 382 L 1044 417.52 L 236 417.52 Z" fill="none"/>
+</g>
+
+<text x="640" y="404.66666667" text-anchor="middle" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill="#E8E4DC" font-weight="bold"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="24" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Go API verifies the bearer token</tspan></text>
+</g>
+<g id="shape-22" data-name="TextBox 21">
+<g>
+<path d="M 236 421 L 1044 421 L 1044 447.64 L 236 447.64 Z" fill="none"/>
+</g>
+
+<text x="640" y="438.33333333" text-anchor="middle" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="19" fill="#D9A3A3" font-weight="bold"><tspan fill="#D9A3A3" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="19" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Signature · Issuer · Audience · Expiry</tspan></text>
+</g>
+<g id="shape-23" data-name="Connector 22">
+<g>
+<path d="M 640 462 L 640 484" stroke-width="1.4" stroke-linecap="butt" stroke="#8FA3B8" fill="none"/>
+</g>
+</g>
+<g id="shape-24" data-name="Connector 23">
+<g>
+<path d="M 248 484 L 1032 484" stroke-width="1.4" stroke-linecap="butt" stroke="#8FA3B8" fill="none"/>
+</g>
+</g>
+<g id="shape-25" data-name="Connector 24">
+<g>
+<path d="M 248 484 L 248 510" stroke-width="1.4" stroke-linecap="butt" stroke="#8FA3B8" marker-end="url(#marrow2)" fill="none"/>
+</g>
+</g>
+<g id="shape-26" data-name="Rectangle 25">
+<g>
+<path d="M 64 510 L 432 510 L 432 596 L 64 596 Z" fill="#2B2926" stroke-width="1" stroke="#4A4642"/>
+</g>
+
+</g>
+<g id="shape-27" data-name="TextBox 26">
+<g>
+<path d="M 76 522 L 420 522 L 420 550.12 L 76 550.12 Z" fill="none"/>
+</g>
+
+<text x="248" y="540.66666667" text-anchor="middle" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="19" fill="#8FA3B8" font-weight="bold"><tspan fill="#8FA3B8" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="19" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Staff tools</tspan></text>
+</g>
+<g id="shape-28" data-name="TextBox 27">
+<g>
+<path d="M 76 555 L 420 555 L 420 580.16 L 76 580.16 Z" fill="none"/>
+</g>
+
+<text x="248" y="571" text-anchor="middle" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#E8E4DC"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Staff or admin role</tspan></text>
+</g>
+<g id="shape-29" data-name="Connector 28">
+<g>
+<path d="M 640 484 L 640 510" stroke-width="1.4" stroke-linecap="butt" stroke="#8FA3B8" marker-end="url(#marrow3)" fill="none"/>
+</g>
+</g>
+<g id="shape-30" data-name="Rectangle 29">
+<g>
+<path d="M 456 510 L 824 510 L 824 596 L 456 596 Z" fill="#2B2926" stroke-width="1" stroke="#4A4642"/>
+</g>
+
+</g>
+<g id="shape-31" data-name="TextBox 30">
+<g>
+<path d="M 468 522 L 812 522 L 812 550.12 L 468 550.12 Z" fill="none"/>
+</g>
+
+<text x="640" y="540.66666667" text-anchor="middle" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="19" fill="#8FA3B8" font-weight="bold"><tspan fill="#8FA3B8" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="19" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Customer-order administration</tspan></text>
+</g>
+<g id="shape-32" data-name="TextBox 31">
+<g>
+<path d="M 468 555 L 812 555 L 812 580.16 L 468 580.16 Z" fill="none"/>
+</g>
+
+<text x="640" y="571" text-anchor="middle" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#E8E4DC"><tspan fill="#E8E4DC" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Admin with an accepted session</tspan></text>
+</g>
+<g id="shape-33" data-name="Connector 32">
+<g>
+<path d="M 1032 484 L 1032 510" stroke-width="1.4" stroke-linecap="butt" stroke="#8FA3B8" marker-end="url(#marrow4)" fill="none"/>
+</g>
+</g>
+<g id="shape-34" data-name="Rectangle 33">
+<g>
+<path d="M 848 510 L 1216 510 L 1216 596 L 848 596 Z" fill="#2B2926" stroke-width="1" stroke="#4A4642"/>
+</g>
+
+</g>
+<g id="shape-35" data-name="TextBox 34">
+<g>
+<path d="M 860 522 L 1204 522 L 1204 550.12 L 860 550.12 Z" fill="none"/>
+</g>
+
+<text x="1032" y="540.66666667" text-anchor="middle" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="19" fill="#8FA3B8" font-weight="bold"><tspan fill="#8FA3B8" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="19" fill-opacity="1" font-weight="bold" font-style="normal" text-decoration="none">Product and image changes</tspan></text>
+</g>
+<g id="shape-36" data-name="TextBox 35">
+<g>
+<path d="M 860 555 L 1204 555 L 1204 580.16 L 860 580.16 Z" fill="none"/>
+</g>
+
+<text x="1032" y="571" text-anchor="middle" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill="#D9A3A3"><tspan fill="#D9A3A3" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="17" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Admin plus AAL2/AAL3</tspan></text>
+</g>
+<g id="shape-37" data-name="TextBox 36">
+<g>
+<path d="M 64 624 L 1216 624 L 1216 644.72 L 64 644.72 Z" fill="none"/>
+</g>
+
+<text x="64" y="637.33333333" text-anchor="start" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="14" fill="#B9B2A6"><tspan fill="#B9B2A6" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="14" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">Website e069782 · login.astro 154–242 · auth.go 75–158 · server.go 97–122</tspan></text>
+</g>
+<g id="shape-38" data-name="TextBox 37">
+<g>
+<path d="M 1137 670 L 1216 670 L 1216 689.24 L 1137 689.24 Z" fill="none"/>
+</g>
+
+<text x="1176.5" y="682" text-anchor="middle" xml:space="preserve" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="13" fill="#B9B2A6"><tspan fill="#B9B2A6" font-family="&quot;Shantell Sans&quot;, &quot;Microsoft YaHei&quot;, sans-serif" font-size="13" fill-opacity="1" font-weight="normal" font-style="normal" text-decoration="none">58 / 90</tspan></text>
+</g></svg>

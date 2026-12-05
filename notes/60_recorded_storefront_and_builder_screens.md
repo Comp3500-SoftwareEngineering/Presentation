@@ -1,0 +1,1 @@
+[Appendix] These screenshots were taken earlier in the project, so some details differ from the live site. Alongside the public storefront, the current site has the builder, sign-in, the Staff Portal and a setup guide.

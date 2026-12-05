@@ -1,0 +1,1 @@
+[Appendix] An earlier Bombadil run caught a page freeze during Chrome's native transition. We disabled the animation and kept client-side navigation. Browser navigation checks and a Bombadil rule for title and route updates help catch related regressions.

@@ -1,0 +1,1 @@
+[Jack] We reused the same header across storefront pages. On a narrow screen, its links sit under Menu. We can open it with the keyboard, move to a link, then press Escape. The menu closes and focus returns to its button. We added a browser regression for that behaviour.

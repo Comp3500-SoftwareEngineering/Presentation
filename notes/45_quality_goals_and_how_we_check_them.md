@@ -1,0 +1,1 @@
+[Appendix] We build the pages ahead of time, so the frontend has less work to do when someone opens a page. Our browser tests check navigation and spacing at four screen widths. The catalogue snapshot gets a type check.

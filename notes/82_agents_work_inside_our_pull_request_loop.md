@@ -1,0 +1,1 @@
+[Appendix] Agent changes follow the same review process. We give the agent a small task and say what needs to pass. It works on a branch, runs the type check, tests and build, then puts the results in a pull request. A person reviews the evidence and decides whether to merge. For the PC Builder, pull request four records thirty-three passing tests, the type check and the build.

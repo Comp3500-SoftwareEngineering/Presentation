@@ -1,0 +1,1 @@
+[Leon] The browser is never the authority. It can ask for anything, and the API decides what happens.

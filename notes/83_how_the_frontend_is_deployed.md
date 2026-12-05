@@ -1,0 +1,1 @@
+[Appendix] Cloudflare Workers Builds takes the site from main and deploys the static frontend. The optional Go and MongoDB backend runs separately. The repo explains how to set it up.

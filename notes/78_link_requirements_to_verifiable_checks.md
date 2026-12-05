@@ -1,0 +1,1 @@
+[Appendix] Each check matches a requirement. Shoppers need to find parts and build a PC. Staff need the right access and a way to follow stock movements.

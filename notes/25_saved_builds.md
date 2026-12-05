@@ -1,0 +1,1 @@
+[Leon] We've saved a build. If we refresh the page, we expect it to still be there. IndexedDB stores builds in the browser, and MongoDB stores builds linked to an account. After reloading, we can see the saved configuration again. The same account can also recover its builds in another browser. The server keeps different accounts' data separate using their verified identities.

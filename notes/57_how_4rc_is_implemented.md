@@ -1,0 +1,1 @@
+[Appendix] Astro builds the static storefront. Tailwind CSS and daisyUI style it, and Bun runs the tools. Cloudflare serves the frontend. Docker Compose can run the Go API and MongoDB for account saves, customer orders, and staff operations. Supabase handles sign-in, which the next slide explains.

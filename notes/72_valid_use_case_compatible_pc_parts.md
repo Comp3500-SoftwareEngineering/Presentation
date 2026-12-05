@@ -1,0 +1,1 @@
+[Appendix] We opened a fresh browser session and picked the Ryzen seven processor and the AM5 ASUS motherboard. There was no socket warning. The subtotal was four thousand four hundred and ninety-eight Hong Kong dollars. We reloaded the summary page, and both parts and the subtotal were still there. We left the rest of the build incomplete.

@@ -1,0 +1,1 @@
+[Appendix] We make changes on a branch, rebase and resolve any conflicts there, then open the pull request. Test results let reviewers see what behaviour the change protects.

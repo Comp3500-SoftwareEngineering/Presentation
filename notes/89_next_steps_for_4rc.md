@@ -1,0 +1,1 @@
+[Appendix] Customer orders and the separate sample staff workflow already persist with MongoDB. Reservation applies to products that have stock records. The roadmap includes broader stock coverage, payment integration and courier tracking.

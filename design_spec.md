@@ -1,27 +1,27 @@
 <!-- ppt-master-schema: design-spec/v1 -->
-# Group 56 PC Storefront Progress Review (Dark Hand-Drawn) - Design Spec
+# Group 56 Final Video (Dark Hand-Drawn) - Design Spec
 
 ## I. Project Information
 
 | Item | Value |
 | --- | --- |
-| Project Name | group56_progress_review_dark |
+| Project Name | group56_final_video |
 | Canvas Format | PPT 16:9, 1280 × 720 |
-| Page Count | 49 |
+| Page Count | 90 |
 | Primary Language | en |
-| Target Audience | COMP 3500SEF lecturer and L03 classmates at the in-class progress review |
-| Communication Intent | Walk through the software engineering process of the PC storefront in course order: requirements, design, implementation with live demo, testing, process, evolution |
+| Target Audience | COMP 3500SEF lecturer and markers of the recorded presentation |
+| Communication Intent | Describe the project and its software engineering process: requirements, design, implementation, testing, process, evolution |
 | Desired Audience Outcome | The lecturer can see each SE activity applied with real evidence and a clear plan for what comes next |
-| Core Message / Ask / Action | We built a working static PC storefront through a planned SE process, and we know exactly how it grows next |
-| Delivery Context | Live in-class talk, 10 minutes, projected, several speakers, live demo at slide 13 |
-| Artifact Afterlife | Submitted as .pptx to the SE03 form 24 hours before the lecture; may be reused for the recorded video |
+| Core Message / Ask / Action | 4RC is a storefront, PC Builder and order management system built through a checked software engineering process |
+| Delivery Context | Recorded video, 15 to 25 minutes, seven speakers |
+| Artifact Afterlife | Recorded and submitted for the course |
 | Reading Mode | presentation |
 | Content Strategy | Concise slides carrying one claim plus evidence; real code blocks from the repo where they explain; proposed items labelled Proposed · not yet in repo |
 | Design Style | Japanese hand-drawn editorial on a dark warm sumi-ink field: chalk-white light-weight type, uneven hand-drawn lines and frames, muted indigo accent, faint paper grain |
 | AI Image Acquisition Path | not applicable |
 | Generation Mode | continuous |
 | Spec Refinement | disabled |
-| Speaker Notes | enabled — explicit user instruction (sectioned notes with speaker cues, timed to 10 minutes) |
+| Speaker Notes | enabled, one speaker label per slide |
 | Custom Animations | disabled — workflow default |
 | Narration Audio | disabled — workflow default |
 | Created Date | 2026-11-16 |
@@ -113,439 +113,755 @@
 
 | Filename | Dimensions | Ratio | Purpose | Type | Image pattern | Crop Policy | Acquire Via | Status | Reference | text_policy | page_role |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| site_home.png | 1440x900 | 1.60 | Home page evidence | Screenshot | Edge-pressed right, copy on left | adaptive | user | Existing | Live home page, new arrivals | no-overlay | evidence |
-| site_catalogue.png | 1440x900 | 1.60 | Catalogue page evidence | Screenshot | Offset second frame in a screenshot set | adaptive | user | Existing | Catalogue with category sidebar | no-overlay | evidence |
-| site_product.png | 1440x900 | 1.60 | Product detail evidence | Screenshot | Offset frame in a screenshot set | adaptive | user | Existing | RTX 4070 SUPER detail page | no-overlay | evidence |
-| site_filter.png | 1440x900 | 1.60 | Category filter evidence | Screenshot | Small frame beside sequence diagram | adaptive | user | Existing | Graphics cards filtered list | no-overlay | evidence |
-| site_mobile.png | 390x844 | 0.46 | Mobile layout evidence | Screenshot | Tall phone strip bleeding off the bottom edge | adaptive | user | Existing | Home page at 390 px | no-overlay | evidence |
-| site_builder_warning.png | 1070x138 | 7.75 | Socket warning evidence | Screenshot | Focused warning strip | no-crop | web | Sourced | Local Chromium capture of builder with AM5 CPU and LGA1700 board | no-overlay | evidence |
-| bombadil_run_1.png | 780x565 | 1.38 | Bombadil run evidence | Screenshot | Frame from the recorded run | adaptive | user | Existing | Frame 1 of the 17-second clip | no-overlay | evidence |
-| bombadil_run_2.png | 780x565 | 1.38 | Bombadil run evidence | Screenshot | Frame from the recorded run | adaptive | user | Existing | Frame 2 of the 17-second clip | no-overlay | evidence |
-| bombadil_run_3.png | 780x565 | 1.38 | Bombadil run evidence | Screenshot | Frame from the recorded run | adaptive | user | Existing | Frame 3 of the 17-second clip | no-overlay | evidence |
-| ci_run.png | 1041x825 | 1.26 | CI run evidence | Screenshot | Edited run page with navbar and highlights | no-crop | user | Existing | website repo CI run, astro check and bun test | no-overlay | evidence |
-| gh_repos.png | 2000x1081 | 1.85 | GitHub organization repositories | Screenshot | Edited with highlight, profile picture hidden | no-crop | user | Existing | Comp3500-SoftwareEngineering organization | no-overlay | evidence |
-| gh_people.png | 1999x1057 | 1.89 | GitHub organization members | Screenshot | Edited with highlight, profile picture hidden | no-crop | user | Existing | Comp3500-SoftwareEngineering people page | no-overlay | evidence |
-| gh_website.png | 2000x1119 | 1.79 | GitHub website repository | Screenshot | Edited with highlight, names and links hidden | no-crop | user | Existing | website repo main page | no-overlay | evidence |
-| proto_A.png | 1440x900 | 1.60 | Prototype A Catalogue | Screenshot | Three offset prototype frames on one baseline | adaptive | user | Existing | Prototype A blue catalogue | no-overlay | evidence |
-| proto_B.png | 1440x900 | 1.60 | Prototype B Workbench | Screenshot | Three offset prototype frames on one baseline | adaptive | user | Existing | Prototype B yellow workbench | no-overlay | evidence |
-| proto_C.png | 1440x900 | 1.60 | Prototype C System map | Screenshot | Three offset prototype frames on one baseline | adaptive | user | Existing | Prototype C red system map | no-overlay | evidence |
+| dashboard.png | 1440x780 | 1.85 | Evidence | Screenshot | Project screenshot | adaptive | user | Existing | website repo | no-overlay | evidence |
+| image1.png | 1458x992 | 1.47 | Evidence | Screenshot | Project screenshot | adaptive | user | Existing | website repo | no-overlay | evidence |
+| image2.png | 1000x620 | 1.61 | Evidence | Screenshot | Project screenshot | adaptive | user | Existing | website repo | no-overlay | evidence |
+| image3.png | 1288x889 | 1.45 | Evidence | Screenshot | Project screenshot | adaptive | user | Existing | website repo | no-overlay | evidence |
+| image4.png | 1293x944 | 1.37 | Evidence | Screenshot | Project screenshot | adaptive | user | Existing | website repo | no-overlay | evidence |
+| image5.png | 1000x500 | 2.00 | Evidence | Screenshot | Project screenshot | adaptive | user | Existing | website repo | no-overlay | evidence |
+| image_030edf356499edbd.png | 1440x900 | 1.60 | Evidence | Screenshot | Project screenshot | adaptive | user | Existing | website repo | no-overlay | evidence |
+| image_0cb0fbb4a7efaa1a.png | 1440x900 | 1.60 | Evidence | Screenshot | Project screenshot | adaptive | user | Existing | website repo | no-overlay | evidence |
+| image_1857248d37cc02a0.png | 780x565 | 1.38 | Evidence | Screenshot | Project screenshot | adaptive | user | Existing | website repo | no-overlay | evidence |
+| image_194d1359dea5a1d4.png | 1440x900 | 1.60 | Evidence | Screenshot | Project screenshot | adaptive | user | Existing | website repo | no-overlay | evidence |
+| image_1b564c4e30bc4a65.png | 1440x900 | 1.60 | Evidence | Screenshot | Project screenshot | adaptive | user | Existing | website repo | no-overlay | evidence |
+| image_1f779e4fd43135f4.png | 1232x510 | 2.42 | Evidence | Screenshot | Project screenshot | adaptive | user | Existing | website repo | no-overlay | evidence |
+| image_29f72df80c2ed46e.png | 780x565 | 1.38 | Evidence | Screenshot | Project screenshot | adaptive | user | Existing | website repo | no-overlay | evidence |
+| image_32a3c9165309074e.png | 390x844 | 0.46 | Evidence | Screenshot | Project screenshot | adaptive | user | Existing | website repo | no-overlay | evidence |
+| image_76da3e3b17d4be05.png | 1440x900 | 1.60 | Evidence | Screenshot | Project screenshot | adaptive | user | Existing | website repo | no-overlay | evidence |
+| image_8ad1aac2fd699427.png | 1070x138 | 7.75 | Evidence | Screenshot | Project screenshot | adaptive | user | Existing | website repo | no-overlay | evidence |
+| image_90aa5c4e5e7e8461.png | 1440x900 | 1.60 | Evidence | Screenshot | Project screenshot | adaptive | user | Existing | website repo | no-overlay | evidence |
+| image_ac6407bf7be89cda.png | 752x178 | 4.22 | Evidence | Screenshot | Project screenshot | adaptive | user | Existing | website repo | no-overlay | evidence |
+| image_c4901028ab175351.png | 752x48 | 15.67 | Evidence | Screenshot | Project screenshot | adaptive | user | Existing | website repo | no-overlay | evidence |
+| image_d6b736dbc826a44f.png | 1440x900 | 1.60 | Evidence | Screenshot | Project screenshot | adaptive | user | Existing | website repo | no-overlay | evidence |
+| image_faf3ca441c329151.png | 780x565 | 1.38 | Evidence | Screenshot | Project screenshot | adaptive | user | Existing | website repo | no-overlay | evidence |
 
 ## IX. Content Outline
 
-### Part 1: Opening
+### Part 1: Deck
 
-#### Slide 01 - Cover
+#### Slide 01 - pc parts storefront
 
-- **Audience move**: unknown group → knows the project and the team
+- **Audience move**: has not seen this page -> knows: pc parts storefront
 - **Relationships**: none
-- **Title**: PC Parts Storefront
-- **Core message**: Group 56 presents the progress of a static PC parts storefront.
-- **Content**: COMP 3500SEF Software Engineering · Group 56 · Project progress review · 23 Nov 2026 · store.hkmu-computer.win
-- **Images**: site_home.png pressed to the right edge
-- **Cover impact**: one large title on white with the live home page bleeding off the right edge
+- **Title**: pc parts storefront
+- **Core message**: pc parts storefront.
+- **Content**: see 01_pc_parts_storefront.svg
+- **Cover impact**: large title with the storefront snapshot on the right
 
-#### Slide 02 - Agenda
+#### Slide 02 - team
 
-- **Audience move**: no map → knows the six stops of the talk
-- **Relationships**: order of six sections
-- **Title**: Six stops through our process
-- **Core message**: The talk follows the software engineering lifecycle.
-- **Content**: 01 Requirements · 02 Design · 03 Implementation + demo · 04 Testing · 05 Process (Git, CI/CD) · 06 Evolution
+- **Audience move**: has not seen this page -> knows: team
+- **Relationships**: none
+- **Title**: team
+- **Core message**: team.
+- **Content**: see 02_team.svg
 
-### Part 2: Requirement engineering
+#### Slide 03 - what we will cover
 
-#### Slide 03 - Section: Requirements
+- **Audience move**: has not seen this page -> knows: what we will cover
+- **Relationships**: none
+- **Title**: what we will cover
+- **Core message**: what we will cover.
+- **Content**: see 03_what_we_will_cover.svg
 
-- **Audience move**: lost in a long talk → knows which section starts now
+#### Slide 04 - one catalogue snapshot feeds every page
+
+- **Audience move**: has not seen this page -> knows: one catalogue snapshot feeds every page
+- **Relationships**: none
+- **Title**: one catalogue snapshot feeds every page
+- **Core message**: one catalogue snapshot feeds every page.
+- **Content**: see 04_one_catalogue_snapshot_feeds_every_page.svg
+
+#### Slide 05 - catalogue page design
+
+- **Audience move**: has not seen this page -> knows: catalogue page design
+- **Relationships**: none
+- **Title**: catalogue page design
+- **Core message**: catalogue page design.
+- **Content**: see 05_catalogue_page_design.svg
+
+#### Slide 06 - homepage
+
+- **Audience move**: has not seen this page -> knows: homepage
+- **Relationships**: none
+- **Title**: homepage
+- **Core message**: homepage.
+- **Content**: see 06_homepage.svg
+
+#### Slide 07 - shared header
+
+- **Audience move**: has not seen this page -> knows: shared header
+- **Relationships**: none
+- **Title**: shared header
+- **Core message**: shared header.
+- **Content**: see 07_shared_header.svg
+
+#### Slide 08 - open graph preview
+
+- **Audience move**: has not seen this page -> knows: open graph preview
+- **Relationships**: none
+- **Title**: open graph preview
+- **Core message**: open graph preview.
+- **Content**: see 08_open_graph_preview.svg
+
+#### Slide 09 - search from the page header
+
+- **Audience move**: has not seen this page -> knows: search from the page header
+- **Relationships**: none
+- **Title**: search from the page header
+- **Core message**: search from the page header.
+- **Content**: see 09_search_from_the_page_header.svg
+
+#### Slide 10 - a clear page for wrong addresses
+
+- **Audience move**: has not seen this page -> knows: a clear page for wrong addresses
+- **Relationships**: none
+- **Title**: a clear page for wrong addresses
+- **Core message**: a clear page for wrong addresses.
+- **Content**: see 10_a_clear_page_for_wrong_addresses.svg
+
+#### Slide 11 - pc builder components
+
+- **Audience move**: has not seen this page -> knows: pc builder components
+- **Relationships**: none
+- **Title**: pc builder components
+- **Core message**: pc builder components.
+- **Content**: see 11_pc_builder_components.svg
+
+#### Slide 12 - cpu socket compatibility rule
+
+- **Audience move**: has not seen this page -> knows: cpu socket compatibility rule
+- **Relationships**: none
+- **Title**: cpu socket compatibility rule
+- **Core message**: cpu socket compatibility rule.
+- **Content**: see 12_cpu_socket_compatibility_rule.svg
+
+#### Slide 13 - the build summary adds it up
+
+- **Audience move**: has not seen this page -> knows: the build summary adds it up
+- **Relationships**: none
+- **Title**: the build summary adds it up
+- **Core message**: the build summary adds it up.
+- **Content**: see 13_the_build_summary_adds_it_up.svg
+
+#### Slide 14 - indexeddb concurrency control
+
+- **Audience move**: has not seen this page -> knows: indexeddb concurrency control
+- **Relationships**: none
+- **Title**: indexeddb concurrency control
+- **Core message**: indexeddb concurrency control.
+- **Content**: see 14_indexeddb_concurrency_control.svg
+
+#### Slide 15 - mutation testing
+
+- **Audience move**: has not seen this page -> knows: mutation testing
+- **Relationships**: none
+- **Title**: mutation testing
+- **Core message**: mutation testing.
+- **Content**: see 15_mutation_testing.svg
+
+#### Slide 16 - sharing builds
+
+- **Audience move**: has not seen this page -> knows: sharing builds
+- **Relationships**: none
+- **Title**: sharing builds
+- **Core message**: sharing builds.
+- **Content**: see 16_sharing_builds.svg
+
+#### Slide 17 - sign in or create an account
+
+- **Audience move**: has not seen this page -> knows: sign in or create an account
+- **Relationships**: none
+- **Title**: sign in or create an account
+- **Core message**: sign in or create an account.
+- **Content**: see 17_sign_in_or_create_an_account.svg
+
+#### Slide 18 - security by default intro
+
+- **Audience move**: has not seen this page -> knows: security by default intro
+- **Relationships**: none
+- **Title**: security by default intro
+- **Core message**: security by default intro.
+- **Content**: see 18_security_by_default_intro.svg
+
+#### Slide 19 - who owns what
+
+- **Audience move**: has not seen this page -> knows: who owns what
+- **Relationships**: none
+- **Title**: who owns what
+- **Core message**: who owns what.
+- **Content**: see 19_who_owns_what.svg
+
+#### Slide 20 - browser identity and data boundaries
+
+- **Audience move**: has not seen this page -> knows: browser identity and data boundaries
+- **Relationships**: none
+- **Title**: browser identity and data boundaries
+- **Core message**: browser identity and data boundaries.
+- **Content**: see 20_browser_identity_and_data_boundaries.svg
+
+#### Slide 21 - sign in with oauth
+
+- **Audience move**: has not seen this page -> knows: sign in with oauth
+- **Relationships**: none
+- **Title**: sign in with oauth
+- **Core message**: sign in with oauth.
+- **Content**: see 21_sign_in_with_oauth.svg
+
+#### Slide 22 - backend trusts nothing
+
+- **Audience move**: has not seen this page -> knows: backend trusts nothing
+- **Relationships**: none
+- **Title**: backend trusts nothing
+- **Core message**: backend trusts nothing.
+- **Content**: see 22_backend_trusts_nothing.svg
+
+#### Slide 23 - little to attack
+
+- **Audience move**: has not seen this page -> knows: little to attack
+- **Relationships**: none
+- **Title**: little to attack
+- **Core message**: little to attack.
+- **Content**: see 23_little_to_attack.svg
+
+#### Slide 24 - safe deployment
+
+- **Audience move**: has not seen this page -> knows: safe deployment
+- **Relationships**: none
+- **Title**: safe deployment
+- **Core message**: safe deployment.
+- **Content**: see 24_safe_deployment.svg
+
+#### Slide 25 - saved builds
+
+- **Audience move**: has not seen this page -> knows: saved builds
+- **Relationships**: none
+- **Title**: saved builds
+- **Core message**: saved builds.
+- **Content**: see 25_saved_builds.svg
+
+#### Slide 26 - place an order from the build summary
+
+- **Audience move**: has not seen this page -> knows: place an order from the build summary
+- **Relationships**: none
+- **Title**: place an order from the build summary
+- **Core message**: place an order from the build summary.
+- **Content**: see 26_place_an_order_from_the_build_summary.svg
+
+#### Slide 27 - stock reservation
+
+- **Audience move**: has not seen this page -> knows: stock reservation
+- **Relationships**: none
+- **Title**: stock reservation
+- **Core message**: stock reservation.
+- **Content**: see 27_stock_reservation.svg
+
+#### Slide 28 - my orders
+
+- **Audience move**: has not seen this page -> knows: my orders
+- **Relationships**: none
+- **Title**: my orders
+- **Core message**: my orders.
+- **Content**: see 28_my_orders.svg
+
+#### Slide 29 - staff overview
+
+- **Audience move**: has not seen this page -> knows: staff overview
+- **Relationships**: none
+- **Title**: staff overview
+- **Core message**: staff overview.
+- **Content**: see 29_staff_overview.svg
+
+#### Slide 30 - admin actions
+
+- **Audience move**: has not seen this page -> knows: admin actions
+- **Relationships**: none
+- **Title**: admin actions
+- **Core message**: admin actions.
+- **Content**: see 30_admin_actions.svg
+
+#### Slide 31 - dashboard ui
+
+- **Audience move**: has not seen this page -> knows: dashboard ui
+- **Relationships**: none
+- **Title**: dashboard ui
+- **Core message**: dashboard ui.
+- **Content**: see 31_dashboard_ui.svg
+
+#### Slide 32 - admin order management
+
+- **Audience move**: has not seen this page -> knows: admin order management
+- **Relationships**: none
+- **Title**: admin order management
+- **Core message**: admin order management.
+- **Content**: see 32_admin_order_management.svg
+
+#### Slide 33 - cancel release delete
+
+- **Audience move**: has not seen this page -> knows: cancel release delete
+- **Relationships**: none
+- **Title**: cancel release delete
+- **Core message**: cancel release delete.
+- **Content**: see 33_cancel_release_delete.svg
+
+#### Slide 34 - manual qa 47
+
+- **Audience move**: has not seen this page -> knows: manual qa 47
+- **Relationships**: none
+- **Title**: manual qa 47
+- **Core message**: manual qa 47.
+- **Content**: see 34_manual_qa_47.svg
+
+#### Slide 35 - product management
+
+- **Audience move**: has not seen this page -> knows: product management
+- **Relationships**: none
+- **Title**: product management
+- **Core message**: product management.
+- **Content**: see 35_product_management.svg
+
+#### Slide 36 - secure image upload
+
+- **Audience move**: has not seen this page -> knows: secure image upload
+- **Relationships**: none
+- **Title**: secure image upload
+- **Core message**: secure image upload.
+- **Content**: see 36_secure_image_upload.svg
+
+#### Slide 37 - how we ship
+
+- **Audience move**: has not seen this page -> knows: how we ship
+- **Relationships**: none
+- **Title**: how we ship
+- **Core message**: how we ship.
+- **Content**: see 37_how_we_ship.svg
+
+#### Slide 38 - what 4rc delivers today
+
+- **Audience move**: has not seen this page -> knows: what 4rc delivers today
+- **Relationships**: none
+- **Title**: what 4rc delivers today
+- **Core message**: what 4rc delivers today.
+- **Content**: see 38_what_4rc_delivers_today.svg
+
+#### Slide 39 - appendix
+
+- **Audience move**: has not seen this page -> knows: appendix
+- **Relationships**: none
+- **Title**: appendix
+- **Core message**: appendix.
+- **Content**: see 39_appendix.svg
+
+#### Slide 40 - what users need
+
+- **Audience move**: has not seen this page -> knows: what users need
 - **Relationships**: none
 - **Title**: what users need
-- **Core message**: who we build for, and what they need to do.
-- **Content**: kicker, big title, one pink line
+- **Core message**: what users need.
+- **Content**: see 40_what_users_need.svg
 
-#### Slide 04 - Problem and users
+#### Slide 41 - pc builders need specs they can compare 
 
-- **Audience move**: why a storefront → sees the user problem
-- **Relationships**: contrast between today's pain and our answer
-- **Title**: PC builders need specs they can compare fast
-- **Core message**: Shoppers waste time comparing parts across messy listings; we give one clean catalogue.
-- **Content**: Users: first-time builders, upgraders, Hong Kong shoppers searching in English and Chinese · Pain: specs scattered, inconsistent names (RTX4070 vs RTX 4070) · Answer: one catalogue, consistent specs, fast search
-
-#### Slide 05 - Functional requirements
-
-- **Audience move**: vague idea → five concrete user stories
-- **Relationships**: membership of five stories in one requirement set
-- **Title**: Five user stories drive the build
-- **Core message**: Every feature traces back to a user story.
-- **Content**: Code block template "As a <user>, I want <goal>, so that <reason>." · US1 browse new arrivals · US2 filter by category · US3 search in English or Chinese, any spelling · US4 open a product detail page · US5 shop on a phone
-
-#### Slide 06 - Use cases
-
-- **Audience move**: sees one more angle of the same topic
+- **Audience move**: has not seen this page -> knows: pc builders need specs they can compare 
 - **Relationships**: none
-- **Title**: what a shopper can do
-- **Core message**: This diagram shows what a shopper can do on the site: browse the catalogue, filter by category, search for parts, open a product page, and build a PC and check that the parts fit.
-- **Content**: see slide text
+- **Title**: pc builders need specs they can compare 
+- **Core message**: pc builders need specs they can compare .
+- **Content**: see 41_pc_builders_need_specs_they_can_compare_.svg
 
-#### Slide 07 - Non-functional requirements
+#### Slide 42 - requirements engineering
 
-- **Audience move**: features only → quality goals with measures
-- **Relationships**: membership of four quality goals
-- **Title**: Quality goals we can measure
-- **Core message**: Each non-functional requirement has a check.
-- **Content**: Performance: static pages from a CDN · Usability: 1/2/4 responsive columns, 44 px touch targets · Accessibility: skip link, alt text, keyboard nav · Maintainability: typed data, one source file for products
+- **Audience move**: has not seen this page -> knows: requirements engineering
+- **Relationships**: none
+- **Title**: requirements engineering
+- **Core message**: requirements engineering.
+- **Content**: see 42_requirements_engineering.svg
 
-### Part 3: System design
+#### Slide 43 - six shopper stories guide the storefront
 
-#### Slide 08 - Requirement evidence
+- **Audience move**: has not seen this page -> knows: six shopper stories guide the storefront
+- **Relationships**: none
+- **Title**: six shopper stories guide the storefront
+- **Core message**: six shopper stories guide the storefront.
+- **Content**: see 43_six_shopper_stories_guide_the_storefront.svg
 
-- **Audience move**: sees one more angle of the same topic
+#### Slide 44 - what shoppers and staff can do
+
+- **Audience move**: has not seen this page -> knows: what shoppers and staff can do
+- **Relationships**: none
+- **Title**: what shoppers and staff can do
+- **Core message**: what shoppers and staff can do.
+- **Content**: see 44_what_shoppers_and_staff_can_do.svg
+
+#### Slide 45 - quality goals and how we check them
+
+- **Audience move**: has not seen this page -> knows: quality goals and how we check them
+- **Relationships**: none
+- **Title**: quality goals and how we check them
+- **Core message**: quality goals and how we check them.
+- **Content**: see 45_quality_goals_and_how_we_check_them.svg
+
+#### Slide 46 - from requirement to test
+
+- **Audience move**: has not seen this page -> knows: from requirement to test
 - **Relationships**: none
 - **Title**: from requirement to test
-- **Core message**: Each requirement has a test that checks it.
-- **Content**: see slide text
+- **Core message**: from requirement to test.
+- **Content**: see 46_from_requirement_to_test.svg
 
-#### Slide 09 - Section: Design
+#### Slide 47 - how it fits together
 
-- **Audience move**: lost in a long talk → knows which section starts now
+- **Audience move**: has not seen this page -> knows: how it fits together
 - **Relationships**: none
 - **Title**: how it fits together
-- **Core message**: architecture, prototypes, components, data, search.
-- **Content**: kicker, big title, one pink line
+- **Core message**: how it fits together.
+- **Content**: see 47_how_it_fits_together.svg
 
-#### Slide 10 - Context
+#### Slide 48 - the system boundary
 
-- **Audience move**: sees one more angle of the same topic
+- **Audience move**: has not seen this page -> knows: the system boundary
 - **Relationships**: none
-- **Title**: the storefront boundary
-- **Core message**: At the highest level, the shopper deals with one system, the storefront.
-- **Content**: see slide text
+- **Title**: the system boundary
+- **Core message**: the system boundary.
+- **Content**: see 48_the_system_boundary.svg
 
-#### Slide 11 - Architecture
+#### Slide 49 - who uses 4rc
 
-- **Audience move**: no system picture → sees five zones and what is built vs planned
-- **Relationships**: order from browser to Cloudflare to API to external services; membership of parts in zones; contrast built vs planned
-- **Title**: Five zones, two already live
-- **Core message**: Today the store is static on Cloudflare; the API, database and external services are planned.
-- **Content**: 01 Browser desktop + mobile · 02 Cloudflare DNS, CDN, WAF, Workers static assets (built) · 03 API + database: products, cart, orders (planned) · 04 Payment gateway, courier (planned) · 05 GitHub → Workers Builds → tests (built) · note adapted from our Assignment 1 five-zone architecture
+- **Audience move**: has not seen this page -> knows: who uses 4rc
+- **Relationships**: none
+- **Title**: who uses 4rc
+- **Core message**: who uses 4rc.
+- **Content**: see 49_who_uses_4rc.svg
 
-#### Slide 12 - Design alternatives
+#### Slide 50 - we built three prototypes and chose a
 
-- **Audience move**: one design → sees three prototypes and why A won
-- **Relationships**: contrast of three prototypes; order prototypes to final choice
-- **Title**: Three prototypes, one choice
-- **Core message**: We compared three layouts and kept the catalogue-first one.
-- **Content**: A Catalogue: parts by role, fastest to scan → chosen · B Workbench: one build sheet, too narrow for browsing · C System map: shows compatibility, too complex for v1
-- **Images**: proto_A.png, proto_B.png, proto_C.png as three offset frames
+- **Audience move**: has not seen this page -> knows: we built three prototypes and chose a
+- **Relationships**: none
+- **Title**: we built three prototypes and chose a
+- **Core message**: we built three prototypes and chose a.
+- **Content**: see 50_we_built_three_prototypes_and_chose_a.svg
 
-#### Slide 13 - Component structure
+#### Slide 51 - how the home page fits together
 
-- **Audience move**: pages as a blur → sees reusable components
-- **Relationships**: parent: BaseLayout contains header, nav, grid, footer; pages compose components
-- **Title**: Pages are built from six components
-- **Core message**: One layout plus small components keeps every page consistent.
-- **Content**: Tree BaseLayout → SiteHeader, CategoryNav, ProductGrid (PartIcon), SiteFooter · Pages: index, products, products/[slug] · Code block from index.astro: BaseLayout, CategoryNav horizontal, ProductGrid products={latestProducts}
+- **Audience move**: has not seen this page -> knows: how the home page fits together
+- **Relationships**: none
+- **Title**: how the home page fits together
+- **Core message**: how the home page fits together.
+- **Content**: see 51_how_the_home_page_fits_together.svg
 
-#### Slide 14 - Data model
+#### Slide 52 - how search works
 
-- **Audience move**: data unknown → understands the Product type
-- **Relationships**: membership: Product belongs to one of 8 categories
-- **Title**: One typed list feeds every page
-- **Core message**: A single typed Product list is the source of truth.
-- **Content**: Code block interface Product { category, code, kind, name, price, spec, image?, latest? } · categories 8 · products 32 · productSlug(name) → URL
+- **Audience move**: has not seen this page -> knows: how search works
+- **Relationships**: none
+- **Title**: how search works
+- **Core message**: how search works.
+- **Content**: see 52_how_search_works.svg
 
-#### Slide 15 - Search sequence
+#### Slide 53 - filtering parts in the builder
 
-- **Audience move**: search is magic → sees the four-step flow
-- **Relationships**: order user → search box → normalizeSearch → matchesSearch → filtered grid; link query ?q= and ?category=
-- **Title**: How a search becomes results
-- **Core message**: Normalizing text first makes any spelling match.
-- **Content**: Steps: user types "ＲＴＸ４０７０" → normalizeSearch (NFKC, lowercase, strip symbols) → every term must match → grid shows 1 result · Code block catalogue.ts normalizeSearch + matchesSearch (key line .every(...))
-- **Images**: site_filter.png small evidence frame
-
-### Part 4: Implementation
-
-#### Slide 16 - Search interaction
-
-- **Audience move**: sees one more angle of the same topic
+- **Audience move**: has not seen this page -> knows: filtering parts in the builder
 - **Relationships**: none
 - **Title**: filtering parts in the builder
-- **Core message**: The picker filters parts, then keeps compatible ones or marks those that fit.
-- **Content**: see slide text
+- **Core message**: filtering parts in the builder.
+- **Content**: see 53_filtering_parts_in_the_builder.svg
 
-#### Slide 17 - Section: Implementation
+#### Slide 54 - pc builder sequence
 
-- **Audience move**: lost in a long talk → knows which section starts now
+- **Audience move**: has not seen this page -> knows: pc builder sequence
+- **Relationships**: none
+- **Title**: pc builder sequence
+- **Core message**: pc builder sequence.
+- **Content**: see 54_pc_builder_sequence.svg
+
+#### Slide 55 - three main flows
+
+- **Audience move**: has not seen this page -> knows: three main flows
+- **Relationships**: none
+- **Title**: three main flows
+- **Core message**: three main flows.
+- **Content**: see 55_three_main_flows.svg
+
+#### Slide 56 - how we built it
+
+- **Audience move**: has not seen this page -> knows: how we built it
 - **Relationships**: none
 - **Title**: how we built it
-- **Core message**: the stack, the live site, and a demo.
-- **Content**: kicker, big title, one pink line
+- **Core message**: how we built it.
+- **Content**: see 56_how_we_built_it.svg
 
-#### Slide 18 - Tech stack
+#### Slide 57 - how 4rc is implemented
 
-- **Audience move**: tools unknown → knows each tool's job
-- **Relationships**: membership of four tools in the stack
-- **Title**: Four tools, each with one job
-- **Core message**: A light static stack keeps the site fast and cheap.
-- **Content**: Astro 7 builds static pages · UnoCSS utility styling · Bun runs install, tests, build · Cloudflare Workers serves it worldwide · Code block package.json scripts dev, check, test, build
-
-#### Slide 19 - What we built
-
-- **Audience move**: claims → visual proof of four screens
-- **Relationships**: membership of four screens in one product
-- **Title**: Four screens already live
-- **Core message**: Home, catalogue, product detail and mobile all work today.
-- **Content**: Home · Catalogue · Product detail · Mobile 390 px · caption demo backup
-- **Images**: site_home.png, site_catalogue.png, site_product.png, site_mobile.png
-
-#### Slide 20 - Demo
-
-- **Audience move**: slides → live product
+- **Audience move**: has not seen this page -> knows: how 4rc is implemented
 - **Relationships**: none
-- **Title**: Now, the demo.
-- **Core message**: Live demo of the storefront.
-- **Content**: Now, the demo. · store.hkmu-computer.win
+- **Title**: how 4rc is implemented
+- **Core message**: how 4rc is implemented.
+- **Content**: see 57_how_4rc_is_implemented.svg
 
-### Part 5: Validation and process
+#### Slide 58 - security by default
 
-#### Slide 21 - Section: Testing
+- **Audience move**: has not seen this page -> knows: security by default
+- **Relationships**: none
+- **Title**: security by default
+- **Core message**: security by default.
+- **Content**: see 58_security_by_default.svg
 
-- **Audience move**: lost in a long talk → knows which section starts now
+#### Slide 59 - a go api in front of mongodb
+
+- **Audience move**: has not seen this page -> knows: a go api in front of mongodb
+- **Relationships**: none
+- **Title**: a go api in front of mongodb
+- **Core message**: a go api in front of mongodb.
+- **Content**: see 59_a_go_api_in_front_of_mongodb.svg
+
+#### Slide 60 - recorded storefront and builder screens
+
+- **Audience move**: has not seen this page -> knows: recorded storefront and builder screens
+- **Relationships**: none
+- **Title**: recorded storefront and builder screens
+- **Core message**: recorded storefront and builder screens.
+- **Content**: see 60_recorded_storefront_and_builder_screens.svg
+
+#### Slide 61 - staff operations demo
+
+- **Audience move**: has not seen this page -> knows: staff operations demo
+- **Relationships**: none
+- **Title**: staff operations demo
+- **Core message**: staff operations demo.
+- **Content**: see 61_staff_operations_demo.svg
+
+#### Slide 62 - demo the shopper and staff journeys
+
+- **Audience move**: has not seen this page -> knows: demo the shopper and staff journeys
+- **Relationships**: none
+- **Title**: demo the shopper and staff journeys
+- **Core message**: demo the shopper and staff journeys.
+- **Content**: see 62_demo_the_shopper_and_staff_journeys.svg
+
+#### Slide 63 - how we know it works
+
+- **Audience move**: has not seen this page -> knows: how we know it works
 - **Relationships**: none
 - **Title**: how we know it works
-- **Core message**: where our tests run, before and after a merge.
-- **Content**: kicker, big title, one pink line
+- **Core message**: how we know it works.
+- **Content**: see 63_how_we_know_it_works.svg
 
-#### Slide 22 - Testing map
+#### Slide 64 - where we check the website
 
-- **Audience move**: sees where each kind of check runs, before and after a merge
-- **Relationships**: order from before merge to deploy, release and after release
-- **Title**: where our tests run
-- **Core message**: Most checks run before a merge; release exists, monitoring does not yet.
-- **Content**: four columns with our real checks, v0.1.0 tag, and "not yet" for monitoring
-
-#### Slide 23 - Bombadil: Example-based and property-based
-
-- **Audience move**: understands how the random UI test works
+- **Audience move**: has not seen this page -> knows: where we check the website
 - **Relationships**: none
-- **Title**: example-based vs property-based
-- **Core message**: Normal UI tests replay steps that a person wrote, like clicking Build, picking a CPU and expecting a total.
-- **Content**: see slide text
+- **Title**: where we check the website
+- **Core message**: where we check the website.
+- **Content**: see 64_where_we_check_the_website.svg
 
-#### Slide 24 - Bombadil: The loop
+#### Slide 65 - example based vs property based
 
-- **Audience move**: understands how the random UI test works
+- **Audience move**: has not seen this page -> knows: example based vs property based
+- **Relationships**: none
+- **Title**: example based vs property based
+- **Core message**: example based vs property based.
+- **Content**: see 65_example_based_vs_property_based.svg
+
+#### Slide 66 - the loop
+
+- **Audience move**: has not seen this page -> knows: the loop
 - **Relationships**: none
 - **Title**: the loop
-- **Core message**: Bombadil runs one loop.
-- **Content**: see slide text
+- **Core message**: the loop.
+- **Content**: see 66_the_loop.svg
 
-#### Slide 25 - Bombadil: Extractor and properties
+#### Slide 67 - two things we write
 
-- **Audience move**: understands how the random UI test works
+- **Audience move**: has not seen this page -> knows: two things we write
 - **Relationships**: none
 - **Title**: two things we write
-- **Core message**: We write two things in one file of under eighty lines.
-- **Content**: see slide text
+- **Core message**: two things we write.
+- **Content**: see 67_two_things_we_write.svg
 
-#### Slide 26 - Bombadil: When a rule breaks
+#### Slide 68 - when a rule breaks
 
-- **Audience move**: understands how the random UI test works
+- **Audience move**: has not seen this page -> knows: when a rule breaks
 - **Relationships**: none
 - **Title**: when a rule breaks
-- **Core message**: When a rule breaks, Bombadil prints the name of the property, the rule and the page state at that moment.
-- **Content**: see slide text
+- **Core message**: when a rule breaks.
+- **Content**: see 68_when_a_rule_breaks.svg
 
-#### Slide 27 - Bombadil: What it found
+#### Slide 69 - what it found on our site
 
-- **Audience move**: understands how the random UI test works
+- **Audience move**: has not seen this page -> knows: what it found on our site
 - **Relationships**: none
 - **Title**: what it found on our site
-- **Core message**: It found one real bug and one false alarm.
-- **Content**: see slide text
+- **Core message**: what it found on our site.
+- **Content**: see 69_what_it_found_on_our_site.svg
 
-#### Slide 28 - See it run
+#### Slide 70 - let s see it run
 
-- **Audience move**: sees the real thing running
+- **Audience move**: has not seen this page -> knows: let s see it run
 - **Relationships**: none
-- **Title**: let's see it run
-- **Core message**: Here is a real run of Bombadil on our site.
-- **Content**: see slide text
+- **Title**: let s see it run
+- **Core message**: let s see it run.
+- **Content**: see 70_let_s_see_it_run.svg
 
-#### Slide 29 - Testing
+#### Slide 71 - how we validate the storefront
 
-- **Audience move**: trust us → sees automated checks
-- **Relationships**: membership of unit tests and browser tests under testing
-- **Title**: Tests check search, routes and layout
-- **Core message**: Automated tests protect the riskiest logic.
-- **Content**: Unit tests (bun test): search spelling, word order, full-width, Chinese, rejects <script>; unique routes; known categories · Browser test (agent-browser): no reload, 4 viewports 320/390/768/1440, no overflow, 44 px actions · Code block test search matches ... with 3 asserts
+- **Audience move**: has not seen this page -> knows: how we validate the storefront
+- **Relationships**: none
+- **Title**: how we validate the storefront
+- **Core message**: how we validate the storefront.
+- **Content**: see 71_how_we_validate_the_storefront.svg
 
-#### Slide 30 - Regression workflow
+#### Slide 72 - valid use case compatible pc parts
 
-- **Audience move**: Trace a bug report through a repeatable test.
-- **Relationships**: order of reproduction, failing test, fix and repeat runs
+- **Audience move**: has not seen this page -> knows: valid use case compatible pc parts
+- **Relationships**: none
+- **Title**: valid use case compatible pc parts
+- **Core message**: valid use case compatible pc parts.
+- **Content**: see 72_valid_use_case_compatible_pc_parts.svg
+
+#### Slide 73 - invalid use case cpu and motherboard soc
+
+- **Audience move**: has not seen this page -> knows: invalid use case cpu and motherboard soc
+- **Relationships**: none
+- **Title**: invalid use case cpu and motherboard soc
+- **Core message**: invalid use case cpu and motherboard soc.
+- **Content**: see 73_invalid_use_case_cpu_and_motherboard_soc.svg
+
+#### Slide 74 - testing found a navigation stall
+
+- **Audience move**: has not seen this page -> knows: testing found a navigation stall
+- **Relationships**: none
+- **Title**: testing found a navigation stall
+- **Core message**: testing found a navigation stall.
+- **Content**: see 74_testing_found_a_navigation_stall.svg
+
+#### Slide 75 - how we build our tests
+
+- **Audience move**: has not seen this page -> knows: how we build our tests
+- **Relationships**: none
 - **Title**: how we build our tests
-- **Content**: One bug can produce multiple cases. Each case states a setup, action and expected result.
+- **Core message**: how we build our tests.
+- **Content**: see 75_how_we_build_our_tests.svg
 
-#### Slide 31 - Save regression cases
+#### Slide 76 - test search with varied input
 
-- **Audience move**: See how one save problem leads to checks for two conditions.
-- **Relationships**: two scenarios in one automated test with Web Locks unavailable
-- **Title**: one save fix, two scenarios
-- **Content**: v0.1.0 fix, with one test covering a successful save and rejection of an outdated save.
-
-#### Slide 32 - Cached save finding
-
-- **Audience move**: Read a passing reproduction test as evidence of a known finding.
-- **Relationships**: action sequence, expected protection and observed simulation result
-- **Title**: what if Tab B reads an older copy?
-- **Content**: The test deliberately records a known two-tab overwrite in the cached-storage model.
-
-#### Slide 33 - Search tests
-
-- **Audience move**: sees one more angle of the same topic
+- **Audience move**: has not seen this page -> knows: test search with varied input
 - **Relationships**: none
 - **Title**: test search with varied input
-- **Core message**: These are the search cases our tests cover: terms in a different order, English or Chinese brand terms, full-width characters, spacing and spelling variants, and script-like input, which must be rejected..
-- **Content**: see slide text
+- **Core message**: test search with varied input.
+- **Content**: see 76_test_search_with_varied_input.svg
 
-#### Slide 34 - Browser checks
+#### Slide 77 - check the responsive layout
 
-- **Audience move**: sees one more angle of the same topic
+- **Audience move**: has not seen this page -> knows: check the responsive layout
 - **Relationships**: none
 - **Title**: check the responsive layout
-- **Core message**: The browser test runs at four widths: 320, 390, 768 and 1440 pixels.
-- **Content**: see slide text
+- **Core message**: check the responsive layout.
+- **Content**: see 77_check_the_responsive_layout.svg
 
-#### Slide 35 - Traceability
+#### Slide 78 - link requirements to verifiable checks
 
-- **Audience move**: sees one more angle of the same topic
+- **Audience move**: has not seen this page -> knows: link requirements to verifiable checks
 - **Relationships**: none
-- **Title**: link requirements to tests
-- **Core message**: Each requirement maps to a test.
-- **Content**: see slide text
+- **Title**: link requirements to verifiable checks
+- **Core message**: link requirements to verifiable checks.
+- **Content**: see 78_link_requirements_to_verifiable_checks.svg
 
-#### Slide 36 - Section: Process
+#### Slide 79 - how we work
 
-- **Audience move**: lost in a long talk → knows which section starts now
+- **Audience move**: has not seen this page -> knows: how we work
 - **Relationships**: none
-- **Title**: how we work together
-- **Core message**: pull requests and automatic deploys.
-- **Content**: kicker, big title, one pink line
+- **Title**: how we work
+- **Core message**: how we work.
+- **Content**: see 79_how_we_work.svg
 
-#### Slide 37 - Our GitHub organization
+#### Slide 80 - what we delivered in stages
 
-- **Audience move**: sees where the team keeps its work
+- **Audience move**: has not seen this page -> knows: what we delivered in stages
 - **Relationships**: none
-- **Title**: our GitHub organization
-- **Core message**: One organization holds four private repositories and seven members.
-- **Content**: see slide text
+- **Title**: what we delivered in stages
+- **Core message**: what we delivered in stages.
+- **Content**: see 80_what_we_delivered_in_stages.svg
 
-#### Slide 38 - The website repository
+#### Slide 81 - every change goes through a pull request
 
-- **Audience move**: sees how changes reach main
+- **Audience move**: has not seen this page -> knows: every change goes through a pull request
 - **Relationships**: none
-- **Title**: the website repository
-- **Core message**: Changes reach main through pull requests and CI.
-- **Content**: see slide text
+- **Title**: every change goes through a pull request
+- **Core message**: every change goes through a pull request.
+- **Content**: see 81_every_change_goes_through_a_pull_request.svg
 
-#### Slide 39 - Git workflow
+#### Slide 82 - agents work inside our pull request loop
 
-- **Audience move**: unknown teamwork → sees branch-PR-review-merge
-- **Relationships**: order branch → commit → pull --rebase → push → PR → review → merge
-- **Title**: Every change goes through a pull request
-- **Core message**: Branches and reviewed pull requests keep main working.
-- **Content**: Code block git switch -c feature/build-compatibility-check; git commit; git pull --rebase origin main; git push; PR · Rule pull --rebase before push · Example PR #3 compatibility checker, 20 files +1453/−106, in review
+- **Audience move**: has not seen this page -> knows: agents work inside our pull request loop
+- **Relationships**: none
+- **Title**: agents work inside our pull request loop
+- **Core message**: agents work inside our pull request loop.
+- **Content**: see 82_agents_work_inside_our_pull_request_loop.svg
 
-#### Slide 40 - Agent-assisted pull-request workflow
+#### Slide 83 - how the frontend is deployed
 
-- **Audience move**: vague agent use → sees agents working inside the team's controls
-- **Relationships**: order define task → agent edit → type check → tests → PR with proof → human review and merge
-- **Title**: Agents work inside our pull request loop
-- **Core message**: Agents implement and verify changes; a person reviews the evidence and decides whether to merge.
-- **Content**: Commands git pull --rebase origin main; astro check; bun test; bun run build; gh pr create · Rule agents use branches and rebase before push · Example PR #4 custom PC builder, merged after 33 tests, type check and build passed
+- **Audience move**: has not seen this page -> knows: how the frontend is deployed
+- **Relationships**: none
+- **Title**: how the frontend is deployed
+- **Core message**: how the frontend is deployed.
+- **Content**: see 83_how_the_frontend_is_deployed.svg
 
-#### Slide 41 - CI/CD today
+#### Slide 84 - what comes next
 
-- **Audience move**: deploy unknown → sees push-to-live
-- **Relationships**: order push main → Workers Builds → bun run build → live
-- **Title**: Push to main, live in minutes
-- **Core message**: Cloudflare Workers Builds deploys every commit on main automatically.
-- **Content**: push to main → Cloudflare Workers Builds → install + astro build → store.hkmu-computer.win · 21 commits so far
-
-### Part 6: Evolution
-
-#### Slide 42 - Section: Evolution
-
-- **Audience move**: lost in a long talk → knows which section starts now
+- **Audience move**: has not seen this page -> knows: what comes next
 - **Relationships**: none
 - **Title**: what comes next
-- **Core message**: CI, Docker and a roadmap.
-- **Content**: kicker, big title, one pink line
+- **Core message**: what comes next.
+- **Content**: see 84_what_comes_next.svg
 
-#### Slide 43 - Recorded evolution
+#### Slide 85 - how the website evolved
 
-- **Audience move**: sees one more angle of the same topic
+- **Audience move**: has not seen this page -> knows: how the website evolved
 - **Relationships**: none
-- **Title**: what changed, and when
-- **Core message**: Our git history shows how the site changed.
-- **Content**: see slide text
+- **Title**: how the website evolved
+- **Core message**: how the website evolved.
+- **Content**: see 85_how_the_website_evolved.svg
 
-#### Slide 44 - Proposed CI
+#### Slide 86 - github actions checks pull requests
 
-- **Audience move**: deploy without checks → sees the planned quality gate
-- **Relationships**: order install → check → test → build
-- **Title**: Next: a CI gate before every merge
-- **Core message**: GitHub Actions will run check, tests and build on every pull request.
-- **Content**: Tag Proposed · not yet in repo · Code block .github/workflows/ci.yml (on pull_request and push main; oven-sh/setup-bun; bun install --frozen-lockfile; bun run check; bun test; bun run build)
-
-#### Slide 45 - CI runs on the website
-
-- **Audience move**: sees the real thing running
+- **Audience move**: has not seen this page -> knows: github actions checks pull requests
 - **Relationships**: none
-- **Title**: CI now runs on the website
-- **Core message**: This is the CI run on the website repository.
-- **Content**: see slide text
+- **Title**: github actions checks pull requests
+- **Core message**: github actions checks pull requests.
+- **Content**: see 86_github_actions_checks_pull_requests.svg
 
-#### Slide 46 - Proposed Docker
+#### Slide 87 - current test evidence
 
-- **Audience move**: works on my machine → same build everywhere
-- **Relationships**: order build stage → serve stage
-- **Title**: Next: one Docker image, same build everywhere
-- **Core message**: A two-stage Dockerfile gives every member the same environment and prepares for the API.
-- **Content**: Tag Proposed · not yet in repo · Code block Dockerfile: FROM oven/bun AS build; bun install; bun run build; FROM nginx:alpine; COPY dist · Why: no local Node/Bun setup, ready for the planned API container
-
-#### Slide 47 - Issues and roadmap
-
-- **Audience move**: vague future → tracked roadmap
-- **Relationships**: order roadmap items; membership of issues in board columns
-- **Title**: Next: track the roadmap as GitHub issues
-- **Core message**: Each next feature becomes a labelled issue on one board.
-- **Content**: Tag Proposed · not yet in repo · Code block gh issue create --title "Shopping cart" --label feature --milestone v2 · Board To do: cart, API + database, payment · In progress: compatibility checker (PR #3) · Done: catalogue, search, responsive
-
-### Part 7: Closing
-
-#### Slide 48 - Change impact
-
-- **Audience move**: sees one more angle of the same topic
+- **Audience move**: has not seen this page -> knows: current test evidence
 - **Relationships**: none
-- **Title**: change impact and validation
-- **Core message**: A change like the shopping cart touches more than one area.
-- **Content**: see slide text
+- **Title**: current test evidence
+- **Core message**: current test evidence.
+- **Content**: see 87_current_test_evidence.svg
 
-#### Slide 49 - Summary and Q&A
+#### Slide 88 - docker runs the account backend
 
-- **Audience move**: details → one memorable summary and open floor
-- **Relationships**: order of done, doing, next
-- **Title**: Built, in review, next
-- **Core message**: Static storefront live, compatibility checker in review, CI, Docker and cart next.
-- **Content**: Built: requirements, design, static store, tests, auto deploy · In review: compatibility checker · Next: CI gate, Docker, issues, cart and API · Thank you · Questions?
-- **Closing impact**: three-column done/doing/next with a large Questions? line
+- **Audience move**: has not seen this page -> knows: docker runs the account backend
+- **Relationships**: none
+- **Title**: docker runs the account backend
+- **Core message**: docker runs the account backend.
+- **Content**: see 88_docker_runs_the_account_backend.svg
+
+#### Slide 89 - next steps for 4rc
+
+- **Audience move**: has not seen this page -> knows: next steps for 4rc
+- **Relationships**: none
+- **Title**: next steps for 4rc
+- **Core message**: next steps for 4rc.
+- **Content**: see 89_next_steps_for_4rc.svg
+
+#### Slide 90 - extend stock coverage safely
+
+- **Audience move**: has not seen this page -> knows: extend stock coverage safely
+- **Relationships**: none
+- **Title**: extend stock coverage safely
+- **Core message**: extend stock coverage safely.
+- **Content**: see 90_extend_stock_coverage_safely.svg
 
 ## X. Speaker Notes Requirements
 
-- **Generation**: enabled
-- **Filename**: match each SVG filename under `notes/`
-- **Content**: Conversational English notes grounded in each final slide, opened with a [Speaker A–F] section cue; slide 13 notes list the live demo steps and the fallback to slide 12
-- **Total duration**: 10 minutes (intro 0:30, requirements 1:30, design 2:30, implementation and demo 2:30, testing and process 1:30, evolution and close 1:30)
-- **Notes style**: conversational
-- **Presentation purpose**: Walk through the software engineering process of the PC storefront in course order
+- One `# NN_name` section per slide in `notes/total.md`, starting with `[Speaker 1]` to `[Speaker 7]`.
+- Notes are read aloud: no URLs, source lines or stage directions. Those live in `sources/`.
+

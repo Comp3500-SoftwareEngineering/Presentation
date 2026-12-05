@@ -1,16 +1,15 @@
 #!/usr/bin/env bash
-# Verification helper for the Group 56 deck. Usage: verify.sh doctor|build|check|style [dir]|tags|render N...|public|stop
+# Verification helper for the Group 56 deck. Usage: verify.sh doctor|build|check|style [dir]|tags|render N...|stop
 # Run from anywhere; it works on the repo that contains this skill. Evidence goes to $EVID (survives `stop`).
 set -uo pipefail
 ROOT="$(cd "$(dirname "$0")/../../.." && pwd)"; cd "$ROOT"
 EVID="${EVID:-/tmp/verify-deck-evidence}"; LOCK=/tmp/verify-deck.lock
-PPTX=Group56_Progress_Review.pptx; PDF=Group56_Progress_Review.pdf
-URL=https://drive.lamkin.me/Group56_Progress_Review.pdf
+PPTX=Group56_Final_Video.pptx
 ok(){ printf 'ok    %s\n' "$*"; }; bad(){ printf 'FAIL  %s\n' "$*"; FAILS=$((FAILS+1)); }
 FAILS=0
 
 doctor() { # read-only: is this checkout worth building/driving?
-  for t in rsvg-convert pdfinfo unzip python3; do command -v $t >/dev/null && ok "tool $t" || bad "missing tool $t"; done
+  for t in rsvg-convert unzip python3; do command -v $t >/dev/null && ok "tool $t" || bad "missing tool $t"; done
   [ -x ~/tools/ppt-master/.venv/bin/python ] && ok "ppt-master venv" || bad "no ~/tools/ppt-master/.venv (clone ppt-master and build its venv)"
   [ -f ~/.claude/skills/ppt-master/scripts/svg_quality_checker.py ] && ok "ppt-master skill at ~/.claude/skills/ppt-master" || bad "ppt-master skill missing"
   for f in "Shantell Sans" "Comic Shanns Mono"; do fc-list | grep -i "$f" >/dev/null && ok "font $f installed" || bad "font $f not installed (copy fonts/*.ttf to ~/.local/share/fonts, run fc-cache -f)"; done
@@ -22,16 +21,16 @@ doctor() { # read-only: is this checkout worth building/driving?
 
 build() { # full rebuild from empty generated state. build.sh deletes exports/svg_final/validation itself.
   mkdir "$LOCK" 2>/dev/null || { echo "another build holds $LOCK"; return 2; }
-  mkdir -p "$EVID"; ./build.sh review 2>&1 | tee "$EVID/build.log"; local rc=${PIPESTATUS[0]}
+  mkdir -p "$EVID"; ./build.sh 2>&1 | tee "$EVID/build.log"; local rc=${PIPESTATUS[0]}
   grep -q "With errors: 0" "$EVID/build.log" && ok "quality gate: 0 errors" || bad "quality gate did not report 0 errors"
   [ $rc -eq 0 ] && [ $FAILS -eq 0 ]
 }
 
 check_counts() { # cross-checks that every count and number in the deck agrees
   mkdir -p "$EVID"
-  python3 -I - "$PPTX" "$PDF" <<'PY' | tee "$EVID/check.txt"
-import re,sys,zipfile,pathlib,subprocess
-pptx,pdf=sys.argv[1:3]; fails=0
+  python3 -I - "$PPTX" <<'PY' | tee "$EVID/check.txt"
+import re,sys,zipfile,pathlib
+pptx=sys.argv[1]; fails=0
 def ok(m): print('ok   ',m)
 def bad(m):
     global fails; fails+=1; print('FAIL ',m)
@@ -60,8 +59,6 @@ pres=z.read('ppt/presentation.xml').decode()
 (ok if pres.count('<p:embeddedFont>')==2 and len([x for x in names if x.startswith('ppt/fonts/')])==3 else bad)('pptx embeds Shantell Sans (regular, bold) and Comic Shanns Mono')
 theme=z.read('ppt/theme/theme1.xml').decode()
 (ok if 'typeface="Shantell Sans"' in theme else bad)('theme font is Shantell Sans')
-pages=int(re.search(r'Pages:\s+(\d+)',subprocess.run(['pdfinfo',pdf],capture_output=True,text=True).stdout).group(1))
-(ok if pages==n else bad)(f'pdf has {pages} pages == {n}')
 print('RESULT','PASS' if not fails else f'{fails} FAILED'); sys.exit(1 if fails else 0)
 PY
 }
@@ -138,15 +135,8 @@ render() { # render slides by number with the real fonts: verify.sh render 22 23
   [ $FAILS -eq 0 ]
 }
 
-public() { # read-only: is the published PDF the same file as the local one?
-  mkdir -p "$EVID"; curl -sI "$URL" > "$EVID/public.headers"; head -1 "$EVID/public.headers"
-  local want got; want=$(stat -c%s "$PDF"); got=$(grep -i '^content-length' "$EVID/public.headers" | tr -dc 0-9)
-  [ "$want" = "$got" ] && ok "published size $got == local $want" || bad "published size ${got:-?} != local $want (republish needed?)"
-  [ $FAILS -eq 0 ]
-}
-
 stop() { rmdir "$LOCK" 2>/dev/null && ok "released build lock" || ok "no lock to release"; ok "evidence kept in $EVID"; }
 
 cmd="${1:-}"; shift || true
-case "$cmd" in doctor) doctor;; build) build;; check) check;; style) mkdir -p "$EVID"; style "$@";; tags) mkdir -p "$EVID"; tags;; render) render "$@";; public) public;; stop) stop;;
-  *) echo "usage: verify.sh doctor|build|check|style [dir]|tags|render N...|public|stop"; exit 2;; esac
+case "$cmd" in doctor) doctor;; build) build;; check) check;; style) mkdir -p "$EVID"; style "$@";; tags) mkdir -p "$EVID"; tags;; render) render "$@";; stop) stop;;
+  *) echo "usage: verify.sh doctor|build|check|style [dir]|tags|render N...|stop"; exit 2;; esac

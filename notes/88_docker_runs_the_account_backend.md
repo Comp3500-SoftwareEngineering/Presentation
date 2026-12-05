@@ -1,0 +1,1 @@
+[Appendix] Docker Compose already runs the Go API and MongoDB behind builds and orders. The website documentation explains how the account services are configured separately from the static frontend on Cloudflare.

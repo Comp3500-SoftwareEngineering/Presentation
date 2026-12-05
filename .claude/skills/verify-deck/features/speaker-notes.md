@@ -19,7 +19,7 @@ Preconditions:
 - A fresh `verify.sh build` finished.
 
 - **Run the cross-check.** Run `verify.sh check`. The lines about `notes/total.md` headings, split notes, empty notes and notes slides all start with `ok`.
-- **Read one.** Run `unzip -p Group56_Progress_Review.pptx ppt/notesSlides/notesSlide22.xml | sed 's/<[^>]*>/ /g'`. The text is the note for slide 22 and starts with a speaker tag such as `[Speaker E`.
+- **Read one.** Run `unzip -p Group56_Final_Video.pptx ppt/notesSlides/notesSlide22.xml | sed 's/<[^>]*>/ /g'`. The text is the note for slide 22 and starts with a speaker tag such as `[Speaker E`.
 - **Proof.** Keep `/tmp/verify-deck-evidence/check.txt` and the printed note.
 
 ## Gotchas

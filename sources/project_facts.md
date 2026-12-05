@@ -1,3 +1,5 @@
+> Historical record of 16 November 2026, for the progress review. It does not describe the current website.
+
 # Group 56 PC storefront — project facts (collected 2026-11-16)
 
 Sources: GitHub repo Comp3500-SoftwareEngineering/website (private), live site https://store.hkmu-computer.win/, course docs (presentation_order_Software Engineering_L03.pdf, Course_Introduction_Software_Engineering.pdf), Assignment 1 architecture-full.svg (MBC banking, adapted).

@@ -1,1 +1,0 @@
-[Speaker B] We translated the catalogue problem into user stories, then compared three prototypes against the browsing needs. The builder adds one more story. A builder needs a warning when parts do not fit. Our acceptance check keeps an AM5 CPU and an LGA1700 board selected and shows the socket mismatch.

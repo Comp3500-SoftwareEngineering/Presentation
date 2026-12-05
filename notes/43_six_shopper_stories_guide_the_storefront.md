@@ -1,0 +1,1 @@
+[Appendix] We turned the browsing problem into user stories and used them to compare three prototypes. For the builder, we added a story about warning shoppers when parts don't fit. Try an AM5 CPU with an LGA1700 board. We expect both parts to stay selected and the builder to flag the mismatch.

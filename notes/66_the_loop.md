@@ -1,0 +1,1 @@
+[Appendix] Bombadil reads the page and picks a random action from what's on screen. It waits for the page to settle after the action, checks each rule, then saves the page state and a screenshot in a trace. It repeats until time runs out or a rule breaks. It can take about twenty-five actions a second, much faster than a person.

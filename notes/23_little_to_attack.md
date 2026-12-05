@@ -1,0 +1,1 @@
+[Leon] The frontend holds no server secret. It uses Supabase's publishable key. The API takes a bearer token instead of a cookie, so another site cannot make the browser send our credentials for it. CORS lists the allowed origins, and the site refuses to be framed.

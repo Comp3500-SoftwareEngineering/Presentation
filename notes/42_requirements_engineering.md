@@ -1,0 +1,1 @@
+[Appendix] The functional requirements say what people can do, from finding parts and planning a PC to practising staff operations. The quality requirements cover things like using the site on a phone or with a keyboard, updating search results in the browser, keeping account data private and protecting saved builds.

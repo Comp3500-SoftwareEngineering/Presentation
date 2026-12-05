@@ -1,0 +1,1 @@
+[Appendix] GitHub Actions runs the repository checks on pull requests and pushes to main. The workflow installs frontend dependencies from the lockfile, then calls unit-checking.sh for the frontend, Go and Docker checks. A passing check records the result for that revision.

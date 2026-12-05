@@ -1,1 +1,0 @@
-[Speaker A] We will go through the five course activities, show the live site, and explain our review and deployment process.

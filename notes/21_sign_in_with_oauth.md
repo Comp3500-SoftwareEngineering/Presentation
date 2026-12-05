@@ -1,0 +1,1 @@
+[Leon] For sign-in we use Google OAuth through Supabase with the PKCE flow, so an intercepted authorization code cannot be exchanged on its own. We did not write our own OAuth server. Email users get a magic link and then a six-digit TOTP code. A Google sign-in does not need our code for ordinary use. Our API never receives a password.

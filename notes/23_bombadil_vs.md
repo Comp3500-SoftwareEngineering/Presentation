@@ -1,1 +1,0 @@
-[Speaker E] Normal UI tests replay steps that a person wrote, like clicking Build, picking a CPU and expecting a total. That finds only what the author thought of. Bombadil works from a rule instead: whatever the user does, the total equals the sum of the lines. Our site has thirty-two products and 390,625 possible builds, so nobody can write every path.

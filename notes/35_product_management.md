@@ -1,0 +1,1 @@
+[Leon] An administrator can add, edit or delete products here. They can manage product photos in the same interface instead of editing image files manually. After saving, the API refreshes its catalogue. The public storefront is static, so we still need to synchronize the catalogue and rebuild the site before the new photo appears there.

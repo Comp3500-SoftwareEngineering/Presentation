@@ -1,1 +1,0 @@
-[Speaker F] Our git history shows how the site changed. On the thirtieth of October we added the static storefront and a dark theme. On the third of November we removed the dark theme. On the eighth we replaced daisyUI with plain utility classes. On the twentieth the custom PC builder was merged as pull request four, and the same day we released version zero point one point zero.
