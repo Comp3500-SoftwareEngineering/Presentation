@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1F1D1B"/>
+  <g id="header" data-pptx-bounds="64 44 1152 120">
+    <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
+    <text x="76" y="64" font-size="16" fill="#A39E96" font-weight="bold">03 Implementation · Components</text>
+    <text x="64" y="124" font-size="38" fill="#E8E4DC" font-weight="bold">PC builder components</text>
+    <text x="64" y="156" font-size="17" fill="#D9A3A3" font-weight="bold">compatibility and local saves run in the browser</text>
+  </g>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#8FA3B8"/></marker></defs>
+  <g id="builder-components" data-pptx-bounds="64 195 1152 435">
+<rect x="64" y="201" width="638" height="420" fill="none" stroke="#4A4642" stroke-width="2"/>
+<text x="86" y="232" font-size="17" fill="#8FA3B8" font-weight="bold">In the browser</text>
+<rect x="796" y="201" width="420" height="420" fill="none" stroke="#4A4642" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="818" y="232" font-size="17" fill="#8FA3B8" font-weight="bold">When account services are configured</text>
+<path d="M 335 329 V 388 H 220 V 441" fill="none" stroke="#8FA3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 432 329 V 388 H 549 V 441" fill="none" stroke="#8FA3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 507 282 H 851" fill="none" stroke="#8FA3B8" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<path d="M 507 307 H 749 V 424 H 851" fill="none" stroke="#8FA3B8" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<path d="M 1006 460 V 524" fill="none" stroke="#8FA3B8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="259" y="255" width="248" height="74" fill="#2B2926" stroke="#8FA3B8" stroke-width="1"/><text x="383.0" y="285" font-size="20" fill="#E8E4DC" text-anchor="middle" font-weight="bold">Astro PC builder</text><text x="383.0" y="309" font-size="14" fill="#A39E96" text-anchor="middle">Page and browser-side controls</text>
+<rect x="92" y="441" width="256" height="74" fill="#2B2926" stroke="#8FA3B8" stroke-width="1"/><text x="220.0" y="471" font-size="20" fill="#E8E4DC" text-anchor="middle" font-weight="bold">Compatibility rules</text><text x="220.0" y="495" font-size="14" fill="#A39E96" text-anchor="middle">Check parts and return warnings</text>
+<rect x="421" y="441" width="256" height="74" fill="#2B2926" stroke="#8FA3B8" stroke-width="1"/><text x="549.0" y="471" font-size="20" fill="#E8E4DC" text-anchor="middle" font-weight="bold">IndexedDB</text><text x="549.0" y="495" font-size="14" fill="#A39E96" text-anchor="middle">Stores builds in this browser</text>
+<rect x="851" y="252" width="310" height="72" fill="#2B2926" stroke="#8FA3B8" stroke-width="1"/><text x="1006.0" y="282" font-size="20" fill="#E8E4DC" text-anchor="middle" font-weight="bold">Supabase Auth</text><text x="1006.0" y="306" font-size="14" fill="#A39E96" text-anchor="middle">Authenticates the shopper</text>
+<rect x="851" y="388" width="310" height="72" fill="#2B2926" stroke="#8FA3B8" stroke-width="1"/><text x="1006.0" y="418" font-size="20" fill="#E8E4DC" text-anchor="middle" font-weight="bold">Go build API</text><text x="1006.0" y="442" font-size="14" fill="#A39E96" text-anchor="middle">Reads and writes account builds</text>
+<rect x="851" y="524" width="310" height="72" fill="#2B2926" stroke="#8FA3B8" stroke-width="1"/><text x="1006.0" y="554" font-size="20" fill="#E8E4DC" text-anchor="middle" font-weight="bold">MongoDB</text><text x="1006.0" y="578" font-size="14" fill="#A39E96" text-anchor="middle">Stores synced builds</text>
+<text x="650" y="270" font-size="14" fill="#8FA3B8" text-anchor="middle">Sign in</text>
+<text x="650" y="296" font-size="14" fill="#8FA3B8" text-anchor="middle">Sync builds</text>
+</g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
+    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">21 / 57</text>
+  </g>
+</svg>

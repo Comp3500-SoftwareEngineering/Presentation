@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" data-pptx-page-role="content">
+<rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1F1D1B"/>
+<g id="header" data-pptx-bounds="64 44 1152 120">
+<rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
+<text x="76" y="64" font-size="16" fill="#A39E96" text-anchor="start" font-weight="bold">06 Evolution · Roadmap</text>
+<text x="64" y="124" font-size="38" fill="#E8E4DC" text-anchor="start" font-weight="bold">next steps for 4RC</text>
+<text x="64" y="156" font-size="17" fill="#D9A3A3" text-anchor="start" font-weight="bold">extend the staff demo into a persistent workflow</text>
+</g>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M 0 0 L 9 4.5 L 0 9 Z" fill="#8FA3B8"/></marker></defs>
+<g id="main-content" data-pptx-bounds="64 185 1152 455">
+<rect x="64" y="208" width="552" height="398" fill="#2B2926" stroke="#4A4642" stroke-width="1"/><text x="88" y="245" font-size="24" fill="#8FA3B8" text-anchor="start" font-weight="bold">Available now</text><path d="M 88 261 H 592" fill="none" stroke="#4A4642" stroke-width="1"/><text x="88" y="299" font-size="20" fill="#E8E4DC" text-anchor="start" font-weight="bold">Public storefront</text><text x="88" y="324" font-size="17" fill="#A39E96" text-anchor="start">Catalogue, detailed specs, search and filters.</text><text x="88" y="367" font-size="20" fill="#E8E4DC" text-anchor="start" font-weight="bold">Custom Build</text><text x="88" y="392" font-size="17" fill="#A39E96" text-anchor="start">Compatibility, totals, local saves and optional sync.</text><text x="88" y="435" font-size="20" fill="#E8E4DC" text-anchor="start" font-weight="bold">Staff workflow demo</text><text x="88" y="460" font-size="17" fill="#A39E96" text-anchor="start">Temporary orders, inventory and stock movements.</text><rect x="664" y="208" width="552" height="398" fill="#2B2926" stroke="#4A4642" stroke-width="1"/><text x="688" y="245" font-size="24" fill="#8FA3B8" text-anchor="start" font-weight="bold">Proposed next</text><path d="M 688 261 H 1192" fill="none" stroke="#4A4642" stroke-width="1"/><text x="688" y="299" font-size="20" fill="#E8E4DC" text-anchor="start" font-weight="bold">Persistent staff operations</text><text x="688" y="324" font-size="17" fill="#A39E96" text-anchor="start">Store authorised order and inventory changes.</text><text x="688" y="367" font-size="20" fill="#E8E4DC" text-anchor="start" font-weight="bold">Customer checkout</text><text x="688" y="392" font-size="17" fill="#A39E96" text-anchor="start">Connect cart, orders, payment and delivery.</text><text x="688" y="435" font-size="20" fill="#E8E4DC" text-anchor="start" font-weight="bold">Quality gate</text><text x="688" y="460" font-size="17" fill="#A39E96" text-anchor="start">Run predictable checks on pull requests.</text>
+</g>
+<g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
+<text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">55 / 57</text>
+</g>
+</svg>
