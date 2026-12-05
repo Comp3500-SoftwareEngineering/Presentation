@@ -47,13 +47,4 @@
   - The page states the page was not found and links back to the homepage
 - **Images**: `custom_404.png` — 404 screen with homepage link
 
-#### Slide 05 - Admin Order Management
 
-- **Audience move**: orders visible to anyone → sees admin-only order handling with permission checks
-- **Relationships**: admin role → view orders → accept / delete → backend validation blocks regular users
-- **Title**: Admin-only order management
-- **Core message**: Admins can view, accept and delete orders; the backend checks admin permission, so regular users cannot act.
-- **Content**:
-  - Admins view submitted customer orders, accept incoming orders and delete existing ones
-  - Backend validates admin permission before each action; regular users cannot access them
-- **Images**: `admin_orders.png` — admin order list with accept / delete actions
