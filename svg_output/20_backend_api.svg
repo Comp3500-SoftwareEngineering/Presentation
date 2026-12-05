@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1F1D1B"/>
+  <g id="paper-grain" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" fill="#8A847B" fill-opacity="0.35"><circle cx="1166" cy="31" r="1"/><circle cx="1091" cy="328" r="1.2"/><circle cx="881" cy="256" r="0.8"/><circle cx="787" cy="653" r="0.8"/><circle cx="710" cy="678" r="1"/><circle cx="1195" cy="232" r="0.8"/><circle cx="1192" cy="235" r="0.8"/><circle cx="1211" cy="590" r="0.8"/><circle cx="807" cy="51" r="0.8"/><circle cx="809" cy="272" r="0.8"/><circle cx="212" cy="649" r="0.8"/><circle cx="1164" cy="243" r="1"/><circle cx="398" cy="414" r="0.8"/><circle cx="149" cy="239" r="1.2"/><circle cx="389" cy="214" r="0.8"/><circle cx="296" cy="582" r="1"/><circle cx="759" cy="25" r="1.2"/><circle cx="91" cy="617" r="1"/><circle cx="21" cy="601" r="1.2"/><circle cx="21" cy="558" r="1.2"/><circle cx="221" cy="644" r="1"/><circle cx="808" cy="388" r="1"/><circle cx="781" cy="218" r="1.2"/><circle cx="971" cy="583" r="1"/><circle cx="110" cy="236" r="0.8"/><circle cx="723" cy="498" r="0.8"/><circle cx="39" cy="215" r="1"/><circle cx="309" cy="616" r="1"/><path d="M 0 182 C 214 172 394 190 604 178 C 854 166 1032 186 1280 172" fill="none" stroke="#8A847B" stroke-opacity="0.18" stroke-width="1"/><path d="M 0 534 C 238 520 438 544 686 526 C 898 510 1068 530 1280 516" fill="none" stroke="#8A847B" stroke-opacity="0.14" stroke-width="1"/></g>
+  <g id="header" data-pptx-bounds="64 44 1152 120">
+    <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
+    <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">03  Implementation · Backend API</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">a Go API in front of MongoDB</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">bearer tokens, local JWT check, one owner per concern</text>
+  </g>
+  <g id="endpoint-list" data-pptx-bounds="64 168 540 476">
+    <path d="M 64 176 Q 336.8 176.0 600 176" fill="none" stroke-linecap="round" stroke="#E8E4DC" stroke-width="1"/>
+    <text x="64" y="222" font-size="22" font-weight="bold" fill="#E8E4DC">Go service</text>
+    <text x="236" y="222" font-size="15" fill="#A39E96">HTTP, validation, store and auth split by role</text>
+    <path d="M 64 256 Q 339.2 257.9 600 256" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
+    <text x="64" y="302" font-size="22" font-weight="bold" fill="#E8E4DC">MongoDB</text>
+    <text x="236" y="302" font-size="15" fill="#A39E96">catalogue, saved builds, staff data, orders</text>
+    <path d="M 64 336 Q 332.8 337.3 600 336" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
+    <text x="64" y="378" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" fill="#8FA3B8">GET /v1/products</text>
+    <text x="64" y="400" font-size="14" fill="#A39E96">public catalogue, no auth</text>
+    <path d="M 64 430 Q 325.6 428.6 600 430" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
+    <text x="64" y="472" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" fill="#8FA3B8">GET /v1/orders · /v1/orders/{id}</text>
+    <text x="64" y="494" font-size="14" fill="#A39E96">the caller's own orders, filtered by owner</text>
+    <path d="M 64 524 Q 329.6 525.6 600 524" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
+    <text x="64" y="566" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" fill="#8FA3B8">GET /v1/admin/orders</text>
+    <text x="64" y="588" font-size="14" fill="#A39E96">administrators, newest 200 customer orders</text>
+    <path d="M 64 618 Q 334.4 617.0 600 618" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
+    <text x="64" y="650" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="15" fill="#8FA3B8">PUT · DELETE /v1/admin/products/{slug}</text>
+  </g>
+  <g id="principles" data-pptx-bounds="636 168 584 456">
+    <rect x="640" y="176" width="576" height="440" fill="#2B2926"/>
+    <text x="664" y="208" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="13" fill="#A39E96">how the API is built</text>
+    <rect x="640" y="240" width="576" height="28" fill="#8FA3B8" fill-opacity="0.12"/>
+    <rect x="640" y="240" width="4" height="28" fill="#8FA3B8"/>
+    <text x="664" y="259" font-size="16" fill="#E8E4DC">Bearer token, no cookies; CORS allows only fixed origins</text>
+    <text x="664" y="316" font-size="16" fill="#E8E4DC">Token verified locally against the project JWKS<tspan x="664" dy="24">accepts ES256 or RS256, never none or HS</tspan></text>
+    <text x="664" y="392" font-size="16" fill="#E8E4DC">If-Match optimistic lock on saved builds<tspan x="664" dy="24">a stale writer gets 412 and keeps its draft</tspan></text>
+    <text x="664" y="468" font-size="16" fill="#E8E4DC">The verified token's sub identifies the caller<tspan x="664" dy="24">customer order lookups filter by order id and owner</tspan></text>
+    <path d="M 664 532 Q 920.0 531.2 1192 532" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
+    <text x="664" y="568" font-size="14" fill="#A39E96">Supabase Auth owns identity; each layer owns one concern.</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
+    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">20 / 54</text>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1F1D1B"/>
+  <g id="paper-grain" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" fill="#8A847B" fill-opacity="0.35"><circle cx="1166" cy="31" r="1"/><circle cx="1091" cy="328" r="1.2"/><circle cx="881" cy="256" r="0.8"/><circle cx="787" cy="653" r="0.8"/><circle cx="710" cy="678" r="1"/><circle cx="1195" cy="232" r="0.8"/><circle cx="1192" cy="235" r="0.8"/><circle cx="1211" cy="590" r="0.8"/><circle cx="807" cy="51" r="0.8"/><circle cx="809" cy="272" r="0.8"/><circle cx="212" cy="649" r="0.8"/><circle cx="1164" cy="243" r="1"/><circle cx="398" cy="414" r="0.8"/><circle cx="149" cy="239" r="1.2"/><circle cx="389" cy="214" r="0.8"/><circle cx="296" cy="582" r="1"/><circle cx="759" cy="25" r="1.2"/><circle cx="91" cy="617" r="1"/><circle cx="21" cy="601" r="1.2"/><circle cx="21" cy="558" r="1.2"/><circle cx="221" cy="644" r="1"/><circle cx="808" cy="388" r="1"/><circle cx="781" cy="218" r="1.2"/><circle cx="971" cy="583" r="1"/><circle cx="110" cy="236" r="0.8"/><circle cx="723" cy="498" r="0.8"/><circle cx="39" cy="215" r="1"/><circle cx="309" cy="616" r="1"/><path d="M 0 182 C 214 172 394 190 604 178 C 854 166 1032 186 1280 172" fill="none" stroke="#8A847B" stroke-opacity="0.18" stroke-width="1"/><path d="M 0 534 C 238 520 438 544 686 526 C 898 510 1068 530 1280 516" fill="none" stroke="#8A847B" stroke-opacity="0.14" stroke-width="1"/></g>
+  <g id="header" data-pptx-bounds="64 44 1152 120">
+    <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
+    <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">COMP 3500SEF · Software Engineering</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">GroupMates</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">seven members working in Group 56</text>
+  </g>
+  <g id="members-left" data-pptx-bounds="64 196 540 430">
+    <path d="M 64 214 Q 336.8 214.6 600 214" fill="none" stroke-linecap="round" stroke="#E8E4DC" stroke-width="1"/>
+    <text x="64" y="262" font-size="20" font-weight="bold" fill="#E8E4DC">Chan Ming Ho</text>
+    <text x="64" y="286" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#B9B2A6">14491434</text>
+    <path d="M 64 326 Q 332.8 325.2 600 326" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
+    <text x="64" y="374" font-size="20" font-weight="bold" fill="#E8E4DC">Ho Shek Yan</text>
+    <text x="64" y="398" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#B9B2A6">14489696</text>
+    <path d="M 64 438 Q 339.2 438.8 600 438" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
+    <text x="64" y="486" font-size="20" font-weight="bold" fill="#E8E4DC">Zhou Jing Zhe</text>
+    <text x="64" y="510" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#B9B2A6">13828941</text>
+    <path d="M 64 550 Q 329.6 551.2 600 550" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
+    <text x="64" y="598" font-size="20" font-weight="bold" fill="#E8E4DC">Tse Kam Ho</text>
+    <text x="64" y="622" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#B9B2A6">13233693</text>
+  </g>
+  <g id="members-right" data-pptx-bounds="660 196 556 430">
+    <path d="M 660 214 Q 932.8 213.4 1216 214" fill="none" stroke-linecap="round" stroke="#E8E4DC" stroke-width="1"/>
+    <text x="660" y="262" font-size="20" font-weight="bold" fill="#E8E4DC">Chau Nok Hin</text>
+    <text x="660" y="286" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#B9B2A6">12118263</text>
+    <path d="M 660 326 Q 929.6 326.8 1216 326" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
+    <text x="660" y="374" font-size="20" font-weight="bold" fill="#E8E4DC">Li Chun Hin</text>
+    <text x="660" y="398" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#B9B2A6">13322327</text>
+    <path d="M 660 438 Q 936.0 437.2 1216 438" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1"/>
+    <text x="660" y="486" font-size="20" font-weight="bold" fill="#E8E4DC">LAM KIN</text>
+    <text x="660" y="510" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#B9B2A6">14495654</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
+    <text x="64" y="684" font-size="13" fill="#8FA3B8">Group 56 · Team</text>
+    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">02 / 54</text>
+  </g>
+</svg>

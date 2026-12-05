@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1F1D1B"/>
+  <g id="paper-grain" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" fill="#8A847B" fill-opacity="0.35"><circle cx="1166" cy="31" r="1"/><circle cx="1091" cy="328" r="1.2"/><circle cx="881" cy="256" r="0.8"/><circle cx="787" cy="653" r="0.8"/><circle cx="710" cy="678" r="1"/><circle cx="1195" cy="232" r="0.8"/><circle cx="1192" cy="235" r="0.8"/><circle cx="1211" cy="590" r="0.8"/><circle cx="807" cy="51" r="0.8"/><circle cx="809" cy="272" r="0.8"/><circle cx="212" cy="649" r="0.8"/><circle cx="1164" cy="243" r="1"/><circle cx="398" cy="414" r="0.8"/><circle cx="149" cy="239" r="1.2"/><circle cx="389" cy="214" r="0.8"/><circle cx="296" cy="582" r="1"/><circle cx="759" cy="25" r="1.2"/><circle cx="91" cy="617" r="1"/><circle cx="21" cy="601" r="1.2"/><circle cx="21" cy="558" r="1.2"/><circle cx="221" cy="644" r="1"/><circle cx="808" cy="388" r="1"/><circle cx="781" cy="218" r="1.2"/><circle cx="971" cy="583" r="1"/><circle cx="110" cy="236" r="0.8"/><circle cx="723" cy="498" r="0.8"/><circle cx="39" cy="215" r="1"/><circle cx="309" cy="616" r="1"/><path d="M 0 182 C 214 172 394 190 604 178 C 854 166 1032 186 1280 172" fill="none" stroke="#8A847B" stroke-opacity="0.18" stroke-width="1"/><path d="M 0 534 C 238 520 438 544 686 526 C 898 510 1068 530 1280 516" fill="none" stroke="#8A847B" stroke-opacity="0.14" stroke-width="1"/></g>
+  <g id="header" data-pptx-bounds="64 44 1152 120">
+    <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
+    <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">04  Testing · Bombadil</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">two things we write</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">one extractor and eight rules in 77 lines</text>
+  </g>
+  <g id="code" data-pptx-bounds="64 196 800 450">
+    <rect x="64" y="196" width="800" height="450" fill="#2B2926"/>
+    <text x="88" y="226" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="13" fill="#A39E96">tests/ui.bombadil.ts · simplified</text>
+    <rect x="64" y="538" width="800" height="24" fill="#8FA3B8" fill-opacity="0.12"/>
+    <rect x="64" y="538" width="4" height="24" fill="#8FA3B8"/>
+    <text x="88" y="256" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0"><tspan fill="#A39E96">// 1  Extractor: one snapshot of what the user can see</tspan></tspan></text>
+    <text x="88" y="279" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">const page = <tspan fill="#8FA3B8">extract</tspan>(({ document, window }) =&gt; {</tspan></text>
+    <text x="88" y="302" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0"><tspan fill="#A39E96">  …</tspan></tspan></text>
+    <text x="88" y="325" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">  return { title, h1, overflow, navCurrent, catalogue,</tspan></text>
+    <text x="88" y="348" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">           build, missingAlt, smallTargets };</tspan></text>
+    <text x="88" y="371" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">});</tspan></text>
+    <text x="88" y="417" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0"><tspan fill="#A39E96">// 2  Properties: rules that must hold after every step</tspan></tspan></text>
+    <text x="88" y="440" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">export const noHorizontalOverflow = <tspan fill="#8FA3B8">always</tspan>(() =&gt; !page.current.overflow);</tspan></text>
+    <text x="88" y="463" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">export const oneHeadingPerPage = <tspan fill="#8FA3B8">always</tspan>(() =&gt; page.current.h1.length === 1);</tspan></text>
+    <text x="88" y="486" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">export const titleMatchesPage = <tspan fill="#8FA3B8">always</tspan>(<tspan fill="#8FA3B8">eventually</tspan>(titleIsCurrent)…);</tspan></text>
+    <text x="88" y="509" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">export const navMarksCurrentPage = <tspan fill="#8FA3B8">always</tspan>(<tspan fill="#8FA3B8">eventually</tspan>(navIsCurrent)…);</tspan></text>
+    <text x="88" y="532" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">export const resultCountMatchesVisibleProducts = <tspan fill="#8FA3B8">always</tspan>(() =&gt; …);</tspan></text>
+    <text x="88" y="555" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">export const buildTotalIsSumOfLines = <tspan fill="#8FA3B8">always</tspan>(() =&gt; …);</tspan></text>
+    <text x="88" y="578" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">export const imagesHaveAlt = <tspan fill="#8FA3B8">always</tspan>(() =&gt; page.current.missingAlt === 0);</tspan></text>
+    <text x="88" y="601" font-family="Comic Shanns Mono, Consolas, Courier New, monospace" font-size="14" fill="#E8E4DC"><tspan x="88" dy="0">export const controlsAreLargeEnough = <tspan fill="#8FA3B8">always</tspan>(() =&gt; page.current.smallTargets.length === 0);</tspan></text>
+  </g>
+  <g id="notes" data-pptx-bounds="890 196 326 470">
+    <text x="890" y="246" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">1  Extractor</text>
+    <text x="890" y="276" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Reads what the user<tspan x="890" dy="26">can see.</tspan></text>
+    <text x="890" y="336" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">2  Properties</text>
+    <text x="890" y="366" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Eight rules written with<tspan x="890" dy="26">always(...). Each must hold</tspan><tspan x="890" dy="26">after every step.</tspan></text>
+    <text x="890" y="456" font-size="20" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#8FA3B8">Defaults</text>
+    <text x="890" y="486" font-size="17" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#E8E4DC">Four more ship with Bombadil:<tspan x="890" dy="26">no uncaught exceptions,</tspan><tspan x="890" dy="26">no rejected promises,</tspan><tspan x="890" dy="26">no console errors,</tspan><tspan x="890" dy="26">no HTTP 4xx or 5xx.</tspan></text>
+    <text x="890" y="636" font-size="14" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" fill="#A39E96">It finds breaks of the rules we wrote.<tspan x="890" dy="21">It does not judge design or looks.</tspan></text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
+    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">30 / 54</text>
+  </g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Shantell Sans, Segoe UI, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1F1D1B"/>
+  <g id="paper-grain" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" fill="#8A847B" fill-opacity="0.35"><circle cx="1166" cy="31" r="1"/><circle cx="1091" cy="328" r="1.2"/><circle cx="881" cy="256" r="0.8"/><circle cx="787" cy="653" r="0.8"/><circle cx="710" cy="678" r="1"/><circle cx="1195" cy="232" r="0.8"/><circle cx="1192" cy="235" r="0.8"/><circle cx="1211" cy="590" r="0.8"/><circle cx="807" cy="51" r="0.8"/><circle cx="809" cy="272" r="0.8"/><circle cx="212" cy="649" r="0.8"/><circle cx="1164" cy="243" r="1"/><circle cx="398" cy="414" r="0.8"/><circle cx="149" cy="239" r="1.2"/><circle cx="389" cy="214" r="0.8"/><circle cx="296" cy="582" r="1"/><circle cx="759" cy="25" r="1.2"/><circle cx="91" cy="617" r="1"/><circle cx="21" cy="601" r="1.2"/><circle cx="21" cy="558" r="1.2"/><circle cx="221" cy="644" r="1"/><circle cx="808" cy="388" r="1"/><circle cx="781" cy="218" r="1.2"/><circle cx="971" cy="583" r="1"/><circle cx="110" cy="236" r="0.8"/><circle cx="723" cy="498" r="0.8"/><circle cx="39" cy="215" r="1"/><circle cx="309" cy="616" r="1"/><path d="M 0 182 C 214 172 394 190 604 178 C 854 166 1032 186 1280 172" fill="none" stroke="#8A847B" stroke-opacity="0.18" stroke-width="1"/><path d="M 0 534 C 238 520 438 544 686 526 C 898 510 1068 530 1280 516" fill="none" stroke="#8A847B" stroke-opacity="0.14" stroke-width="1"/></g>
+  <g id="header" data-pptx-bounds="64 44 1152 120">
+    <rect x="64" y="52" width="4" height="16" fill="#8FA3B8"/>
+    <text x="76" y="64" fill="#A39E96" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="16">03  Implementation · Accounts</text>
+    <text x="64" y="124" font-size="38" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#E8E4DC">sign in, then a second factor</text>
+    <text x="64" y="156" font-size="17" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" fill="#D9A3A3">Google or email link; email accounts add a TOTP code</text>
+  </g>
+  <g id="card-signin" data-pptx-bounds="64 172 368 340">
+    <path d="M 65.0 175.8 L 431.1 176.5 L 429.3 507.4 L 65.0 507.1 Z" stroke-linejoin="round" fill="none" stroke="#E8E4DC" stroke-width="1.5"/>
+    <text x="84" y="210" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">01  Sign-in methods</text>
+    <text x="84" y="256" font-size="20" font-weight="bold" fill="#E8E4DC">Google</text>
+    <text x="84" y="282" font-size="14" fill="#A39E96">OAuth sign-in, no password to store</text>
+    <text x="84" y="336" font-size="20" font-weight="bold" fill="#E8E4DC">Email link</text>
+    <text x="84" y="362" font-size="14" fill="#A39E96">magic link sent to the email address</text>
+    <text x="84" y="430" font-size="14" fill="#A39E96">The API trusts the Supabase access token<tspan x="84" dy="22">received in the Authorization header.</tspan></text>
+  </g>
+  <g id="card-mfa" data-pptx-bounds="456 172 368 340">
+    <path d="M 457.1 176.3 L 823.1 175.3 L 820.9 509.0 L 456.1 507.5 Z" stroke-linejoin="round" fill="none" stroke="#E8E4DC" stroke-width="1.5"/>
+    <rect x="456" y="176" width="368" height="4" fill="#8FA3B8"/>
+    <text x="476" y="210" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">02  Second factor</text>
+    <text x="476" y="256" font-size="20" font-weight="bold" fill="#E8E4DC">6-digit TOTP code</text>
+    <text x="476" y="282" font-size="14" fill="#A39E96">email accounts finish the authenticator step</text>
+    <text x="476" y="336" font-size="15" fill="#E8E4DC">Token needs aal2 or aal3<tspan x="476" dy="22">a pure Google oauth sign-in may stay aal1</tspan></text>
+    <text x="476" y="430" font-size="14" fill="#A39E96">the token is checked locally against the<tspan x="476" dy="22">project JWKS; an invalid token gets 401.</tspan></text>
+  </g>
+  <g id="card-roles" data-pptx-bounds="848 172 368 340">
+    <path d="M 849.3 175.1 L 1216.5 176.3 L 1216.4 507.7 L 848.8 507.4 Z" stroke-linejoin="round" fill="none" stroke="#E8E4DC" stroke-width="1.5"/>
+    <text x="868" y="210" fill="#8FA3B8" font-family="Shantell Sans, Segoe UI Semibold, Arial, sans-serif" font-weight="bold" font-size="14">03  Roles</text>
+    <text x="868" y="256" font-size="15" fill="#E8E4DC">Taken from app_metadata.role<tspan x="868" dy="22">a value users cannot edit themselves</tspan></text>
+    <text x="868" y="336" font-size="20" font-weight="bold" fill="#E8E4DC">staff</text>
+    <text x="868" y="362" font-size="14" fill="#A39E96">can open the staff portal</text>
+    <text x="868" y="406" font-size="20" font-weight="bold" fill="#E8E4DC">admin</text>
+    <text x="868" y="432" font-size="14" fill="#A39E96">staff access plus product writes;<tspan x="868" dy="22">default decision is deny.</tspan></text>
+  </g>
+  <g id="note-strip" data-pptx-bounds="64 532 1152 88">
+    <rect x="64" y="536" width="1152" height="88" fill="#2B2926"/>
+    <text x="84" y="572" font-size="16" fill="#E8E4DC">Product admin endpoints still need the authenticator code — <tspan font-weight="bold">even for a Google sign-in</tspan> at aal1.</text>
+    <text x="84" y="606" font-size="14" fill="#A39E96">user_metadata is never read; only the exact string admin grants the administrator role.</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="64 664 1152 30">
+    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">21 / 54</text>
+  </g>
+</svg>
