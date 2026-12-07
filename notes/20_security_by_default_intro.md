@@ -1,1 +1,1 @@
-[Leon] Our part is the thinking underneath 4RC: security by default. A request gets nothing until the server has a reason to allow it.
+[Leon] Behind that sign-in is the thinking underneath 4RC: security by default. A request gets nothing until the server has a reason to allow it.

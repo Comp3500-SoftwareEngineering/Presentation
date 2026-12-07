@@ -72,7 +72,7 @@
 
 # 13_pc_builder_components
 
-[Leon] This is the PC builder. As we fill the component slots, the total updates to reflect our selection. One thing customers often need to check is whether their CPU fits the motherboard. We use structured product specifications to check compatibility and warn users about problematic combinations. Watch what happens when we choose a processor and a motherboard with different sockets. We get a warning. We’ll replace the motherboard with a compatible one and check the feedback again.
+[Leon] Next is the PC builder. As we fill the component slots, the total updates to reflect our selection. One thing customers often need to check is whether their CPU fits the motherboard. We use structured product specifications to check compatibility and warn users about problematic combinations. Watch what happens when we choose a processor and a motherboard with different sockets. We get a warning. We’ll replace the motherboard with a compatible one and check the feedback again.
 
 ---
 
@@ -102,7 +102,7 @@
 
 # 18_sharing_builds
 
-[Leon] If we want a friend's opinion on this build, we can send a share link. We don't have to give them our login details or order history. We’ll open the link in another tab. It reconstructs the selected parts and quantities, which makes it useful for comparing builds or discussing upgrades. Our earlier share-link test covered all 390,625 quantity-one configurations of the 32-product catalogue. That is exhaustive for those combinations, not for every possible quantity or browser action.
+[Leon] If we want a friend's opinion on this build, we can send a share link. We don't have to give them our login details or order history. We’ll open the link in another tab. It reconstructs the selected parts and quantities, which makes it useful for comparing builds or discussing upgrades. Our earlier share-link test covered all 390,625 quantity-one configurations of the 32-product catalogue. That is exhaustive for those combinations, not for every possible quantity or browser action. Next, signing in.
 
 ---
 
@@ -114,7 +114,7 @@
 
 # 20_security_by_default_intro
 
-[Leon] Our part is the thinking underneath 4RC: security by default. A request gets nothing until the server has a reason to allow it.
+[Leon] Behind that sign-in is the thinking underneath 4RC: security by default. A request gets nothing until the server has a reason to allow it.
 
 ---
 
@@ -168,7 +168,7 @@
 
 # 29_stock_reservation
 
-[Leon] If a product has a stock record, placing an order reserves the required quantity. The server refuses the request if there isn't enough stock. We still allow orders for products without a stock record. Our sample inventory covers four of the 32 catalogue products, so it isn't a full warehouse system. This customer can only see their own orders. The next speaker will open the same order from an administrator account.
+[Leon] If a product has a stock record, placing an order reserves the required quantity. The server refuses the request if there isn't enough stock. We still allow orders for products without a stock record. Our sample inventory covers four of the 32 catalogue products, so it isn't a full warehouse system. This customer can only see their own orders. Next, we will find orders again in My Orders.
 
 ---
 
@@ -186,7 +186,7 @@
 
 # 32_admin_actions
 
-[Leon] we move on to the admin order functions. Authorised admin users can view submitted customer orders. Admin has the ability to accept or cancel pending orders, and to delete cancelled orders when required. The backend validates the admin’s permission before performing these actions, so regular users cannot access these operations. This supports order management workflows, letting administrators handle and clean up order records properly.
+[Leon] We move on to the admin order functions. Authorised admin users can view submitted customer orders. Admin has the ability to accept or cancel pending orders, and to delete cancelled orders when required. The backend validates the admin’s permission before performing these actions, so regular users cannot access these operations. This supports order management workflows, letting administrators handle and clean up order records properly.
 
 ---
 
