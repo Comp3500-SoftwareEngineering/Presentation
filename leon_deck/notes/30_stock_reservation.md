@@ -1,0 +1,1 @@
+16:20 to 16:50. Show: Explain both paths on this slide (do NOT modify live stock). 1. Incoming order reserves parts that have stock records. 2. Insufficient quantity is rejected. 3. No stock record: order proceeds normally. 4. Demo stock covers part of the catalogue.

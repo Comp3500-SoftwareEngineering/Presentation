@@ -1,0 +1,1 @@
+11:30 to 12:10. Show: Point to TypeScript rule and warning condition; leave time to read code. 1. CPU and motherboard each have a socket field. 2. Rule compares the two sockets. 3. PR 7 (Jack): slug index, empty search skips text match. 4. Benchmarks measure only these functions.

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Shantell Sans, Segoe UI, sans-serif" data-pptx-page-role="content" lang="en">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1F1D1B" />
+  <g id="paper-grain" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" fill="#8A847B" fill-opacity="0.35"><circle cx="1166" cy="31" r="1" /><circle cx="1091" cy="328" r="1.2" /><circle cx="881" cy="256" r="0.8" /><circle cx="787" cy="653" r="0.8" /><circle cx="710" cy="678" r="1" /><circle cx="1195" cy="232" r="0.8" /><circle cx="1211" cy="590" r="0.8" /><circle cx="807" cy="51" r="0.8" /><circle cx="212" cy="649" r="0.8" /><circle cx="398" cy="414" r="0.8" /><circle cx="149" cy="239" r="1.2" /><circle cx="296" cy="582" r="1" /><circle cx="91" cy="617" r="1" /><circle cx="39" cy="215" r="1" /><circle cx="971" cy="583" r="1" /><path d="M 0 176 C 214 168 394 184 604 174 C 854 164 1032 180 1280 170" fill="none" stroke="#4A4642" stroke-opacity="0.35" stroke-width="1" /></g>
+  <g id="header" data-pptx-bounds="64 44 1152 128">
+    <rect x="64" y="52" width="4" height="16" fill="#8FA3B8" />
+    <text x="76" y="64" font-size="16" font-weight="bold" fill="#B9B2A6">05 Security · Deployment</text>
+    <text x="64" y="122" font-size="38" font-weight="bold" fill="#E8E4DC">deployment safeguards</text>
+    <text x="64" y="155" font-size="17" font-weight="bold" fill="#D9A3A3">least-privilege container rules committed in repository configuration</text>
+  </g>
+  <g id="compose-code" data-pptx-bounds="64 196 560 400">
+    <rect x="64" y="196" width="556" height="384" fill="#2B2926" />
+    <path d="M 63.3 195.2 L 621.0 196.8 L 620.7 580.7 L 63.0 579.3 Z" stroke-linejoin="round" fill="none" stroke="#4A4642" stroke-width="1.5" />
+    <text x="88" y="232" font-family="Comic Shanns Mono, Consolas, monospace" font-size="15" fill="#8FA3B8">deploy/docker-compose.yml</text>
+    <text x="88" y="254" font-family="Comic Shanns Mono, Consolas, monospace" font-size="13" fill="#B9B2A6"># verified repository configuration</text>
+    <path d="M 88 270 Q 342.0 271.2 596 270" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1" />
+    <text x="88" y="308" font-family="Comic Shanns Mono, Consolas, monospace" font-size="15" fill="#E8E4DC">services:</text>
+    <text x="108" y="340" font-family="Comic Shanns Mono, Consolas, monospace" font-size="15" fill="#E8E4DC">api:</text>
+    <text x="132" y="372" font-family="Comic Shanns Mono, Consolas, monospace" font-size="15" fill="#8FA3B8">user: "65532:65532"  # non-root</text>
+    <text x="132" y="404" font-family="Comic Shanns Mono, Consolas, monospace" font-size="15" fill="#E8E4DC">cap_drop: ["ALL"]</text>
+    <text x="132" y="436" font-family="Comic Shanns Mono, Consolas, monospace" font-size="15" fill="#E8E4DC">read_only: true</text>
+    <text x="132" y="468" font-family="Comic Shanns Mono, Consolas, monospace" font-size="15" fill="#B9B2A6">ports: ["127.0.0.1:8080:8080"]</text>
+    <rect x="64" y="494" width="556" height="34" fill="#D9A3A3" fill-opacity="0.12" />
+    <rect x="64" y="494" width="4" height="34" fill="#D9A3A3" />
+    <text x="88" y="516" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#D9A3A3"># No SUPABASE_SERVICE_ROLE_KEY mounted</text>
+  </g>
+  <g id="container-zones" data-pptx-bounds="652 196 568 400">
+    <path d="M 656.8 200.9 L 925.3 199.1 L 925.2 373.1 L 656.7 374.9 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#E8E4DC" stroke-width="1.5" />
+    <text x="676" y="234" font-size="14" font-weight="bold" fill="#8FA3B8">01  Process</text>
+    <text x="676" y="272" font-size="21" font-weight="bold" fill="#E8E4DC">Non-root user</text>
+    <text x="676" y="304" font-size="15" fill="#A39E96">Container never runs</text>
+    <text x="676" y="328" font-size="15" fill="#A39E96">with root UID 0.</text>
+
+    <path d="M 947.1 200.7 L 1215.1 199.3 L 1214.9 373.2 L 946.9 374.8 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#E8E4DC" stroke-width="1.5" />
+    <text x="966" y="234" font-size="14" font-weight="bold" fill="#8FA3B8">02  Kernel &amp; FS</text>
+    <text x="966" y="272" font-size="21" font-weight="bold" fill="#E8E4DC">Drop caps + RO</text>
+    <text x="966" y="304" font-size="15" fill="#A39E96">Capabilities dropped;</text>
+    <text x="966" y="328" font-size="15" fill="#A39E96">read-only where usable.</text>
+
+    <path d="M 655.5 401.4 L 926.6 402.6 L 926.5 580.6 L 655.4 579.4 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#B9B2A6" stroke-width="1.5" />
+    <text x="676" y="436" font-size="14" font-weight="bold" fill="#B9B2A6">03  Network</text>
+    <text x="676" y="474" font-size="21" font-weight="bold" fill="#E8E4DC">Localhost bind</text>
+    <text x="676" y="506" font-size="15" fill="#A39E96">Port bound to 127.0.0.1,</text>
+    <text x="676" y="530" font-size="15" fill="#A39E96">not exposed raw.</text>
+
+    <path d="M 945.3 401.2 L 1217.0 402.8 L 1216.7 580.7 L 945.0 579.3 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#D9A3A3" stroke-width="2" />
+    <text x="966" y="436" font-size="14" font-weight="bold" fill="#D9A3A3">04  Secrets</text>
+    <text x="966" y="474" font-size="21" font-weight="bold" fill="#E8E4DC">No service key</text>
+    <text x="966" y="506" font-size="15" fill="#A39E96">Go API holds zero</text>
+    <text x="966" y="530" font-size="15" fill="#A39E96">admin bypass keys.</text>
+  </g>
+  <g id="source-line" data-pptx-bounds="64 628 1060 32">
+    <text x="64" y="648" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#B9B2A6">Source · deploy/docker-compose.yml (repository config evidence)</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="1120 666 104 28">
+    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">28 / 34</text>
+  </g>
+</svg>

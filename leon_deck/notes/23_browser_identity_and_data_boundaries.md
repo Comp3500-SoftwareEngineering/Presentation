@@ -1,0 +1,1 @@
+13:10 to 13:45. Show: Trace arrows from public browsing down to protected account operations. 1. Public catalogue and local builds need no account. 2. Account features send token to API. 3. Server verifies token, checks rules, reads/writes MongoDB. 4. Public browsing and account storage do not affect each other.

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Shantell Sans, Segoe UI, sans-serif" data-pptx-page-role="section" lang="en">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1F1D1B" />
+  <g id="paper-grain" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" fill="#8A847B" fill-opacity="0.35"><circle cx="1166" cy="31" r="1" /><circle cx="1091" cy="328" r="1.2" /><circle cx="881" cy="256" r="0.8" /><circle cx="787" cy="653" r="0.8" /><circle cx="710" cy="678" r="1" /><circle cx="1195" cy="232" r="0.8" /><circle cx="1211" cy="590" r="0.8" /><circle cx="807" cy="51" r="0.8" /><circle cx="212" cy="649" r="0.8" /><circle cx="398" cy="414" r="0.8" /><circle cx="149" cy="239" r="1.2" /><circle cx="296" cy="582" r="1" /><circle cx="91" cy="617" r="1" /><circle cx="39" cy="215" r="1" /><circle cx="971" cy="583" r="1" /><path d="M 0 176 C 214 168 394 184 604 174 C 854 164 1032 180 1280 170" fill="none" stroke="#4A4642" stroke-opacity="0.35" stroke-width="1" /></g>
+  <g id="header" data-pptx-bounds="64 44 1152 128">
+    <rect x="64" y="52" width="4" height="16" fill="#8FA3B8" />
+    <text x="76" y="64" font-size="16" font-weight="bold" fill="#B9B2A6">05 Security · Section Opener</text>
+    <text x="64" y="122" font-size="38" font-weight="bold" fill="#E8E4DC">security default</text>
+    <text x="64" y="155" font-size="17" font-weight="bold" fill="#D9A3A3">every protected operation denies by default unless session and permission match</text>
+  </g>
+  <g id="default-deny-gate" data-pptx-bounds="64 206 1152 380">
+    <path d="M 64.8 296.9 L 323.3 295.1 L 323.2 405.1 L 64.7 406.9 Z" stroke-linejoin="round" fill="#2B2926" stroke="#E8E4DC" stroke-width="1.5" />
+    <text x="194" y="344" font-size="22" font-weight="bold" fill="#E8E4DC" text-anchor="middle">Protected Request</text>
+    <text x="194" y="374" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#A39E96" text-anchor="middle">any /api/* action</text>
+
+    <path d="M 324 351 Q 385.0 352.2 446 351" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="2" />
+<path d="M 436.5 345.8 L 446 351 L 436.5 356.2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8FA3B8" stroke-width="2" />
+<text x="385.0" y="341.0" font-size="14" fill="#8FA3B8" text-anchor="middle">inspect</text>
+
+    <path d="M 600.0 254.2 L 750.9 351.5 L 599.4 447.7 L 449.2 350.6 Z" stroke-linejoin="round" fill="#8FA3B8" fill-opacity="0.08" stroke="#8FA3B8" stroke-width="2" />
+    <text x="600" y="342" font-size="20" font-weight="bold" fill="#E8E4DC" text-anchor="middle">Valid Session</text>
+    <text x="600" y="370" font-size="17" fill="#8FA3B8" text-anchor="middle">+ Action Permission?</text>
+
+    <path d="M 750 351 Q 820.9 298.7 900 260" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="2" />
+<path d="M 889.2 260.5 L 900 260 L 894.6 269.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8FA3B8" stroke-width="2" />
+<text x="791.0" y="291.5" font-size="14" fill="#8FA3B8" text-anchor="middle">YES · verified</text>
+    <path d="M 903.3 205.2 L 1217.0 206.8 L 1216.7 324.7 L 903.0 323.3 Z" stroke-linejoin="round" fill="#8FA3B8" stroke="#8FA3B8" stroke-width="2" fill-opacity="0.08" />
+    <text x="1060" y="256" font-size="24" font-weight="bold" fill="#E8E4DC" text-anchor="middle">Allow Action</text>
+    <text x="1060" y="288" font-size="15" fill="#A39E96" text-anchor="middle">Proceed with scoped access</text>
+
+    <path d="M 750 351 Q 820.8 404.3 900 444" fill="none" stroke-linecap="round" stroke="#D9A3A3" stroke-width="2" />
+<path d="M 894.7 434.6 L 900 444 L 889.2 443.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#D9A3A3" stroke-width="2" />
+<text x="789.0" y="421.5" font-size="14" fill="#D9A3A3" text-anchor="middle">NO · default</text>
+    <path d="M 905.1 390.7 L 1215.1 389.3 L 1214.9 513.2 L 904.9 514.8 Z" stroke-linejoin="round" fill="#2B2926" stroke="#D9A3A3" stroke-width="2" />
+    <rect x="904" y="390" width="312" height="4" fill="#D9A3A3" />
+    <text x="1060" y="442" font-size="24" font-weight="bold" fill="#D9A3A3" text-anchor="middle">Default Deny</text>
+    <text x="1060" y="476" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#A39E96" text-anchor="middle">401 Unauthorized · 403 Forbidden</text>
+  </g>
+  <g id="source-line" data-pptx-bounds="64 628 1060 32">
+    <text x="64" y="648" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#B9B2A6">Source · backend/internal/auth/auth.go</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="1120 666 104 28">
+    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">24 / 34</text>
+  </g>
+</svg>

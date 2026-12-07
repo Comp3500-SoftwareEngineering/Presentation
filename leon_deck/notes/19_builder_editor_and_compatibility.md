@@ -1,0 +1,1 @@
+10:35 to 11:30. Show: Use another prepared Builder screen (reserve 25s, do NOT touch Jack's guest build). 1. Open Builder. 2. Pick CPU plus different socket board: warning appears. 3. Switch to matching board: warning clears. 4. Rules and editor are separate and unit-tested independently.

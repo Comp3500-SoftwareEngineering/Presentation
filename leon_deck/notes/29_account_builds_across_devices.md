@@ -1,0 +1,1 @@
+15:50 to 16:20. Show: Flow diagram or prepared evidence (do NOT repeat Jack's guest rename and reload). 1. Jack showed same-browser guest save. 2. Signed in: local copy plus MongoDB account save. 3. Switch browser: retrieved via API. 4. Others' records stay private.

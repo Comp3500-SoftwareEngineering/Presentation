@@ -1,0 +1,1 @@
+18:10 to 18:35. Show: Verified check evidence on slide (do NOT open live PR). 1. Feature branch, local checks, GitHub Actions. 2. 236 Bun tests pass. 3. Go checks and Docker build pass; browser tests run separately. 4. Handoff: Ryan Chau, can you show where that order ends up?

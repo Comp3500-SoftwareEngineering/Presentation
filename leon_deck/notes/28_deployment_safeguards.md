@@ -1,0 +1,1 @@
+15:30 to 15:50. Show: Present deployment config slide as repository evidence. 1. Container runs non-root. 2. Drop capabilities, read-only where usable. 3. Port bound to localhost. 4. API has no service key. 5. Frame explicitly as repo configuration.

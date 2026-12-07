@@ -1,0 +1,1 @@
+15:10 to 15:30. Show: Point to bearer token and allowed origins, then continue. 1. Publishable key only. 2. API calls carry bearer token, no automatic cookies. 3. Allowed origins listed explicitly. 4. Headers block framing and MIME sniffing.

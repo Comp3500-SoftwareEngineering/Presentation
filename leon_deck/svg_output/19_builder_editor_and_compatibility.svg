@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Shantell Sans, Segoe UI, sans-serif" data-pptx-page-role="content" lang="en">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1F1D1B" />
+  <g id="paper-grain" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" fill="#8A847B" fill-opacity="0.35"><circle cx="1166" cy="31" r="1" /><circle cx="1091" cy="328" r="1.2" /><circle cx="881" cy="256" r="0.8" /><circle cx="787" cy="653" r="0.8" /><circle cx="710" cy="678" r="1" /><circle cx="1195" cy="232" r="0.8" /><circle cx="1211" cy="590" r="0.8" /><circle cx="807" cy="51" r="0.8" /><circle cx="212" cy="649" r="0.8" /><circle cx="398" cy="414" r="0.8" /><circle cx="149" cy="239" r="1.2" /><circle cx="296" cy="582" r="1" /><circle cx="91" cy="617" r="1" /><circle cx="39" cy="215" r="1" /><circle cx="971" cy="583" r="1" /><path d="M 0 176 C 214 168 394 184 604 174 C 854 164 1032 180 1280 170" fill="none" stroke="#4A4642" stroke-opacity="0.35" stroke-width="1" /></g>
+  <g id="header" data-pptx-bounds="64 44 1152 128">
+    <rect x="64" y="52" width="4" height="16" fill="#8FA3B8" />
+    <text x="76" y="64" font-size="16" font-weight="bold" fill="#B9B2A6">03 Core System · PC Builder</text>
+    <text x="64" y="122" font-size="38" font-weight="bold" fill="#E8E4DC">builder editor and compatibility</text>
+    <text x="64" y="155" font-size="17" font-weight="bold" fill="#D9A3A3">mismatch triggers warning, matching socket clears it</text>
+  </g>
+  <g id="lane-mismatch" data-pptx-bounds="64 192 1152 150">
+    <text x="64" y="212" font-size="14" font-weight="bold" fill="#D9A3A3">01  Mismatch path · warning appears</text>
+    <path d="M 64 226 L 324 226 L 350 257 L 324 288 L 64 288 L 90 257 Z" fill="#2B2926" stroke="#4A4642" stroke-width="1.5" stroke-linejoin="round" />
+    <text x="104" y="263" font-size="18" font-weight="bold" fill="#E8E4DC">1  Open Builder</text>
+    <text x="104" y="314" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#A39E96">prepared Builder tab</text>
+    <path d="M 334 226 L 594 226 L 620 257 L 594 288 L 334 288 L 360 257 Z" fill="#2B2926" stroke="#4A4642" stroke-width="1.5" stroke-linejoin="round" />
+    <text x="374" y="263" font-size="18" font-weight="bold" fill="#E8E4DC">2  Select CPU</text>
+    <text x="374" y="314" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#A39E96">cpu.socket = AM5</text>
+    <path d="M 604 226 L 864 226 L 890 257 L 864 288 L 604 288 L 630 257 Z" fill="#2B2926" stroke="#D9A3A3" stroke-width="2" stroke-linejoin="round" />
+    <text x="644" y="263" font-size="18" font-weight="bold" fill="#E8E4DC">3  Wrong Board</text>
+    <text x="644" y="314" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#D9A3A3">board.socket = LGA1700</text>
+    <path d="M 874 226 L 1158 226 L 1184 257 L 1158 288 L 874 288 L 900 257 Z" fill="#D9A3A3" stroke="#D9A3A3" stroke-width="1.5" stroke-linejoin="round" />
+    <text x="914" y="263" font-size="18" font-weight="bold" fill="#1F1D1B">4  R1 Warning Shown</text>
+    <text x="914" y="314" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#D9A3A3">socket mismatch banner</text>
+  </g>
+  <g id="lane-fix" data-pptx-bounds="64 358 1152 160">
+    <text x="64" y="380" font-size="14" font-weight="bold" fill="#8FA3B8">02  Recovery loop · switch motherboard</text>
+    <path d="M 64 394 L 398 394 L 424 425 L 398 456 L 64 456 L 90 425 Z" fill="#2B2926" stroke="#4A4642" stroke-width="1.5" stroke-linejoin="round" />
+    <text x="104" y="431" font-size="18" font-weight="bold" fill="#E8E4DC">1  Swap Motherboard</text>
+    <text x="104" y="482" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#A39E96">pick matching AM5 board</text>
+    <path d="M 408 394 L 762 394 L 788 425 L 762 456 L 408 456 L 434 425 Z" fill="#8FA3B8" stroke="#8FA3B8" stroke-width="1.5" stroke-linejoin="round" />
+    <text x="448" y="431" font-size="18" font-weight="bold" fill="#1F1D1B">2  Pure Rule Re-checks</text>
+    <text x="448" y="482" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#8FA3B8">cpu.socket === board.socket</text>
+    <path d="M 772 394 L 1158 394 L 1184 425 L 1158 456 L 772 456 L 798 425 Z" fill="#2B2926" stroke="#8FA3B8" stroke-width="2" stroke-linejoin="round" />
+    <text x="812" y="431" font-size="18" font-weight="bold" fill="#E8E4DC">3  Warning Disappears</text>
+    <text x="812" y="482" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#A39E96">build state valid immediately</text>
+  </g>
+  <g id="decoupled-note" data-pptx-bounds="64 532 1152 84">
+    <path d="M 64 540 Q 640.0 541.2 1216 540" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1" />
+    <text x="64" y="572" font-size="15" font-weight="bold" fill="#8FA3B8">Decoupled design</text>
+    <text x="64" y="600" font-size="19" fill="#E8E4DC">Compatibility rules live outside the editor UI so unit tests run without a browser.</text>
+  </g>
+  <g id="source-line" data-pptx-bounds="64 628 1060 32">
+    <text x="64" y="648" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#B9B2A6">Source · src/lib/build-match.ts · PC Builder live check</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="1120 666 104 28">
+    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">19 / 34</text>
+  </g>
+</svg>

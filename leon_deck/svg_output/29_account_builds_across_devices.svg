@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Shantell Sans, Segoe UI, sans-serif" data-pptx-page-role="content" lang="en">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1F1D1B" />
+  <g id="paper-grain" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" fill="#8A847B" fill-opacity="0.35"><circle cx="1166" cy="31" r="1" /><circle cx="1091" cy="328" r="1.2" /><circle cx="881" cy="256" r="0.8" /><circle cx="787" cy="653" r="0.8" /><circle cx="710" cy="678" r="1" /><circle cx="1195" cy="232" r="0.8" /><circle cx="1211" cy="590" r="0.8" /><circle cx="807" cy="51" r="0.8" /><circle cx="212" cy="649" r="0.8" /><circle cx="398" cy="414" r="0.8" /><circle cx="149" cy="239" r="1.2" /><circle cx="296" cy="582" r="1" /><circle cx="91" cy="617" r="1" /><circle cx="39" cy="215" r="1" /><circle cx="971" cy="583" r="1" /><path d="M 0 176 C 214 168 394 184 604 174 C 854 164 1032 180 1280 170" fill="none" stroke="#4A4642" stroke-opacity="0.35" stroke-width="1" /></g>
+  <g id="header" data-pptx-bounds="64 44 1152 128">
+    <rect x="64" y="52" width="4" height="16" fill="#8FA3B8" />
+    <text x="76" y="64" font-size="16" font-weight="bold" fill="#B9B2A6">06 Persistence · Saved Builds</text>
+    <text x="64" y="122" font-size="38" font-weight="bold" fill="#E8E4DC">account builds across devices</text>
+    <text x="64" y="155" font-size="17" font-weight="bold" fill="#D9A3A3">signed-in builds persist to MongoDB and restore across browsers privately</text>
+  </g>
+  <g id="builds-steps" data-pptx-bounds="64 204 416 390">
+    <text x="64" y="242" font-size="28" font-weight="bold" fill="#B9B2A6">01</text>
+    <text x="118" y="232" font-size="22" font-weight="bold" fill="#E8E4DC">Local guest build</text>
+    <text x="118" y="262" font-size="17" fill="#A39E96">Same browser stores guest</text>
+    <text x="118" y="286" font-size="17" fill="#A39E96">builds locally (shown by Jack).</text>
+    <path d="M 64 318 Q 260.0 319.2 456 318" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1" />
+    <text x="64" y="362" font-size="28" font-weight="bold" fill="#8FA3B8">02</text>
+    <text x="118" y="352" font-size="22" font-weight="bold" fill="#E8E4DC">Dual save on sign-in</text>
+    <text x="118" y="382" font-size="17" fill="#A39E96">Keeps local copy and persists</text>
+    <text x="118" y="406" font-size="17" fill="#A39E96">to MongoDB under account.</text>
+    <path d="M 64 438 Q 260.0 439.2 456 438" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1" />
+    <text x="64" y="482" font-size="28" font-weight="bold" fill="#D9A3A3">03</text>
+    <text x="118" y="472" font-size="22" font-weight="bold" fill="#E8E4DC">Private across devices</text>
+    <text x="118" y="502" font-size="17" fill="#A39E96">Another browser fetches via API;</text>
+    <text x="118" y="526" font-size="17" fill="#A39E96">other users' builds stay private.</text>
+  </g>
+  <g id="builds-seq" data-pptx-bounds="490 188 736 388">
+    <text x="574" y="212" font-size="19" font-weight="bold" fill="#E8E4DC" text-anchor="middle">Browser A</text>
+    <path d="M 574 226 Q 574.7 382 574 538" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1.5" />
+    <text x="763" y="212" font-size="19" font-weight="bold" fill="#E8E4DC" text-anchor="middle">Go API</text>
+    <path d="M 763 226 Q 762.4 382 763 538" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1.5" />
+    <text x="953" y="212" font-size="19" font-weight="bold" fill="#E8E4DC" text-anchor="middle">MongoDB</text>
+    <path d="M 953 226 Q 953.7 382 953 538" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1.5" />
+    <text x="1142" y="212" font-size="19" font-weight="bold" fill="#E8E4DC" text-anchor="middle">Browser B</text>
+    <path d="M 1142 226 Q 1141.4 382 1142 538" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1.5" />
+    <path d="M 499.3 231.2 L 1217.0 232.8 L 1216.7 540.7 L 499.0 539.3 Z" stroke-linejoin="round" fill="none" stroke="#4A4642" stroke-width="1.5" />
+    <text x="1204" y="252" font-size="14" fill="#B9B2A6" text-anchor="end">Guest (Jack)</text>
+    <path d="M 577 255 L 608 255 L 608 269 L 580 269" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#B9B2A6" stroke-width="1.5" />
+    <path d="M 588 265 L 580 269 L 588 273" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#B9B2A6" stroke-width="1.5" />
+    <text x="618" y="267" font-family="Comic Shanns Mono, Consolas, monospace" font-size="13" fill="#B9B2A6" text-anchor="start">save IndexedDB</text>
+    <path d="M 500 290 Q 858 290.8 1216 290" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1.5" stroke-dasharray="6 6" />
+    <text x="1204" y="310" font-size="14" fill="#B9B2A6" text-anchor="end">Sign in + Sync</text>
+    <path d="M 580 320 Q 668.5 319.2 757 320" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1.5" />
+    <path d="M 748 315 L 757 320 L 748 325" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8FA3B8" stroke-width="1.5" />
+    <text x="668.5" y="313" font-family="Comic Shanns Mono, Consolas, monospace" font-size="13" fill="#8FA3B8" text-anchor="middle">POST /builds (Bearer)</text>
+    <path d="M 769 354 Q 858 355.0 947 354" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1.5" />
+    <path d="M 938 349 L 947 354 L 938 359" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8FA3B8" stroke-width="1.5" />
+    <text x="858" y="347" font-family="Comic Shanns Mono, Consolas, monospace" font-size="13" fill="#8FA3B8" text-anchor="middle">save under userId</text>
+    <path d="M 500 382 Q 858 382.8 1216 382" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1.5" stroke-dasharray="6 6" />
+    <text x="1204" y="402" font-size="14" fill="#B9B2A6" text-anchor="end">Switch Browser</text>
+    <path d="M 1136 412 Q 952.5 411.5 769 412" fill="none" stroke-linecap="round" stroke="#D9A3A3" stroke-width="1.5" />
+    <path d="M 778 407 L 769 412 L 778 417" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#D9A3A3" stroke-width="1.5" />
+    <text x="952.5" y="405" font-family="Comic Shanns Mono, Consolas, monospace" font-size="13" fill="#D9A3A3" text-anchor="middle">GET /builds (Bearer)</text>
+    <path d="M 947 446 Q 858 446.6 769 446" fill="none" stroke-linecap="round" stroke="#D9A3A3" stroke-width="1.5" />
+    <path d="M 778 441 L 769 446 L 778 451" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#D9A3A3" stroke-width="1.5" />
+    <text x="858" y="439" font-family="Comic Shanns Mono, Consolas, monospace" font-size="13" fill="#D9A3A3" text-anchor="middle">own builds only</text>
+    <path d="M 769 480 Q 952.5 479.2 1136 480" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1.5" />
+    <path d="M 1127 475 L 1136 480 L 1127 485" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8FA3B8" stroke-width="1.5" />
+    <text x="952.5" y="473" font-family="Comic Shanns Mono, Consolas, monospace" font-size="13" fill="#8FA3B8" text-anchor="middle">restore builds</text>
+  </g>
+  <g id="source-line" data-pptx-bounds="64 628 1060 32">
+    <text x="64" y="648" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#B9B2A6">Source · IndexedDB local store · GET/POST /api/builds</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="1120 666 104 28">
+    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">29 / 34</text>
+  </g>
+</svg>

@@ -1,0 +1,1 @@
+12:45 to 13:10. Show: Point in order to browser, identity, API, and storage. 1. Astro displays pages. 2. Supabase Auth handles who signed in. 3. Go API controls what can be read or written. 4. MongoDB stores records.

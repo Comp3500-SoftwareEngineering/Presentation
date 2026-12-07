@@ -1,0 +1,1 @@
+12:10 to 12:45. Show: Prepared share link side-by-side with target page (avoid modifying Jack's tab). 1. Share link restores same parts and quantities. 2. Account and order history stay private. 3. Tested 390,625 combinations (32 products, 1 each). 4. Other quantities and browser actions not tested.

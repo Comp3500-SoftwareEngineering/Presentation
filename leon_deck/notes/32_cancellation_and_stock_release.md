@@ -1,0 +1,1 @@
+17:15 to 17:50. Show: Use stock lifecycle diagram (do NOT cancel or delete live). 1. Accept keeps reservation. 2. Cancel pending releases stock. 3. Retry cancel will not release twice. 4. Delete is a separate operation. 5. PR 66 added accept/delete/reserve; PR 68 fixed stock display.

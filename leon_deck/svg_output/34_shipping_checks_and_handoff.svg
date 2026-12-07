@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Shantell Sans, Segoe UI, sans-serif" data-pptx-page-role="content" lang="en">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1F1D1B" />
+  <g id="paper-grain" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" fill="#8A847B" fill-opacity="0.35"><circle cx="1166" cy="31" r="1" /><circle cx="1091" cy="328" r="1.2" /><circle cx="881" cy="256" r="0.8" /><circle cx="787" cy="653" r="0.8" /><circle cx="710" cy="678" r="1" /><circle cx="1195" cy="232" r="0.8" /><circle cx="1211" cy="590" r="0.8" /><circle cx="807" cy="51" r="0.8" /><circle cx="212" cy="649" r="0.8" /><circle cx="398" cy="414" r="0.8" /><circle cx="149" cy="239" r="1.2" /><circle cx="296" cy="582" r="1" /><circle cx="91" cy="617" r="1" /><circle cx="39" cy="215" r="1" /><circle cx="971" cy="583" r="1" /><path d="M 0 176 C 214 168 394 184 604 174 C 854 164 1032 180 1280 170" fill="none" stroke="#4A4642" stroke-opacity="0.35" stroke-width="1" /></g>
+  <g id="header" data-pptx-bounds="64 44 1152 128">
+    <rect x="64" y="52" width="4" height="16" fill="#8FA3B8" />
+    <text x="76" y="64" font-size="16" font-weight="bold" fill="#B9B2A6">08 Quality &amp; Handoff · CI Evidence</text>
+    <text x="64" y="122" font-size="38" font-weight="bold" fill="#E8E4DC">shipping checks and handoff</text>
+    <text x="64" y="155" font-size="17" font-weight="bold" fill="#D9A3A3">236 Bun tests, Go checks, and Docker build pass in GitHub Actions</text>
+  </g>
+  <g id="ci-pipeline" data-pptx-bounds="64 198 1152 176">
+    <text x="64" y="218" font-size="14" font-weight="bold" fill="#8FA3B8">Shipping verification pipeline</text>
+    <path d="M 64 234 L 324 234 L 350 267 L 324 300 L 64 300 L 90 267 Z" fill="#2B2926" stroke="#4A4642" stroke-width="1.5" stroke-linejoin="round" />
+    <text x="104" y="273" font-size="18" font-weight="bold" fill="#E8E4DC">1  Feature Branch</text>
+    <text x="104" y="328" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#A39E96">local checks + PR</text>
+
+    <path d="M 334 234 L 594 234 L 620 267 L 594 300 L 334 300 L 360 267 Z" fill="#8FA3B8" stroke="#8FA3B8" stroke-width="1.5" stroke-linejoin="round" />
+    <text x="374" y="273" font-size="18" font-weight="bold" fill="#1F1D1B">2  236 Bun Tests</text>
+    <text x="374" y="328" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#8FA3B8">all 236 passing in CI</text>
+
+    <path d="M 604 234 L 864 234 L 890 267 L 864 300 L 604 300 L 630 267 Z" fill="#2B2926" stroke="#8FA3B8" stroke-width="2" stroke-linejoin="round" />
+    <text x="644" y="273" font-size="18" font-weight="bold" fill="#E8E4DC">3  Go + Docker</text>
+    <text x="644" y="328" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#A39E96">vet, test &amp; image build</text>
+
+    <path d="M 874 234 L 1166 234 L 1192 267 L 1166 300 L 874 300 L 900 267 Z" fill="#2B2926" stroke="#B9B2A6" stroke-width="1.5" stroke-linejoin="round" />
+    <text x="914" y="273" font-size="18" font-weight="bold" fill="#E8E4DC">4  Browser Tests</text>
+    <text x="914" y="328" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#B9B2A6">run separately</text>
+  </g>
+  <g id="handoff-box" data-pptx-bounds="64 396 1152 196">
+    <path d="M 65.1 404.7 L 1215.1 403.3 L 1214.9 577.2 L 64.9 578.8 Z" stroke-linejoin="round" fill="#D9A3A3" stroke="#D9A3A3" stroke-width="2" fill-opacity="0.06" />
+    <rect x="64" y="404" width="1152" height="4" fill="#D9A3A3" />
+    <text x="92" y="446" font-size="15" font-weight="bold" fill="#D9A3A3">Next speaker handoff · Order tracking</text>
+    <text x="92" y="492" font-size="26" font-weight="bold" fill="#E8E4DC">"Ryan Chau, can you show where that order ends up?"</text>
+    <text x="92" y="536" font-family="Comic Shanns Mono, Consolas, monospace" font-size="15" fill="#A39E96">Ryan Chau opens the prepared pending order.</text>
+  </g>
+  <g id="source-line" data-pptx-bounds="64 628 1060 32">
+    <text x="64" y="648" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#B9B2A6">Source · .github/workflows/ · bun test (236 pass) · go test · docker build</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="1120 666 104 28">
+    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">34 / 34</text>
+  </g>
+</svg>

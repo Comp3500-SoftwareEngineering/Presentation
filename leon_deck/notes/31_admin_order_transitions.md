@@ -1,0 +1,1 @@
+16:50 to 17:15. Show: Point out accept, cancel, delete on permission diagram (leave live demo to Eric). 1. Check admin role first. 2. Admin can accept, cancel pending, delete cancelled. 3. Customers cannot do any of the three.

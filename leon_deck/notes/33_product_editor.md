@@ -1,0 +1,1 @@
+17:50 to 18:10. Show: Slide only (Eric handles the secure upload demo). 1. Admin edits products and photos in Staff Portal. 2. Public catalogue is static. 3. Appears only after syncing catalogue plus rebuilding.

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Shantell Sans, Segoe UI, sans-serif" data-pptx-page-role="content" lang="en">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1F1D1B" />
+  <g id="paper-grain" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" fill="#8A847B" fill-opacity="0.35"><circle cx="1166" cy="31" r="1" /><circle cx="1091" cy="328" r="1.2" /><circle cx="881" cy="256" r="0.8" /><circle cx="787" cy="653" r="0.8" /><circle cx="710" cy="678" r="1" /><circle cx="1195" cy="232" r="0.8" /><circle cx="1211" cy="590" r="0.8" /><circle cx="807" cy="51" r="0.8" /><circle cx="212" cy="649" r="0.8" /><circle cx="398" cy="414" r="0.8" /><circle cx="149" cy="239" r="1.2" /><circle cx="296" cy="582" r="1" /><circle cx="91" cy="617" r="1" /><circle cx="39" cy="215" r="1" /><circle cx="971" cy="583" r="1" /><path d="M 0 176 C 214 168 394 184 604 174 C 854 164 1032 180 1280 170" fill="none" stroke="#4A4642" stroke-opacity="0.35" stroke-width="1" /></g>
+  <g id="header" data-pptx-bounds="64 44 1152 128">
+    <rect x="64" y="52" width="4" height="16" fill="#8FA3B8" />
+    <text x="76" y="64" font-size="16" font-weight="bold" fill="#B9B2A6">04 Architecture · Boundaries</text>
+    <text x="64" y="122" font-size="38" font-weight="bold" fill="#E8E4DC">browser, identity and data boundaries</text>
+    <text x="64" y="155" font-size="17" font-weight="bold" fill="#D9A3A3">public browsing runs locally while account data crosses a verified API boundary</text>
+  </g>
+  <g id="boundary-steps" data-pptx-bounds="64 204 426 390">
+    <text x="64" y="242" font-size="28" font-weight="bold" fill="#8FA3B8">01</text>
+    <text x="118" y="232" font-size="22" font-weight="bold" fill="#E8E4DC">Public without account</text>
+    <text x="118" y="262" font-size="17" fill="#A39E96">Catalogue &amp; local Builder need</text>
+    <text x="118" y="286" font-size="17" fill="#A39E96">zero login or API calls.</text>
+    <path d="M 64 318 Q 266.0 319.2 468 318" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1" />
+    <text x="64" y="362" font-size="28" font-weight="bold" fill="#8FA3B8">02</text>
+    <text x="118" y="352" font-size="22" font-weight="bold" fill="#E8E4DC">Token-gated API</text>
+    <text x="118" y="382" font-size="17" fill="#A39E96">Browser sends Bearer token;</text>
+    <text x="118" y="406" font-size="17" fill="#A39E96">Go API verifies rules before DB.</text>
+    <path d="M 64 438 Q 266.0 439.2 468 438" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1" />
+    <text x="64" y="482" font-size="28" font-weight="bold" fill="#B9B2A6">03</text>
+    <text x="118" y="472" font-size="22" font-weight="bold" fill="#E8E4DC">Clean isolation</text>
+    <text x="118" y="502" font-size="17" fill="#A39E96">Public browsing and account</text>
+    <text x="118" y="526" font-size="17" fill="#A39E96">storage never interfere.</text>
+  </g>
+  <g id="boundary-seq" data-pptx-bounds="510 188 716 360">
+    <text x="594" y="212" font-size="19" font-weight="bold" fill="#E8E4DC" text-anchor="middle">Browser</text>
+    <path d="M 594 226 Q 594.7 368 594 510" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1.5" />
+    <text x="777" y="212" font-size="19" font-weight="bold" fill="#E8E4DC" text-anchor="middle">Supabase</text>
+    <path d="M 777 226 Q 776.4 368 777 510" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1.5" />
+    <text x="959" y="212" font-size="19" font-weight="bold" fill="#E8E4DC" text-anchor="middle">Go API</text>
+    <path d="M 959 226 Q 959.7 368 959 510" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1.5" />
+    <text x="1142" y="212" font-size="19" font-weight="bold" fill="#E8E4DC" text-anchor="middle">MongoDB</text>
+    <path d="M 1142 226 Q 1141.4 368 1142 510" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1.5" />
+    <path d="M 519.3 231.2 L 1217.0 232.8 L 1216.7 512.7 L 519.0 511.3 Z" stroke-linejoin="round" fill="none" stroke="#4A4642" stroke-width="1.5" />
+    <text x="1204" y="252" font-size="14" fill="#B9B2A6" text-anchor="end">Public (no account)</text>
+    <path d="M 597 255 L 628 255 L 628 269 L 600 269" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#B9B2A6" stroke-width="1.5" />
+    <path d="M 608 265 L 600 269 L 608 273" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#B9B2A6" stroke-width="1.5" />
+    <text x="638" y="267" font-family="Comic Shanns Mono, Consolas, monospace" font-size="13" fill="#B9B2A6" text-anchor="start">static catalogue + IndexedDB</text>
+    <path d="M 520 290 Q 868 290.8 1216 290" fill="none" stroke-linecap="round" stroke="#4A4642" stroke-width="1.5" stroke-dasharray="6 6" />
+    <text x="1204" y="310" font-size="14" fill="#B9B2A6" text-anchor="end">Account operations</text>
+    <path d="M 600 320 Q 685.5 319.2 771 320" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1.5" />
+    <path d="M 762 315 L 771 320 L 762 325" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8FA3B8" stroke-width="1.5" />
+    <text x="685.5" y="313" font-family="Comic Shanns Mono, Consolas, monospace" font-size="13" fill="#8FA3B8" text-anchor="middle">sign-in</text>
+    <path d="M 771 354 Q 685.5 355.0 600 354" fill="none" stroke-linecap="round" stroke="#D9A3A3" stroke-width="1.5" />
+    <path d="M 609 349 L 600 354 L 609 359" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#D9A3A3" stroke-width="1.5" />
+    <text x="685.5" y="347" font-family="Comic Shanns Mono, Consolas, monospace" font-size="13" fill="#D9A3A3" text-anchor="middle">access token</text>
+    <path d="M 600 388 Q 776.5 387.5 953 388" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1.5" />
+    <path d="M 944 383 L 953 388 L 944 393" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8FA3B8" stroke-width="1.5" />
+    <text x="776.5" y="381" font-family="Comic Shanns Mono, Consolas, monospace" font-size="13" fill="#8FA3B8" text-anchor="middle">Bearer token</text>
+    <path d="M 965 422 Q 1050.5 422.6 1136 422" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1.5" />
+    <path d="M 1127 417 L 1136 422 L 1127 427" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8FA3B8" stroke-width="1.5" />
+    <text x="1050.5" y="415" font-family="Comic Shanns Mono, Consolas, monospace" font-size="13" fill="#8FA3B8" text-anchor="middle">verify + read/write</text>
+    <path d="M 953 456 Q 776.5 455.2 600 456" fill="none" stroke-linecap="round" stroke="#D9A3A3" stroke-width="1.5" />
+    <path d="M 609 451 L 600 456 L 609 461" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#D9A3A3" stroke-width="1.5" />
+    <text x="776.5" y="449" font-family="Comic Shanns Mono, Consolas, monospace" font-size="13" fill="#D9A3A3" text-anchor="middle">JSON response</text>
+  </g>
+  <g id="source-line" data-pptx-bounds="64 628 1060 32">
+    <text x="64" y="648" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#B9B2A6">Source · Cloudflare static pages · IndexedDB · backend/API.md</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="1120 666 104 28">
+    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">23 / 34</text>
+  </g>
+</svg>

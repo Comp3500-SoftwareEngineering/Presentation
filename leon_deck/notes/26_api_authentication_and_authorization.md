@@ -1,0 +1,1 @@
+14:35 to 15:10. Show: Point first to the 4 token checks, then to the admin and product MFA gates. 1. Verify signature, issuer, audience, expiry with Supabase public key. 2. Allowed signing algorithms only. 3. Admin role from protected metadata. 4. Product edits require AAL2 or AAL3. 5. Customers see own data only.

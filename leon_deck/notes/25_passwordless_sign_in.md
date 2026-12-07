@@ -1,0 +1,1 @@
+14:00 to 14:35. Show: Use this sign-in flow diagram ONLY (never show email links, QR codes, TOTP secrets, or tokens). 1. Google: Supabase OAuth + PKCE. 2. Email: magic link + 6-digit code. 3. Go API never sees passwords. 4. Product management requires MFA.

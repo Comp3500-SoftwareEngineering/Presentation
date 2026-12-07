@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Shantell Sans, Segoe UI, sans-serif" data-pptx-page-role="content" lang="en">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#1F1D1B" />
+  <g id="paper-grain" data-pptx-role="decoration" data-pptx-bounds="0 0 1280 720" fill="#8A847B" fill-opacity="0.35"><circle cx="1166" cy="31" r="1" /><circle cx="1091" cy="328" r="1.2" /><circle cx="881" cy="256" r="0.8" /><circle cx="787" cy="653" r="0.8" /><circle cx="710" cy="678" r="1" /><circle cx="1195" cy="232" r="0.8" /><circle cx="1211" cy="590" r="0.8" /><circle cx="807" cy="51" r="0.8" /><circle cx="212" cy="649" r="0.8" /><circle cx="398" cy="414" r="0.8" /><circle cx="149" cy="239" r="1.2" /><circle cx="296" cy="582" r="1" /><circle cx="91" cy="617" r="1" /><circle cx="39" cy="215" r="1" /><circle cx="971" cy="583" r="1" /><path d="M 0 176 C 214 168 394 184 604 174 C 854 164 1032 180 1280 170" fill="none" stroke="#4A4642" stroke-opacity="0.35" stroke-width="1" /></g>
+  <g id="header" data-pptx-bounds="64 44 1152 128">
+    <rect x="64" y="52" width="4" height="16" fill="#8FA3B8" />
+    <text x="76" y="64" font-size="16" font-weight="bold" fill="#B9B2A6">07 Staff Portal · Order Permissions</text>
+    <text x="64" y="122" font-size="38" font-weight="bold" fill="#E8E4DC">admin order transitions</text>
+    <text x="64" y="155" font-size="17" font-weight="bold" fill="#D9A3A3">role check gates accept, cancel pending, and delete cancelled actions</text>
+  </g>
+  <g id="admin-actors" data-pptx-bounds="64 200 280 390">
+    <circle cx="108" cy="224" r="14" fill="none" stroke="#E8E4DC" stroke-width="1.5" />
+<path d="M 108 238 Q 109.1 262 108 286 M 86 254 Q 108 252.7 130 254 M 108 286 L 92 316 M 108 286 L 124 316" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#E8E4DC" stroke-width="1.5" />
+<text x="68" y="344" font-size="20" font-weight="bold" fill="#E8E4DC">Admin</text>
+<text x="68" y="366" font-size="14" fill="#A39E96">protected role</text>
+    <circle cx="108" cy="424" r="14" fill="none" stroke="#E8E4DC" stroke-width="1.5" />
+<path d="M 108 438 Q 109.1 462 108 486 M 86 454 Q 108 452.7 130 454 M 108 486 L 92 516 M 108 486 L 124 516" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#E8E4DC" stroke-width="1.5" />
+<text x="68" y="544" font-size="20" font-weight="bold" fill="#E8E4DC">Customer</text>
+<text x="68" y="566" font-size="14" fill="#A39E96">standard user</text>
+    <path d="M 164 270 Q 259.6 301.1 356 330" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="1.8" />
+<path d="M 348.5 322.2 L 356 330 L 345.4 332.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8FA3B8" stroke-width="1.8" />
+<text x="278.0" y="286.0" font-size="14" fill="#8FA3B8" text-anchor="middle">staff request</text>
+    <path d="M 164 470 Q 260.5 431.1 356 390" fill="none" stroke-linecap="round" stroke="#D9A3A3" stroke-width="1.8" />
+<path d="M 345.2 388.9 L 356 390 L 349.2 398.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#D9A3A3" stroke-width="1.8" />
+<text x="278.0" y="452.0" font-size="14" fill="#D9A3A3" text-anchor="middle">attempt</text>
+  </g>
+  <g id="role-gate" data-pptx-bounds="360 200 860 396">
+    <path d="M 484.0 277.2 L 602.9 360.5 L 483.4 442.7 L 365.2 359.6 Z" stroke-linejoin="round" fill="#8FA3B8" fill-opacity="0.08" stroke="#8FA3B8" stroke-width="2" />
+    <text x="484" y="354" font-size="19" font-weight="bold" fill="#E8E4DC" text-anchor="middle">Check Role</text>
+    <text x="484" y="378" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#8FA3B8" text-anchor="middle">admin == true?</text>
+
+    <path d="M 602 336 Q 645.9 302.8 696 280" fill="none" stroke-linecap="round" stroke="#8FA3B8" stroke-width="2" />
+<path d="M 685.2 280.4 L 696 280 L 690.5 289.3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8FA3B8" stroke-width="2" />
+<text x="627.0" y="296.0" font-size="14" fill="#8FA3B8" text-anchor="middle">admin</text>
+    <path d="M 702.8 204.9 L 1215.3 203.1 L 1215.2 389.1 L 702.7 390.9 Z" stroke-linejoin="round" fill="#2B2926" stroke="#8FA3B8" stroke-width="2" />
+    <rect x="702" y="204" width="514" height="4" fill="#8FA3B8" />
+    <text x="728" y="244" font-size="22" font-weight="bold" fill="#E8E4DC">3 Allowed Order Transitions</text>
+    <text x="728" y="284" font-family="Comic Shanns Mono, Consolas, monospace" font-size="16" fill="#8FA3B8">1. Accept       · pending order</text>
+    <text x="728" y="318" font-family="Comic Shanns Mono, Consolas, monospace" font-size="16" fill="#B9B2A6">2. Cancel       · pending order</text>
+    <text x="728" y="352" font-family="Comic Shanns Mono, Consolas, monospace" font-size="16" fill="#D9A3A3">3. Delete       · cancelled order</text>
+
+    <path d="M 602 386 Q 644.9 433.4 696 472" fill="none" stroke-linecap="round" stroke="#D9A3A3" stroke-width="2" />
+<path d="M 692.5 461.8 L 696 472 L 685.5 469.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#D9A3A3" stroke-width="2" />
+<text x="623.0" y="451.0" font-size="14" fill="#D9A3A3" text-anchor="middle">customer</text>
+    <path d="M 703.1 424.7 L 1215.1 423.3 L 1214.9 557.2 L 702.9 558.8 Z" stroke-linejoin="round" fill="#1F1D1B" stroke="#D9A3A3" stroke-width="2" />
+    <text x="728" y="468" font-size="22" font-weight="bold" fill="#D9A3A3">All 3 Blocked (403 Forbidden)</text>
+    <text x="728" y="502" font-size="16" fill="#A39E96">Customers cannot accept, cancel, or delete orders.</text>
+    <text x="728" y="532" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#B9B2A6">Live Staff Portal walkthrough follows with Eric</text>
+  </g>
+  <g id="source-line" data-pptx-bounds="64 628 1060 32">
+    <text x="64" y="648" font-family="Comic Shanns Mono, Consolas, monospace" font-size="14" fill="#B9B2A6">Source · backend order transition handlers · admin role middleware</text>
+  </g>
+  <g id="footer" data-pptx-role="footer" data-pptx-bounds="1120 666 104 28">
+    <text x="1216" y="684" font-size="13" fill="#A39E96" text-anchor="end">31 / 34</text>
+  </g>
+</svg>
